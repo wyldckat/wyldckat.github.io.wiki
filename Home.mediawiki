@@ -1,0 +1,75 @@
+= Welcome to the wyldckat's wiki =
+
+This is where I place some quick mental notes and share with other people what I'm up to.
+
+Mostly, I'm dealing with the [OpenFOAM forum at CFD-Online](http://www.cfd-online.com/Forums/openfoam/), but there could be other topics as well.
+
+=== Availability to answer questions on the CFD-Online forum ===
+
+* I'm on vacation till January 5th, 2014. I should be able to answer most of the questions on the list below.
+
+
+==== Threads and posts I still want to answer to: ====
+
+* http://www.cfd-online.com/Forums/openfoam-installation/127815-foam-extend-3-0-installation.html
+** http://openfoamwiki.net/index.php/Installation/Linux/foam-extend-3.0 - Ubuntu 12.04 and 13.10
+** Create version logo for the foam extend 3.0...
+
+* http://www.cfd-online.com/Forums/paraview/127466-pvbatch-how-can-i-check-if-truly-running-parallel.html
+
+* http://www.cfd-online.com/Forums/openfoam-installation-windows-mac/127281-mac-os-x-extrudemesh-addr2line4mac-py.html#post465996
+* http://www.cfd-online.com/Forums/openfoam-solving/122110-unstabil-simulation-chtmultiregionfoam.html#post466218
+
+* http://www.cfd-online.com/Forums/openfoam/127438-turek-hron-video-simulation-problem.html#post465998
+* http://www.cfd-online.com/Forums/openfoam-paraview/127342-loop-through-vtk-files-different-time-step-samples.html
+
+* http://www.cfd-online.com/Forums/openfoam/126666-time-temperature-dependent-viscosity.html#post465560
+* http://www.cfd-online.com/Forums/openfoam-installation/127183-building-openfoam-2-2-x-usr-local-where-changes-necessary-ubuntu.html#post465551
+* http://www.cfd-online.com/Forums/openfoam-installation-windows-mac/127281-mac-os-x-extrudemesh-addr2line4mac-py.html#post465522
+* http://www.cfd-online.com/Forums/openfoam-programming-development/117601-edit-linear-solver-2.html#post465397
+
+* http://www.cfd-online.com/Forums/openfoam-pre-processing/122375-simple-open-channel-flow-inlet-outlet-periodic-2.html#post464874
+* http://www.cfd-online.com/Forums/openfoam-paraview/116922-plot-cp-airfoils.html#post464599
+* http://www.cfd-online.com/Forums/openfoam-pre-processing/126994-buggy-twophaseeulerfoam-turbulence-model.html#post464380
+
+* http://www.cfd-online.com/Forums/openfoam-solving/127310-boundary-condition-mapped-fields-openfoam.html#post467808
+
+* http://www.cfd-online.com/Forums/openfoam-installation/127760-paraview-version-update-errors.html#post467856
+
+* http://www.cfd-online.com/Forums/openfoam/117857-yplusles.html#post467878
+
+* http://www.cfd-online.com/Forums/openfoam-programming-development/127587-error-occurred-when-compiling-new-application-based-chtmultiregionsimplefoam.html#post467779
+* http://www.cfd-online.com/Forums/openfoam-post-processing/127909-sample-utility-u-yields-different-results-simple-scotch-etc.html#post467720
+
+* http://www.cfd-online.com/Forums/openfoam-installation/118174-openfoam-installation-navalfoam.html#post464430
+
+* http://www.cfd-online.com/Forums/openfoam-programming-development/127891-wallheatflux-utility-chtmultiregionfoam-solver.html#post467755
+
+* http://www.cfd-online.com/Forums/openfoam-solving/111926-questions-dynamictopofvmesh-3.html#post460627
+
+
+==== Threads and posts that I won't be able to answer any time soon: ====
+
+* http://www.openfoam.org/mantisbt/view.php?id=793
+** Needs Debian Sid
+
+* http://www.cfd-online.com/Forums/openfoam-solving/123528-how-can-i-use-absoluteenthalpy-thermo-type-in2-2-1-a.html#post457076
+
+* http://www.cfd-online.com/Forums/openfoam-bugs/94510-laplacian-tensor-tensor-seg-faults.html#post463684
+
+* To confirm if this happens on Linux or not: http://www.cfd-online.com/Forums/openfoam-installation-windows-mac/114265-patches-compile-openfoam-2-2-mac-os-x-3.html#post438525
+
+* http://www.cfd-online.com/Forums/openfoam-meshing/118589-problem-converting-fluent-msh-into-foam-format-very-big-mesh.html#post435124
+** http://www.cfd-online.com/Forums/openfoam-meshing/110655-bad-setsize-while-building-up-too-large-mesh.html#post434260
+** http://www.openfoam.org/mantisbt/view.php?id=1033
+
+
+
+==== Threads and posts I wish I could answer to: ====
+
+* http://www.cfd-online.com/Forums/openfoam-installation/124754-problem-installing-swak4foam.html#post456509
+
+* http://www.cfd-online.com/Forums/openfoam/105508-how-get-slice-out-my-foam-results.html#post422776
+
+* http://www.openfoam.org/mantisbt/view.php?id=321
+** Instructions on what to do on git rebuild options...
