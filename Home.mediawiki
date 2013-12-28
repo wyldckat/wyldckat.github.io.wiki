@@ -18,9 +18,6 @@ Mostly, I'm dealing with the [http://www.cfd-online.com/Forums/openfoam/ OpenFOA
 * [http://www.cfd-online.com/Forums/paraview/127466-pvbatch-how-can-i-check-if-truly-running-parallel.html]
 
 
-* [http://www.cfd-online.com/Forums/openfoam-programming-development/117601-edit-linear-solver-2.html#post465397]
-
-* [http://www.cfd-online.com/Forums/openfoam-pre-processing/122375-simple-open-channel-flow-inlet-outlet-periodic-2.html#post464874]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/116922-plot-cp-airfoils.html#post464599]
 * [http://www.cfd-online.com/Forums/openfoam-pre-processing/126994-buggy-twophaseeulerfoam-turbulence-model.html#post464380]
 
