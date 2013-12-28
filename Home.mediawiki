@@ -37,6 +37,46 @@ Mostly, I'm dealing with the [http://www.cfd-online.com/Forums/openfoam/ OpenFOA
 
 * [http://www.cfd-online.com/Forums/openfoam-solving/111926-questions-dynamictopofvmesh-3.html#post460627]
 
+* [http://www.cfd-online.com/Forums/openfoam-programming-development/78918-convert-dimensioned-double-double.html#post467411]
+
+* [http://www.cfd-online.com/Forums/openfoam/103813-parabolic-boundary-condition-openfoam.html#post467408]
+
+* [http://www.cfd-online.com/Forums/openfoam/106731-chtmultiregionfoam-unequal-temperature-coupled-patches.html#post467201]
+
+* [http://www.cfd-online.com/Forums/openfoam-post-processing/101972-wallheatflux-utility-incompressible-case-2.html#post467061]
+
+* [http://www.cfd-online.com/Forums/lounge/127062-correction-grub-after-installing-windows-xp-8-a.html#post467053]
+
+* [http://www.cfd-online.com/Forums/openfoam-post-processing/126102-get-values-scalar-matrix.html#post466766]
+
+* [http://www.cfd-online.com/Forums/openfoam-solving/117268-decomposepar-pointfield-2.html#post466727]
+
+* [http://www.cfd-online.com/Forums/openfoam-meshing-blockmesh/126693-geometries-blockmesh.html#post466726]
+
+* [http://www.cfd-online.com/Forums/openfoam-solving/127502-running-mpi-2-laptops.html#post466647]
+
+* [http://www.cfd-online.com/Forums/openfoam-installation-windows-mac/127464-installing-opemfoam-windows-7-64-a.html#post466568]
+
+* [http://www.cfd-online.com/Forums/openfoam/96450-point-interpolation.html#post466318]
+
+* [http://www.cfd-online.com/Forums/openfoam/99920-pimpledymfoam-simulation-keeps-blowing-up-4.html#post466055]
+
+* [http://www.cfd-online.com/Forums/openfoam-installation/113239-error-installing-swak4foam-5.html#post466025]
+
+* [http://www.cfd-online.com/Forums/openfoam-installation/127128-openfoam-32-bit-machine.html#post465381]
+
+* []
+
+* []
+
+* []
+
+* []
+
+* []
+
+* []
+
 
 ==== Threads and posts that I won't be able to answer any time soon: ====
 
