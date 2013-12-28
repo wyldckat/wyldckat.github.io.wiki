@@ -19,7 +19,6 @@ Mostly, I'm dealing with the [http://www.cfd-online.com/Forums/openfoam/ OpenFOA
 
 
 * [http://www.cfd-online.com/Forums/openfoam-paraview/116922-plot-cp-airfoils.html#post464599]
-* [http://www.cfd-online.com/Forums/openfoam-pre-processing/126994-buggy-twophaseeulerfoam-turbulence-model.html#post464380]
 
 * [http://www.cfd-online.com/Forums/openfoam-solving/127310-boundary-condition-mapped-fields-openfoam.html#post467808]
 
