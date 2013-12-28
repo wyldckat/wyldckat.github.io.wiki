@@ -17,7 +17,6 @@ Mostly, I'm dealing with the [http://www.cfd-online.com/Forums/openfoam/ OpenFOA
 
 * [http://www.cfd-online.com/Forums/paraview/127466-pvbatch-how-can-i-check-if-truly-running-parallel.html]
 
-* [http://www.cfd-online.com/Forums/openfoam/127438-turek-hron-video-simulation-problem.html#post465998]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/127342-loop-through-vtk-files-different-time-step-samples.html]
 
 * [http://www.cfd-online.com/Forums/openfoam/126666-time-temperature-dependent-viscosity.html#post465560]
