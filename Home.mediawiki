@@ -18,9 +18,6 @@ Mostly, I'm dealing with the [http://www.cfd-online.com/Forums/openfoam/ OpenFOA
 * [http://www.cfd-online.com/Forums/paraview/127466-pvbatch-how-can-i-check-if-truly-running-parallel.html]
 
 
-* [http://www.cfd-online.com/Forums/openfoam/126666-time-temperature-dependent-viscosity.html#post465560]
-* [http://www.cfd-online.com/Forums/openfoam-installation/127183-building-openfoam-2-2-x-usr-local-where-changes-necessary-ubuntu.html#post465551]
-* [http://www.cfd-online.com/Forums/openfoam-installation-windows-mac/127281-mac-os-x-extrudemesh-addr2line4mac-py.html#post465522]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/117601-edit-linear-solver-2.html#post465397]
 
 * [http://www.cfd-online.com/Forums/openfoam-pre-processing/122375-simple-open-channel-flow-inlet-outlet-periodic-2.html#post464874]
