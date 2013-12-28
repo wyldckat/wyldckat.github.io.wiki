@@ -25,7 +25,6 @@ Mostly, I'm dealing with the [http://www.cfd-online.com/Forums/openfoam/ OpenFOA
 ** Want to first try something out... namely to use the source code from apt-get and the dev packages from apt-get and build the ParaView plug-in with it.
 
 
-* [http://www.cfd-online.com/Forums/openfoam-programming-development/127587-error-occurred-when-compiling-new-application-based-chtmultiregionsimplefoam.html#post467779]
 * [http://www.cfd-online.com/Forums/openfoam-post-processing/127909-sample-utility-u-yields-different-results-simple-scotch-etc.html#post467720]
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/118174-openfoam-installation-navalfoam.html#post464430]
