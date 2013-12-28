@@ -2,7 +2,7 @@
 
 This is where I place some quick mental notes and share with other people what I'm up to.
 
-Mostly, I'm dealing with the [OpenFOAM forum at CFD-Online](http://www.cfd-online.com/Forums/openfoam/), but there could be other topics as well.
+Mostly, I'm dealing with the [http://www.cfd-online.com/Forums/openfoam/ OpenFOAM forum at CFD-Online], but there could be other topics as well.
 
 === Availability to answer questions on the CFD-Online forum ===
 
