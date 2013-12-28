@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/bin/sh -e
 
 cd ${0%/*} || exit 1
 
