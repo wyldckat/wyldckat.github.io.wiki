@@ -26,7 +26,6 @@ Mostly, I'm dealing with the [http://www.cfd-online.com/Forums/openfoam/ OpenFOA
 # [http://www.cfd-online.com/Forums/openfoam-installation/118174-openfoam-installation-navalfoam.html#post464430]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/127891-wallheatflux-utility-chtmultiregionfoam-solver.html#post467755]
 # [http://www.cfd-online.com/Forums/openfoam-solving/111926-questions-dynamictopofvmesh-3.html#post460627]
-# [http://www.cfd-online.com/Forums/openfoam-programming-development/78918-convert-dimensioned-double-double.html#post467411]
 # [http://www.cfd-online.com/Forums/openfoam/103813-parabolic-boundary-condition-openfoam.html#post467408]
 # [http://www.cfd-online.com/Forums/openfoam/106731-chtmultiregionfoam-unequal-temperature-coupled-patches.html#post467201]
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/101972-wallheatflux-utility-incompressible-case-2.html#post467061]
