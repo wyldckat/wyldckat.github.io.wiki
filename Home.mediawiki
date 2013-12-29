@@ -11,65 +11,38 @@ Mostly, I'm dealing with the [http://www.cfd-online.com/Forums/openfoam/ OpenFOA
 
 ==== Threads and posts I still want to answer to: ====
 
-* [http://www.cfd-online.com/Forums/openfoam-installation/127815-foam-extend-3-0-installation.html]
-** [http://openfoamwiki.net/index.php/Installation/Linux/foam-extend-3.0] - Ubuntu 12.04 and 13.10
-** Create version logo for the foam extend 3.0...
-
-* [http://www.cfd-online.com/Forums/openfoam-paraview/127544-iso_concentration-contours.html]
-
-* [http://www.cfd-online.com/Forums/openfoam-solving/127310-boundary-condition-mapped-fields-openfoam-2.html#post467984]
-
-* [http://www.cfd-online.com/Forums/openfoam-programming-development/127587-error-occurred-when-compiling-new-application-based-chtmultiregionsimplefoam.html#post467985]
-
-* [http://www.cfd-online.com/Forums/paraview/127466-pvbatch-how-can-i-check-if-truly-running-parallel.html]
-
-* [http://www.cfd-online.com/Forums/engrid/127481-core-dump-engrid-machine-limitation.html#post467656]
-
-* [http://www.cfd-online.com/Forums/openfoam-paraview/116922-plot-cp-airfoils.html#post464599] - related threads:
-** [http://www.cfd-online.com/Forums/paraview/127299-contour-plot-turbulent-intensity-paraview.html]
-** [http://www.cfd-online.com/Forums/paraview/127056-how-two-plot-vlocity-profile-airfoils-airfoil.html]
-
-
-* [http://www.cfd-online.com/Forums/openfoam-installation/127760-paraview-version-update-errors.html#post467856]
-** Want to first try something out... namely to use the source code from apt-get and the dev packages from apt-get and build the ParaView plug-in with it.
-
-* [http://www.cfd-online.com/Forums/openfoam/126652-conjugate-heat-transfer-openfoam.html#post467875]
-
-* [http://www.cfd-online.com/Forums/openfoam-post-processing/127909-sample-utility-u-yields-different-results-simple-scotch-etc.html#post467720]
-
-* [http://www.cfd-online.com/Forums/openfoam-installation/118174-openfoam-installation-navalfoam.html#post464430]
-
-* [http://www.cfd-online.com/Forums/openfoam-programming-development/127891-wallheatflux-utility-chtmultiregionfoam-solver.html#post467755]
-
-* [http://www.cfd-online.com/Forums/openfoam-solving/111926-questions-dynamictopofvmesh-3.html#post460627]
-
-* [http://www.cfd-online.com/Forums/openfoam-programming-development/78918-convert-dimensioned-double-double.html#post467411]
-
-* [http://www.cfd-online.com/Forums/openfoam/103813-parabolic-boundary-condition-openfoam.html#post467408]
-
-* [http://www.cfd-online.com/Forums/openfoam/106731-chtmultiregionfoam-unequal-temperature-coupled-patches.html#post467201]
-
-* [http://www.cfd-online.com/Forums/openfoam-post-processing/101972-wallheatflux-utility-incompressible-case-2.html#post467061]
-
-* [http://www.cfd-online.com/Forums/lounge/127062-correction-grub-after-installing-windows-xp-8-a.html#post467053]
-
-* [http://www.cfd-online.com/Forums/openfoam-post-processing/126102-get-values-scalar-matrix.html#post466766]
-
-* [http://www.cfd-online.com/Forums/openfoam-solving/117268-decomposepar-pointfield-2.html#post466727]
-
-* [http://www.cfd-online.com/Forums/openfoam-meshing-blockmesh/126693-geometries-blockmesh.html#post466726]
-
-* [http://www.cfd-online.com/Forums/openfoam-solving/127502-running-mpi-2-laptops.html#post466647]
-
-* [http://www.cfd-online.com/Forums/openfoam-installation-windows-mac/127464-installing-opemfoam-windows-7-64-a.html#post466568]
-
-* [http://www.cfd-online.com/Forums/openfoam/96450-point-interpolation.html#post466318]
-
-* [http://www.cfd-online.com/Forums/openfoam/99920-pimpledymfoam-simulation-keeps-blowing-up-4.html#post466055]
-
-* [http://www.cfd-online.com/Forums/openfoam-installation/113239-error-installing-swak4foam-5.html#post466025]
-
-* [http://www.cfd-online.com/Forums/openfoam-installation/127128-openfoam-32-bit-machine.html#post465381]
+# [http://www.cfd-online.com/Forums/openfoam-installation/127815-foam-extend-3-0-installation.html]
+#* [http://openfoamwiki.net/index.php/Installation/Linux/foam-extend-3.0] - Ubuntu 12.04 and 13.10
+#* Create version logo for the foam extend 3.0...
+# [http://www.cfd-online.com/Forums/openfoam-paraview/127544-iso_concentration-contours.html]
+# [http://www.cfd-online.com/Forums/openfoam-solving/127310-boundary-condition-mapped-fields-openfoam-2.html#post467984]
+# [http://www.cfd-online.com/Forums/openfoam-programming-development/127587-error-occurred-when-compiling-new-application-based-chtmultiregionsimplefoam.html#post467985]
+# [http://www.cfd-online.com/Forums/paraview/127466-pvbatch-how-can-i-check-if-truly-running-parallel.html]
+# [http://www.cfd-online.com/Forums/engrid/127481-core-dump-engrid-machine-limitation.html#post467656]
+# [http://www.cfd-online.com/Forums/openfoam-paraview/116922-plot-cp-airfoils.html#post464599] - related threads:
+#* [http://www.cfd-online.com/Forums/paraview/127299-contour-plot-turbulent-intensity-paraview.html]
+#* [http://www.cfd-online.com/Forums/paraview/127056-how-two-plot-vlocity-profile-airfoils-airfoil.html]
+# [http://www.cfd-online.com/Forums/openfoam-installation/127760-paraview-version-update-errors.html#post467856]
+#* Want to first try something out... namely to use the source code from apt-get and the dev packages from apt-get and build the ParaView plug-in with it.
+# [http://www.cfd-online.com/Forums/openfoam/126652-conjugate-heat-transfer-openfoam.html#post467875]
+# [http://www.cfd-online.com/Forums/openfoam-post-processing/127909-sample-utility-u-yields-different-results-simple-scotch-etc.html#post467720]
+# [http://www.cfd-online.com/Forums/openfoam-installation/118174-openfoam-installation-navalfoam.html#post464430]
+# [http://www.cfd-online.com/Forums/openfoam-programming-development/127891-wallheatflux-utility-chtmultiregionfoam-solver.html#post467755]
+# [http://www.cfd-online.com/Forums/openfoam-solving/111926-questions-dynamictopofvmesh-3.html#post460627]
+# [http://www.cfd-online.com/Forums/openfoam-programming-development/78918-convert-dimensioned-double-double.html#post467411]
+# [http://www.cfd-online.com/Forums/openfoam/103813-parabolic-boundary-condition-openfoam.html#post467408]
+# [http://www.cfd-online.com/Forums/openfoam/106731-chtmultiregionfoam-unequal-temperature-coupled-patches.html#post467201]
+# [http://www.cfd-online.com/Forums/openfoam-post-processing/101972-wallheatflux-utility-incompressible-case-2.html#post467061]
+# [http://www.cfd-online.com/Forums/lounge/127062-correction-grub-after-installing-windows-xp-8-a.html#post467053]
+# [http://www.cfd-online.com/Forums/openfoam-post-processing/126102-get-values-scalar-matrix.html#post466766]
+# [http://www.cfd-online.com/Forums/openfoam-solving/117268-decomposepar-pointfield-2.html#post466727]
+# [http://www.cfd-online.com/Forums/openfoam-meshing-blockmesh/126693-geometries-blockmesh.html#post466726]
+# [http://www.cfd-online.com/Forums/openfoam-solving/127502-running-mpi-2-laptops.html#post466647]
+# [http://www.cfd-online.com/Forums/openfoam-installation-windows-mac/127464-installing-opemfoam-windows-7-64-a.html#post466568]
+# [http://www.cfd-online.com/Forums/openfoam/96450-point-interpolation.html#post466318]
+# [http://www.cfd-online.com/Forums/openfoam/99920-pimpledymfoam-simulation-keeps-blowing-up-4.html#post466055]
+# [http://www.cfd-online.com/Forums/openfoam-installation/113239-error-installing-swak4foam-5.html#post466025]
+# [http://www.cfd-online.com/Forums/openfoam-installation/127128-openfoam-32-bit-machine.html#post465381]
 
 
 
