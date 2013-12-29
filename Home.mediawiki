@@ -22,7 +22,6 @@ Mostly, I'm dealing with the [http://www.cfd-online.com/Forums/openfoam/ OpenFOA
 #* [http://www.cfd-online.com/Forums/paraview/127056-how-two-plot-vlocity-profile-airfoils-airfoil.html]
 # [http://www.cfd-online.com/Forums/openfoam-installation/127760-paraview-version-update-errors.html#post467856]
 #* Want to first try something out... namely to use the source code from apt-get and the dev packages from apt-get and build the ParaView plug-in with it.
-# [http://www.cfd-online.com/Forums/openfoam/126652-conjugate-heat-transfer-openfoam.html#post467875]
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/127909-sample-utility-u-yields-different-results-simple-scotch-etc.html#post467720]
 # [http://www.cfd-online.com/Forums/openfoam-installation/118174-openfoam-installation-navalfoam.html#post464430]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/127891-wallheatflux-utility-chtmultiregionfoam-solver.html#post467755]
