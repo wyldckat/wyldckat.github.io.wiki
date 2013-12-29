@@ -19,6 +19,8 @@ Mostly, I'm dealing with the [http://www.cfd-online.com/Forums/openfoam/ OpenFOA
 
 * [http://www.cfd-online.com/Forums/openfoam-solving/127310-boundary-condition-mapped-fields-openfoam-2.html#post467984]
 
+* [http://www.cfd-online.com/Forums/openfoam-programming-development/127587-error-occurred-when-compiling-new-application-based-chtmultiregionsimplefoam.html#post467985]
+
 * [http://www.cfd-online.com/Forums/paraview/127466-pvbatch-how-can-i-check-if-truly-running-parallel.html]
 
 * [http://www.cfd-online.com/Forums/engrid/127481-core-dump-engrid-machine-limitation.html#post467656]
