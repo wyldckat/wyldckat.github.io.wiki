@@ -14,6 +14,7 @@ Mostly, I'm dealing with the [http://www.cfd-online.com/Forums/openfoam/ OpenFOA
 # [http://www.cfd-online.com/Forums/openfoam-installation/127815-foam-extend-3-0-installation.html]
 #* [http://openfoamwiki.net/index.php/Installation/Linux/foam-extend-3.0] - Ubuntu 12.04, 12.10 and 13.10
 #** Currently ongoing...
+#** Depends on swak4Foam 0.3.0 to be released: [http://sourceforge.net/apps/mantisbt/openfoam-extend/view.php?id=193]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/127587-error-occurred-when-compiling-new-application-based-chtmultiregionsimplefoam.html#post467985]
 # [http://www.cfd-online.com/Forums/paraview/127466-pvbatch-how-can-i-check-if-truly-running-parallel.html]
 # [http://www.cfd-online.com/Forums/engrid/127481-core-dump-engrid-machine-limitation.html#post467656]
