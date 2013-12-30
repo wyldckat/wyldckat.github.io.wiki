@@ -6,15 +6,13 @@ Mostly, I'm dealing with the [http://www.cfd-online.com/Forums/openfoam/ OpenFOA
 
 === Availability to answer questions on the CFD-Online forum ===
 
-* I'm on vacation till January 5th, 2014. I should be able to answer most of the questions on the list below.
+'''I'm on vacation till January 5th, 2014. I should be able to answer most of the questions on the list below.'''
 
 
 ==== Threads and posts I still want to answer to: ====
 
-# [http://www.cfd-online.com/Forums/openfoam-installation/127815-foam-extend-3-0-installation.html]
-#* [http://openfoamwiki.net/index.php/Installation/Linux/foam-extend-3.0] - Ubuntu 13.10
-#** Currently ongoing...
-#** Depends on swak4Foam 0.3.0 to be released: [http://sourceforge.net/apps/mantisbt/openfoam-extend/view.php?id=193]
+# [http://openfoamwiki.net/index.php/Installation/Linux]
+#* Adapt the new instructions for using ''alias'' and more clearer switch to root and back, as written here: [http://openfoamwiki.net/index.php/Installation/Linux/foam-extend-3.0/Ubuntu#Ubuntu_13.10]
 # [http://www.openfoam.org/mantisbt/view.php?id=890]
 #* The idea is to try and install the Deb packages in Debian Wheezy.
 # [http://www.cfd-online.com/Forums/openfoam-paraview/116922-plot-cp-airfoils.html#post464599] - related threads:
