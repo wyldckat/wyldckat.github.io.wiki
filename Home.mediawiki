@@ -21,6 +21,7 @@ Mostly, I'm dealing with the [http://www.cfd-online.com/Forums/openfoam/ OpenFOA
 # [http://www.cfd-online.com/Forums/openfoam-paraview/116922-plot-cp-airfoils.html#post464599] - related threads:
 #* [http://www.cfd-online.com/Forums/paraview/127299-contour-plot-turbulent-intensity-paraview.html]
 #* [http://www.cfd-online.com/Forums/paraview/127056-how-two-plot-vlocity-profile-airfoils-airfoil.html]
+#* [http://www.cfd-online.com/Forums/openfoam-post-processing/124765-how-can-plot-velocity-profile-airfoil-over-line.html#post465338]
 # [http://www.cfd-online.com/Forums/openfoam-installation/127760-paraview-version-update-errors.html#post467856]
 #* Want to first try something out... namely to use the source code from apt-get and the dev packages from apt-get and build the ParaView plug-in with it.
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/127909-sample-utility-u-yields-different-results-simple-scotch-etc.html#post467720]
@@ -31,14 +32,14 @@ Mostly, I'm dealing with the [http://www.cfd-online.com/Forums/openfoam/ OpenFOA
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/126102-get-values-scalar-matrix.html#post466766]
 # [http://www.cfd-online.com/Forums/openfoam-solving/117268-decomposepar-pointfield-2.html#post466727]
 # [http://www.cfd-online.com/Forums/openfoam-solving/127502-running-mpi-2-laptops.html#post466647]
-# [http://www.cfd-online.com/Forums/openfoam/96450-point-interpolation.html#post466318]
 # [http://www.cfd-online.com/Forums/openfoam/99920-pimpledymfoam-simulation-keeps-blowing-up-4.html#post466055]
-# [http://www.cfd-online.com/Forums/openfoam-installation/113239-error-installing-swak4foam-5.html#post466025]
-# [http://www.cfd-online.com/Forums/openfoam-installation/127128-openfoam-32-bit-machine.html#post465381]
 
 
 
 ==== Threads and posts that I won't be able to answer any time soon: ====
+
+* [http://www.cfd-online.com/Forums/openfoam-installation/113239-error-installing-swak4foam-5.html#post466025]
+** The stand-by here is that some testing is needed to confirm this. Better wait for swak4Foam 0.3.0 to be released first.
 
 * [http://www.openfoam.org/mantisbt/view.php?id=793]
 ** Needs Debian Sid
