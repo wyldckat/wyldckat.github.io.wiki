@@ -30,7 +30,6 @@ Mostly, I'm dealing with the [http://www.cfd-online.com/Forums/openfoam/ OpenFOA
 # [http://www.cfd-online.com/Forums/openfoam-installation/118174-openfoam-installation-navalfoam.html#post464430]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/127891-wallheatflux-utility-chtmultiregionfoam-solver.html#post467755]
 # [http://www.cfd-online.com/Forums/openfoam-solving/111926-questions-dynamictopofvmesh-3.html#post460627]
-# Gotta check what attachMesh does. It might fix the problem with stitchMesh not being able to stitch in certain occasions.
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/126102-get-values-scalar-matrix.html#post468096]
 #* Need to figure out how to add to the sampling library, the ability to sample cellSet, faceSet and pointSet data.
 # [http://www.cfd-online.com/Forums/paraview/127466-pvbatch-how-can-i-check-if-truly-running-parallel.html]
