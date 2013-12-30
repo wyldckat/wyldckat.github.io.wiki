@@ -30,6 +30,7 @@ Mostly, I'm dealing with the [http://www.cfd-online.com/Forums/openfoam/ OpenFOA
 # [http://www.cfd-online.com/Forums/openfoam-solving/111926-questions-dynamictopofvmesh-3.html#post460627]
 # [http://www.cfd-online.com/Forums/lounge/127062-correction-grub-after-installing-windows-xp-8-a.html#post467053]
 # [http://www.cfd-online.com/Forums/openfoam/99920-pimpledymfoam-simulation-keeps-blowing-up-4.html#post466055]
+# [http://www.cfd-online.com/Forums/openfoam/127194-fluid-structure-interaction-turek-hron-case.html#post468107]
 # [http://www.openfoam.org/mantisbt/view.php?id=890]
 #* The idea is to try and install the Deb packages in Debian Wheezy.
 # Gotta check what attachMesh does. It might fix the problem with stitchMesh not being able to stitch in certain occasions.
