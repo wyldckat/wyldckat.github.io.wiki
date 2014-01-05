@@ -36,6 +36,8 @@ Postponed to some time in the near future:
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/115234-chtmultiregionfoam-cyclic-bc.html]
 #* To try cyclicAMI. Related to [http://www.openfoam.org/mantisbt/view.php?id=1121]
 # [http://www.cfd-online.com/Forums/openfoam-meshing/76354-compile-boundary-condition-new-dynamic-library.html#post468496]
+# [http://www.openfoam.org/mantisbt/view.php?id=1123]
+#* The objective is to create something similar to foamFormatConvert, but meant for updating dimensions to the 7 element vectors.
 
 
 ==== Threads and posts that I won't be able to answer any time soon: ====
