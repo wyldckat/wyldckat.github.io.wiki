@@ -11,6 +11,7 @@ Mostly, I'm dealing with the [http://www.cfd-online.com/Forums/openfoam/ OpenFOA
 
 ==== Threads and posts I still want to answer to: ====
 
+# [http://www.cfd-online.com/Forums/openfoam/106545-irregular-model-simulation-chtmultiregionfoam-2.html#post468654]
 # [http://www.cfd-online.com/Forums/openfoam-installation/127760-paraview-version-update-errors.html#post467856]
 #* Want to first try something out... namely to use the source code from apt-get and the dev packages from apt-get and build the ParaView plug-in with it.
 # [http://www.cfd-online.com/Forums/openfoam-solving/127310-boundary-condition-mapped-fields-openfoam-2.html#post468439]
