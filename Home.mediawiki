@@ -11,7 +11,6 @@ Mostly, I'm dealing with the [http://www.cfd-online.com/Forums/openfoam/ OpenFOA
 
 ==== Threads and posts I still want to answer to: ====
 
-# [http://www.cfd-online.com/Forums/openfoam-programming-development/127891-wallheatflux-utility-chtmultiregionfoam-solver.html#post467755]
 # [http://www.cfd-online.com/Forums/openfoam-paraview/116922-plot-cp-airfoils.html#post464599] - related threads:
 #* [http://www.cfd-online.com/Forums/paraview/127299-contour-plot-turbulent-intensity-paraview.html]
 #* [http://www.cfd-online.com/Forums/paraview/127056-how-two-plot-vlocity-profile-airfoils-airfoil.html]
