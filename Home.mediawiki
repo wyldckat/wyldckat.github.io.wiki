@@ -11,6 +11,8 @@ Mostly, I'm dealing with the [http://www.cfd-online.com/Forums/openfoam/ OpenFOA
 
 ==== Threads and posts I still want to answer to: ====
 
+# [http://www.cfd-online.com/Forums/openfoam-installation/127760-paraview-version-update-errors.html#post467856]
+#* Want to first try something out... namely to use the source code from apt-get and the dev packages from apt-get and build the ParaView plug-in with it.
 # [http://www.cfd-online.com/Forums/openfoam-solving/127310-boundary-condition-mapped-fields-openfoam-2.html#post468439]
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/128034-acoustic-post-processing-matlab-results-openfoam.html#post468433]
 # [http://www.cfd-online.com/Forums/openfoam/126652-conjugate-heat-transfer-openfoam-2.html#post468404]
@@ -20,8 +22,6 @@ Mostly, I'm dealing with the [http://www.cfd-online.com/Forums/openfoam/ OpenFOA
 #* [http://www.cfd-online.com/Forums/paraview/127056-how-two-plot-vlocity-profile-airfoils-airfoil.html]
 #* [http://www.cfd-online.com/Forums/openfoam-post-processing/124765-how-can-plot-velocity-profile-airfoil-over-line.html#post465338]
 #* [http://www.cfd-online.com/Forums/openfoam-paraview/103126-why-cant-i-get-streamlines-paraview.html#post468109]
-# [http://www.cfd-online.com/Forums/openfoam-installation/127760-paraview-version-update-errors.html#post467856]
-#* Want to first try something out... namely to use the source code from apt-get and the dev packages from apt-get and build the ParaView plug-in with it.
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/127909-sample-utility-u-yields-different-results-simple-scotch-etc.html#post467720]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/127891-wallheatflux-utility-chtmultiregionfoam-solver.html#post467755]
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/126102-get-values-scalar-matrix.html#post468096]
