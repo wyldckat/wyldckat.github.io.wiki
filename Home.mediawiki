@@ -30,6 +30,7 @@ Mostly, I'm dealing with the [http://www.cfd-online.com/Forums/openfoam/ OpenFOA
 # [http://www.cfd-online.com/Forums/openfoam-solving/119231-how-map-fields-openfoam-using-utility.html#post469197]
 #* [http://www.cfd-online.com/Forums/openfoam/105787-mapfield-same-mesh-one-more-patch.html#post469198]
 # [http://www.cfd-online.com/Forums/openfoam-solving/126777-chtmultiregionsimplefoam-heat-source-not-boundary.html#post468777]
+# [http://www.cfd-online.com/Forums/openfoam-solving/121576-big-difference-between-clocktime-executiontime.html#post469520]
 
 ==== Threads and posts that I won't be able to answer any time soon: ====
 
