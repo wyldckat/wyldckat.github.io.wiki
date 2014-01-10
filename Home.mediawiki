@@ -32,6 +32,7 @@ Mostly, I'm dealing with the [http://www.cfd-online.com/Forums/openfoam/ OpenFOA
 # [http://www.cfd-online.com/Forums/openfoam-solving/126777-chtmultiregionsimplefoam-heat-source-not-boundary.html#post468777]
 # [http://www.cfd-online.com/Forums/openfoam-solving/121576-big-difference-between-clocktime-executiontime.html#post469520]
 
+
 ==== Threads and posts that I won't be able to answer any time soon: ====
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/113239-error-installing-swak4foam-5.html#post466025]
@@ -60,3 +61,4 @@ Mostly, I'm dealing with the [http://www.cfd-online.com/Forums/openfoam/ OpenFOA
 
 * [http://www.openfoam.org/mantisbt/view.php?id=321]
 ** Instructions on what to do on git rebuild options...
+** "rmdepall" and "rmoall" might come in handy...
