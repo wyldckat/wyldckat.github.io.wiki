@@ -24,7 +24,11 @@ Mostly, I'm dealing with the [http://www.cfd-online.com/Forums/openfoam/ OpenFOA
 # [http://www.cfd-online.com/Forums/openfoam-meshing/76354-compile-boundary-condition-new-dynamic-library.html#post468496]
 # [http://www.openfoam.org/mantisbt/view.php?id=1123]
 #* The objective is to create something similar to foamFormatConvert, but meant for updating dimensions to the 7 element vectors.
+# [http://www.cfd-online.com/Forums/openfoam/117857-yplusles.html#post469155]
+# [http://www.cfd-online.com/Forums/openfoam/126652-conjugate-heat-transfer-openfoam-2.html#post468840]
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/122375-simple-open-channel-flow-inlet-outlet-periodic-2.html#post469297]
+# [http://www.cfd-online.com/Forums/openfoam-solving/119231-how-map-fields-openfoam-using-utility.html#post469197]
+#* [http://www.cfd-online.com/Forums/openfoam/105787-mapfield-same-mesh-one-more-patch.html#post469198]
 
 ==== Threads and posts that I won't be able to answer any time soon: ====
 
