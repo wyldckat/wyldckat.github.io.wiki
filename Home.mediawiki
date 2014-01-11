@@ -17,11 +17,9 @@ Mostly, I'm dealing with the [http://www.cfd-online.com/Forums/openfoam/ OpenFOA
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/128034-acoustic-post-processing-matlab-results-openfoam.html#post468433]
 # [http://www.cfd-online.com/Forums/engrid/127481-core-dump-engrid-machine-limitation.html#post467656]
 # [http://www.cfd-online.com/Forums/openfoam-solving/111926-questions-dynamictopofvmesh-3.html#post460627]
-# [http://www.cfd-online.com/Forums/openfoam-installation/118174-openfoam-installation-navalfoam.html#post464430]
 # [http://www.cfd-online.com/Forums/paraview/127466-pvbatch-how-can-i-check-if-truly-running-parallel.html]
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/115234-chtmultiregionfoam-cyclic-bc.html]
 #* To try cyclicAMI. Related to [http://www.openfoam.org/mantisbt/view.php?id=1121]
-# [http://www.cfd-online.com/Forums/openfoam-meshing/76354-compile-boundary-condition-new-dynamic-library.html#post468496]
 # [http://www.openfoam.org/mantisbt/view.php?id=1123]
 #* The objective is to create something similar to foamFormatConvert, but meant for updating dimensions to the 7 element vectors.
 # [http://www.cfd-online.com/Forums/openfoam/117857-yplusles.html#post469155]
