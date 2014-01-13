@@ -6,7 +6,7 @@ Mostly, I'm dealing with the [http://www.cfd-online.com/Forums/openfoam/ OpenFOA
 
 === Availability to answer questions on the CFD-Online forum ===
 
-'''Working all week, till 11th of January and including. Don't expect many answers on the 12th of January :('''
+'''Working all week, till 18th of January and including. Don't expect many answers on the 19th of January :('''
 
 
 ==== Threads and posts I still want to answer to: ====
