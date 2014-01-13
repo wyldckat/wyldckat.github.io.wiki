@@ -31,7 +31,8 @@ Mostly, I'm dealing with the [http://www.cfd-online.com/Forums/openfoam/ OpenFOA
 #* Reference: [http://www.cfd-online.com/Forums/openfoam-installation/121996-error-installing-openfoam-2-2-0-centos-6-4-a.html#post469530]
 # [http://www.cfd-online.com/Forums/openfoam-meshing-other/106041-how-get-rid-internal-walls-surfaces.html#post469698]
 # [http://www.cfd-online.com/Forums/openfoam/92884-adding-side-force-forcecoeffs-c.html#post469834]
-
+# [http://www.cfd-online.com/Forums/paraview/116477-limiting-streamlines-using-surfacelic-plugin.html#post469813]
+#* [http://www.cfd-online.com/Forums/paraview/103643-skin-friction-lines.html#post469806]
 
 ==== Threads and posts that I won't be able to answer any time soon: ====
 
