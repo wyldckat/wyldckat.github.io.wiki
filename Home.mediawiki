@@ -36,7 +36,10 @@ Mostly, I'm dealing with the [http://www.cfd-online.com/Forums/openfoam/ OpenFOA
 # [http://www.cfd-online.com/Forums/openfoam-installation-windows-mac/128599-how-run-foam-extend-3-0-macosx.html]
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/123854-how-implement-regionsizedistribution.html#post470374]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/72558-dakota-openfoam.html#post470255]
-
+# [http://www.cfd-online.com/Forums/openfoam-post-processing/91473-tecplot-360-2011-r2-preview-openfoam-data-loader-available-evaluation-2.html#post469998]
+# [http://www.cfd-online.com/Forums/openfoam-solving/128112-problems-surfacescalafield.html#post469890]
+# [http://www.cfd-online.com/Forums/openfoam-pre-processing/116270-boundary-conditions-internal-faces.html#post469898]
+# [http://www.cfd-online.com/Forums/openfoam-installation/128436-smooth-installation-foam-3-0-extend-opensuse-13-1-64-bits.html#post469893]
 
 ==== Threads and posts that I won't be able to answer any time soon: ====
 
