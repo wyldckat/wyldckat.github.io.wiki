@@ -40,6 +40,7 @@ Mostly, I'm dealing with the [http://www.cfd-online.com/Forums/openfoam/ OpenFOA
 # [http://www.cfd-online.com/Forums/openfoam-solving/128112-problems-surfacescalafield.html#post469890]
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/116270-boundary-conditions-internal-faces.html#post469898]
 # [http://www.cfd-online.com/Forums/openfoam-installation/128436-smooth-installation-foam-3-0-extend-opensuse-13-1-64-bits.html#post469893]
+# [http://www.cfd-online.com/Forums/paraview/128453-paraview-after-installation-problem-illegal-instruction-core-dumped.html]
 
 ==== Threads and posts that I won't be able to answer any time soon: ====
 
