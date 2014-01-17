@@ -11,6 +11,7 @@ Mostly, I'm dealing with the [http://www.cfd-online.com/Forums/openfoam/ OpenFOA
 
 ==== Threads and posts I still want to answer to: ====
 
+# [http://www.cfd-online.com/Forums/openfoam-post-processing/126817-how-many-probes-can-i-have-simulation.html#post470530]
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/126102-get-values-scalar-matrix.html#post468096]
 #* Need to figure out how to add to the sampling library, the ability to sample cellSet, faceSet and pointSet data.
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/128034-acoustic-post-processing-matlab-results-openfoam.html#post468433]
@@ -41,6 +42,8 @@ Mostly, I'm dealing with the [http://www.cfd-online.com/Forums/openfoam/ OpenFOA
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/116270-boundary-conditions-internal-faces.html#post469898]
 # [http://www.cfd-online.com/Forums/openfoam-installation/128436-smooth-installation-foam-3-0-extend-opensuse-13-1-64-bits.html#post469893]
 # [http://www.cfd-online.com/Forums/paraview/128453-paraview-after-installation-problem-illegal-instruction-core-dumped.html]
+# [http://www.cfd-online.com/Forums/openfoam-paraview/104859-problem-switching-terminal-paraview.html#post470443]
+
 
 ==== Threads and posts that I won't be able to answer any time soon: ====
 
