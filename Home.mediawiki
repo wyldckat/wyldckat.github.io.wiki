@@ -6,7 +6,7 @@ Mostly, I'm dealing with the [http://www.cfd-online.com/Forums/openfoam/ OpenFOA
 
 === Availability to answer questions on the CFD-Online forum ===
 
-'''Working all week, till 18th of January and including. Don't expect many answers on the 19th of January :('''
+'''Limited amount of posts will be done on the 18th and 19th of January.'''
 
 
 ==== Threads and posts I still want to answer to: ====
@@ -33,8 +33,6 @@ Mostly, I'm dealing with the [http://www.cfd-online.com/Forums/openfoam/ OpenFOA
 #* Reference: [http://www.cfd-online.com/Forums/openfoam-installation/121996-error-installing-openfoam-2-2-0-centos-6-4-a.html#post469530]
 # [http://www.cfd-online.com/Forums/openfoam-meshing-other/106041-how-get-rid-internal-walls-surfaces.html#post469698]
 # [http://www.cfd-online.com/Forums/openfoam/92884-adding-side-force-forcecoeffs-c.html#post469834]
-# [http://www.cfd-online.com/Forums/paraview/116477-limiting-streamlines-using-surfacelic-plugin.html#post469813]
-#* [http://www.cfd-online.com/Forums/paraview/103643-skin-friction-lines.html#post469806]
 # [http://www.cfd-online.com/Forums/openfoam-installation-windows-mac/128599-how-run-foam-extend-3-0-macosx.html]
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/123854-how-implement-regionsizedistribution.html#post470374]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/72558-dakota-openfoam.html#post470255]
