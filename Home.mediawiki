@@ -11,12 +11,13 @@ Mostly, I'm dealing with the [http://www.cfd-online.com/Forums/openfoam/ OpenFOA
 
 ==== Threads and posts I still want to answer to: ====
 
+Ongoing:
 # [http://www.cfd-online.com/Forums/openfoam-installation/121996-error-installing-openfoam-2-2-0-centos-6-4-a.html#post470562]
+
+TODO:
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/126102-get-values-scalar-matrix.html#post468096]
 #* Need to figure out how to add to the sampling library, the ability to sample cellSet, faceSet and pointSet data.
 # [http://www.cfd-online.com/Forums/engrid/127481-core-dump-engrid-machine-limitation.html#post467656]
-# [http://www.cfd-online.com/Forums/openfoam-solving/111926-questions-dynamictopofvmesh-3.html#post460627]
-# [http://www.cfd-online.com/Forums/paraview/127466-pvbatch-how-can-i-check-if-truly-running-parallel.html]
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/115234-chtmultiregionfoam-cyclic-bc.html]
 #* To try cyclicAMI. Related to [http://www.openfoam.org/mantisbt/view.php?id=1121]
 # [http://www.openfoam.org/mantisbt/view.php?id=1123]
@@ -42,8 +43,13 @@ Mostly, I'm dealing with the [http://www.cfd-online.com/Forums/openfoam/ OpenFOA
 # [http://www.cfd-online.com/Forums/openfoam-paraview/104859-problem-switching-terminal-paraview.html#post470443]
 # [http://www.cfd-online.com/Forums/openfoam-paraview/127266-streamlines-through-cyclic-patches-paraview.html]
 
+Still want to answer, but either take too long or have low priority:
+# [http://www.cfd-online.com/Forums/paraview/127466-pvbatch-how-can-i-check-if-truly-running-parallel.html]
 
 ==== Threads and posts that I won't be able to answer any time soon: ====
+
+# [http://www.cfd-online.com/Forums/openfoam-solving/111926-questions-dynamictopofvmesh-3.html#post460627]
+#* [http://www.cfd-online.com/Forums/openfoam-solving/110813-mesquite-adaptive-mesh-refinement-coarsening-5.html]
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/113239-error-installing-swak4foam-5.html#post466025]
 ** The stand-by here is that some testing is needed to confirm this. Better wait for swak4Foam 0.3.0 to be released first.
