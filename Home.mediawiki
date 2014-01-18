@@ -18,8 +18,6 @@ TODO:
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/126102-get-values-scalar-matrix.html#post468096]
 #* Need to figure out how to add to the sampling library, the ability to sample cellSet, faceSet and pointSet data.
 # [http://www.cfd-online.com/Forums/engrid/127481-core-dump-engrid-machine-limitation.html#post467656]
-# [http://www.cfd-online.com/Forums/openfoam-pre-processing/115234-chtmultiregionfoam-cyclic-bc.html]
-#* To try cyclicAMI. Related to [http://www.openfoam.org/mantisbt/view.php?id=1121]
 # [http://www.openfoam.org/mantisbt/view.php?id=1123]
 #* The objective is to create something similar to foamFormatConvert, but meant for updating dimensions to the 7 element vectors.
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/122375-simple-open-channel-flow-inlet-outlet-periodic-2.html#post469297]
