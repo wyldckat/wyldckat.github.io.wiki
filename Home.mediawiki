@@ -6,7 +6,7 @@ Mostly, I'm dealing with the [http://www.cfd-online.com/Forums/openfoam/ OpenFOA
 
 === Availability to answer questions on the CFD-Online forum ===
 
-'''Limited amount of posts will be done on the 18th and 19th of January.'''
+'''Limited amount of posts will be answered to on the 25th and 26th of January.'''
 
 
 ==== Threads and posts I still want to answer to: ====
