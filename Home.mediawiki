@@ -38,6 +38,7 @@ TODO:
 # [http://www.cfd-online.com/Forums/openfoam-paraview/104859-problem-switching-terminal-paraview.html#post470443]
 # [http://www.cfd-online.com/Forums/openfoam-paraview/127266-streamlines-through-cyclic-patches-paraview.html]
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/122375-simple-open-channel-flow-inlet-outlet-periodic-2.html#post470854]
+# [http://www.cfd-online.com/Forums/paraview/127037-running-paraview-multiple-cores.html#post470859]
 
 Still want to answer, but either take too long or have low priority:
 # [http://www.cfd-online.com/Forums/paraview/127466-pvbatch-how-can-i-check-if-truly-running-parallel.html]
