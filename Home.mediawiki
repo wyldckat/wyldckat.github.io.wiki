@@ -4,6 +4,9 @@ This is where I place some quick mental notes and share with other people what I
 
 Mostly, I'm dealing with the [http://www.cfd-online.com/Forums/openfoam/ OpenFOAM forum at CFD-Online], but there could be other topics as well.
 
+By the way, if you want to know some of the neat tricks I write about on the forum, check my twitter feed: [https://twitter.com/wyldckat @wyldckat]
+
+
 === Availability to answer questions on the CFD-Online forum ===
 
 '''Limited amount of posts will be answered to on the 25th and 26th of January.'''
@@ -12,7 +15,6 @@ Mostly, I'm dealing with the [http://www.cfd-online.com/Forums/openfoam/ OpenFOA
 ==== Threads and posts I still want to answer to: ====
 
 Ongoing:
-# [http://www.cfd-online.com/Forums/openfoam-paraview/127266-streamlines-through-cyclic-patches-paraview.html]
 
 
 TODO:
