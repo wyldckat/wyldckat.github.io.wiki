@@ -12,7 +12,6 @@ Mostly, I'm dealing with the [http://www.cfd-online.com/Forums/openfoam/ OpenFOA
 ==== Threads and posts I still want to answer to: ====
 
 Ongoing:
-# [http://www.cfd-online.com/Forums/openfoam/92884-adding-side-force-forcecoeffs-c.html#post469834]
 
 
 TODO:
