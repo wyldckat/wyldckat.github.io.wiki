@@ -18,8 +18,6 @@ Ongoing:
 
 
 TODO:
-# [http://www.cfd-online.com/Forums/openfoam-pre-processing/122375-simple-open-channel-flow-inlet-outlet-periodic-2.html#post470854]
-# [http://www.cfd-online.com/Forums/paraview/127037-running-paraview-multiple-cores.html#post470859]
 # [http://www.cfd-online.com/Forums/engrid/128987-exporting-mesh-openfoam-chtmultiregion-case.html#post471862]
 #* Need to check if with 1.4.x it works any better.
 
