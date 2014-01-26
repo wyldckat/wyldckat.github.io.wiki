@@ -12,7 +12,6 @@ Mostly, I'm dealing with the [http://www.cfd-online.com/Forums/openfoam/ OpenFOA
 ==== Threads and posts I still want to answer to: ====
 
 Ongoing:
-# [http://www.cfd-online.com/Forums/openfoam-post-processing/126817-how-many-probes-can-i-have-simulation.html#post471437]
 
 TODO:
 # [http://www.cfd-online.com/Forums/openfoam/117857-yplusles-2.html#post471310]
