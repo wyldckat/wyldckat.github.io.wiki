@@ -12,7 +12,6 @@ Mostly, I'm dealing with the [http://www.cfd-online.com/Forums/openfoam/ OpenFOA
 ==== Threads and posts I still want to answer to: ====
 
 Ongoing:
-# [http://www.cfd-online.com/Forums/openfoam/117857-yplusles-2.html#post471310]
 
 TODO:
 # [http://www.cfd-online.com/Forums/engrid/127481-core-dump-engrid-machine-limitation.html#post467656]
