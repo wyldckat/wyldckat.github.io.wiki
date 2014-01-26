@@ -12,11 +12,10 @@ Mostly, I'm dealing with the [http://www.cfd-online.com/Forums/openfoam/ OpenFOA
 ==== Threads and posts I still want to answer to: ====
 
 Ongoing:
+# [http://www.cfd-online.com/Forums/openfoam/92884-adding-side-force-forcecoeffs-c.html#post469834]
 
 
 TODO:
-# [http://www.cfd-online.com/Forums/openfoam-meshing-other/106041-how-get-rid-internal-walls-surfaces.html#post469698]
-# [http://www.cfd-online.com/Forums/openfoam/92884-adding-side-force-forcecoeffs-c.html#post469834]
 # [http://www.cfd-online.com/Forums/openfoam-installation-windows-mac/128599-how-run-foam-extend-3-0-macosx.html]
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/123854-how-implement-regionsizedistribution.html#post470374]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/72558-dakota-openfoam.html#post470255]
