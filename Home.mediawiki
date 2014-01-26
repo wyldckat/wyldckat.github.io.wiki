@@ -15,11 +15,15 @@ By the way, if you want to know some of the neat tricks I write about on the for
 ==== Threads and posts I still want to answer to: ====
 
 Ongoing:
+# [http://www.cfd-online.com/Forums/openfoam-solving/126777-chtmultiregionsimplefoam-heat-source-not-boundary.html#post468777]
 
 
 TODO:
 # [http://www.cfd-online.com/Forums/engrid/128987-exporting-mesh-openfoam-chtmultiregion-case.html#post471862]
 #* Need to check if with 1.4.x it works any better.
+# [http://www.cfd-online.com/Forums/paraview/127466-pvbatch-how-can-i-check-if-truly-running-parallel.html]
+# [http://www.cfd-online.com/Forums/openfoam-solving/119231-how-map-fields-openfoam-using-utility.html#post469197]
+#* [http://www.cfd-online.com/Forums/openfoam/105787-mapfield-same-mesh-one-more-patch.html#post469198]
 
 Still to answer, but take a long while to deal with:
 # [http://www.cfd-online.com/Forums/engrid/127481-core-dump-engrid-machine-limitation.html#post467656]
@@ -28,13 +32,6 @@ Still to answer, but take a long while to deal with:
 # [http://www.openfoam.org/mantisbt/view.php?id=1123]
 #* The objective is to create something similar to foamFormatConvert, but meant for updating dimensions to the 7 element vectors.
 # [http://www.cfd-online.com/Forums/openfoam-solving/119231-how-map-fields-openfoam-using-utility.html#post469197]
-# Need to figure out what's going on with makeBinutils that is used in the installation instructions at the wiki.
-#* Reference: [http://www.cfd-online.com/Forums/openfoam-installation/121996-error-installing-openfoam-2-2-0-centos-6-4-a.html#post469530]
-
-Still want to answer, but have low priority:
-# [http://www.cfd-online.com/Forums/paraview/127466-pvbatch-how-can-i-check-if-truly-running-parallel.html]
-#* [http://www.cfd-online.com/Forums/openfoam/105787-mapfield-same-mesh-one-more-patch.html#post469198]
-# [http://www.cfd-online.com/Forums/openfoam-solving/126777-chtmultiregionsimplefoam-heat-source-not-boundary.html#post468777]
 
 ==== Threads and posts that I won't be able to answer any time soon: ====
 
