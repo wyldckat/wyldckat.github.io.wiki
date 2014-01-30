@@ -37,6 +37,7 @@ TODO:
 # [http://www.cfd-online.com/Forums/engrid/128987-exporting-mesh-openfoam-chtmultiregion-case.html#post471929]
 #* Need to read the first post once again.
 # [http://www.cfd-online.com/Forums/engrid/128910-problem-extruding-boundary-mesh.html#post471909]
+# [http://www.cfd-online.com/Forums/openfoam-installation/128274-foam-extend-3-0-installed-error-ubuntu-about-thirdparty-allmake-stage4.html#post472635]
 
 Still to answer, but take a long while to deal with:
 # [http://www.cfd-online.com/Forums/engrid/127481-core-dump-engrid-machine-limitation.html#post467656]
