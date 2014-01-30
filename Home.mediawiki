@@ -29,6 +29,14 @@ TODO:
 # [http://www.cfd-online.com/Forums/paraview/116900-plot-spreading-oil-surface-water-over-time.html#post472330]
 # [http://www.cfd-online.com/Forums/openfoam-meshing-other/118984-ccm-mesh-conversion.html#post472288]
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/122375-simple-open-channel-flow-inlet-outlet-periodic-2.html#post472146]
+# [http://www.cfd-online.com/Forums/openfoam-bugs/74028-execflowfunctionobjects.html#post472041]
+#* The idea here is to test on 2.1.x and 2.0.x as well.
+# [http://www.cfd-online.com/Forums/openfoam/106545-irregular-model-simulation-chtmultiregionfoam-3.html#post471993]
+# [http://www.cfd-online.com/Forums/paraview/128838-nan-color-tecplot-data.html#post471949]
+# [http://www.cfd-online.com/Forums/paraview/128843-how-so-suppress-update-steady-objects-new-time-steps.html#post471937]
+# [http://www.cfd-online.com/Forums/engrid/128987-exporting-mesh-openfoam-chtmultiregion-case.html#post471929]
+#* Need to read the first post once again.
+# [http://www.cfd-online.com/Forums/engrid/128910-problem-extruding-boundary-mesh.html#post471909]
 
 Still to answer, but take a long while to deal with:
 # [http://www.cfd-online.com/Forums/engrid/127481-core-dump-engrid-machine-limitation.html#post467656]
