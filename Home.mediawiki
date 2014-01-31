@@ -38,6 +38,8 @@ TODO:
 #* Need to read the first post once again.
 # [http://www.cfd-online.com/Forums/engrid/128910-problem-extruding-boundary-mesh.html#post471909]
 # [http://www.cfd-online.com/Forums/openfoam-installation/128274-foam-extend-3-0-installed-error-ubuntu-about-thirdparty-allmake-stage4.html#post472635]
+# [http://www.cfd-online.com/Forums/openfoam-programming-development/129097-call-external-code-functionobject-execute-like-within-pimple-loop.html#post472806]
+
 
 Still to answer, but take a long while to deal with:
 # [http://www.cfd-online.com/Forums/engrid/127481-core-dump-engrid-machine-limitation.html#post467656]
@@ -47,7 +49,6 @@ Still to answer, but take a long while to deal with:
 #* The objective is to create something similar to foamFormatConvert, but meant for updating dimensions to the 7 element vectors.
 # [http://www.cfd-online.com/Forums/openfoam-solving/118770-how-run-openfoam-using-openmp.html#post472550]
 # [http://www.cfd-online.com/Forums/paraview/125704-pvbatch-script-saving-animations-modifing-each-frame.html#post472520]
-# 
 
 
 ==== Threads and posts that I won't be able to answer any time soon: ====
