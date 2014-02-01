@@ -16,11 +16,10 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 '''Note''': Feel free to check these links and to answer to them yourself!
 
-Ongoing: Nothing at this time.
+Ongoing: [http://www.cfd-online.com/Forums/paraview/128152-changing-legend-sizes.html]
 
 
 TODO:
-# [http://www.cfd-online.com/Forums/paraview/128152-changing-legend-sizes.html]
 # [http://www.cfd-online.com/Forums/engrid/128987-exporting-mesh-openfoam-chtmultiregion-case.html#post471862]
 #* Need to check if with 1.4.x it works any better.
 # [http://www.cfd-online.com/Forums/paraview/127466-pvbatch-how-can-i-check-if-truly-running-parallel.html]
