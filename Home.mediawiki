@@ -17,12 +17,10 @@ By the way, if you want to know some of the neat tricks I write about on the for
 '''Note''': Feel free to check these links and to answer to them yourself!
 
 Ongoing:
-# [http://www.cfd-online.com/Forums/openfoam-programming-development/129172-refvalue-facei.html]
 
 
 TODO:
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/116270-boundary-conditions-internal-faces.html#post472452]
-# [http://www.cfd-online.com/Forums/openfoam-installation-windows-mac/128439-openfoam-2-2-2-failed-mountain-lion.html#post472443]
 # [http://www.cfd-online.com/Forums/paraview/116900-plot-spreading-oil-surface-water-over-time.html#post472330]
 # [http://www.cfd-online.com/Forums/openfoam-meshing-other/118984-ccm-mesh-conversion.html#post472288]
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/122375-simple-open-channel-flow-inlet-outlet-periodic-2.html#post472146]
