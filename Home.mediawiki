@@ -17,11 +17,11 @@ By the way, if you want to know some of the neat tricks I write about on the for
 '''Note''': Feel free to check these links and to answer to them yourself!
 
 Ongoing:
+# [http://www.cfd-online.com/Forums/paraview/116900-plot-spreading-oil-surface-water-over-time.html#post472330]
 
 
 TODO:
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/116270-boundary-conditions-internal-faces.html#post472452]
-# [http://www.cfd-online.com/Forums/paraview/116900-plot-spreading-oil-surface-water-over-time.html#post472330]
 # [http://www.cfd-online.com/Forums/openfoam-meshing-other/118984-ccm-mesh-conversion.html#post472288]
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/122375-simple-open-channel-flow-inlet-outlet-periodic-2.html#post472146]
 # [http://www.cfd-online.com/Forums/openfoam-bugs/74028-execflowfunctionobjects.html#post472041]
@@ -37,7 +37,8 @@ TODO:
 #* [http://www.cfd-online.com/Forums/openfoam-post-processing/128669-wall-bounded-values-streamlines.html]
 # [http://www.cfd-online.com/Forums/openfoam-solving/119231-how-map-fields-openfoam-using-utility.html#post469197]
 #* [http://www.cfd-online.com/Forums/openfoam/105787-mapfield-same-mesh-one-more-patch.html#post469198]
-
+# [http://www.cfd-online.com/Forums/openfoam/117857-yplusles-2.html#post472923]
+#* It's a mental note for adapting the same bug fix to my repository for yPlusLESWCompressible.
 
 Still to answer, but take a long while to deal with:
 # [http://www.cfd-online.com/Forums/engrid/127481-core-dump-engrid-machine-limitation.html#post467656]
