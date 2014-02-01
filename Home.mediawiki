@@ -16,7 +16,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 '''Note''': Feel free to check these links and to answer to them yourself!
 
-Ongoing: [http://www.cfd-online.com/Forums/paraview/128152-changing-legend-sizes.html]
+Ongoing:
 
 
 TODO:
