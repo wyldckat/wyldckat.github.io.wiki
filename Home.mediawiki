@@ -17,9 +17,6 @@ By the way, if you want to know some of the neat tricks I write about on the for
 '''Note''': Feel free to check these links and to answer to them yourself!
 
 Ongoing:
-# [http://www.cfd-online.com/Forums/openfoam-pre-processing/122375-simple-open-channel-flow-inlet-outlet-periodic-2.html#post472146]
-# [http://www.cfd-online.com/Forums/openfoam-bugs/74028-execflowfunctionobjects.html#post472041]
-#* The idea here is to test on 2.1.x and 2.0.x as well.
 
 
 TODO:
