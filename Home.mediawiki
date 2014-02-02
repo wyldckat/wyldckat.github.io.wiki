@@ -20,8 +20,6 @@ Ongoing:
 
 
 TODO:
-# [http://www.cfd-online.com/Forums/openfoam-paraview/129131-wall-bounded-streamlines.html#post472354]
-#* [http://www.cfd-online.com/Forums/openfoam-post-processing/128669-wall-bounded-values-streamlines.html]
 # [http://www.cfd-online.com/Forums/openfoam-solving/119231-how-map-fields-openfoam-using-utility.html#post469197]
 #* [http://www.cfd-online.com/Forums/openfoam/105787-mapfield-same-mesh-one-more-patch.html#post469198]
 # [http://www.cfd-online.com/Forums/engrid/128987-exporting-mesh-openfoam-chtmultiregion-case.html#post471929]
