@@ -17,11 +17,6 @@ By the way, if you want to know some of the neat tricks I write about on the for
 '''Note''': Feel free to check these links and to answer to them yourself!
 
 Ongoing:
-# [http://www.cfd-online.com/Forums/paraview/116900-plot-spreading-oil-surface-water-over-time.html#post472330]
-#* The filter "Outline" can give the coordinates of the extremes;
-#* The calculator can help us get an array of the positions of all corners of the bounding box that the Outline represents.
-#* But the location itself seems to have to be generated with a Python programable filter or a script, since we have to use
-the extreme point as a source for a section cut, which provides the single point.
 
 
 TODO:
