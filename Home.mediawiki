@@ -17,7 +17,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 '''Note''': Feel free to check these links and to answer to them yourself!
 
 Ongoing:
-
+# [http://www.cfd-online.com/Forums/openfoam-paraview/129168-take-derivative-mean-velocity-parafoam.html#post472995]
 
 TODO:
 # [http://www.cfd-online.com/Forums/paraview/128843-how-so-suppress-update-steady-objects-new-time-steps.html#post471937]
