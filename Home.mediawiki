@@ -17,8 +17,6 @@ By the way, if you want to know some of the neat tricks I write about on the for
 '''Note''': Feel free to check these links and to answer to them yourself!
 
 Ongoing:
-# [http://www.cfd-online.com/Forums/openfoam/117857-yplusles-2.html#post472923]
-#* It's a mental note for adapting the same bug fix to my repository for yPlusLESWCompressible.
 
 
 TODO:
