@@ -17,11 +17,11 @@ By the way, if you want to know some of the neat tricks I write about on the for
 '''Note''': Feel free to check these links and to answer to them yourself!
 
 Ongoing:
+# [http://www.cfd-online.com/Forums/openfoam/117857-yplusles-2.html#post472923]
+#* It's a mental note for adapting the same bug fix to my repository for yPlusLESWCompressible.
 
 
 TODO:
-# [http://www.cfd-online.com/Forums/openfoam/106545-irregular-model-simulation-chtmultiregionfoam-3.html#post471993]
-# [http://www.cfd-online.com/Forums/paraview/128838-nan-color-tecplot-data.html#post471949]
 # [http://www.cfd-online.com/Forums/paraview/128843-how-so-suppress-update-steady-objects-new-time-steps.html#post471937]
 # [http://www.cfd-online.com/Forums/engrid/128987-exporting-mesh-openfoam-chtmultiregion-case.html#post471929]
 #* Need to read the first post once again.
@@ -31,8 +31,7 @@ TODO:
 #* [http://www.cfd-online.com/Forums/openfoam-post-processing/128669-wall-bounded-values-streamlines.html]
 # [http://www.cfd-online.com/Forums/openfoam-solving/119231-how-map-fields-openfoam-using-utility.html#post469197]
 #* [http://www.cfd-online.com/Forums/openfoam/105787-mapfield-same-mesh-one-more-patch.html#post469198]
-# [http://www.cfd-online.com/Forums/openfoam/117857-yplusles-2.html#post472923]
-#* It's a mental note for adapting the same bug fix to my repository for yPlusLESWCompressible.
+# [http://www.cfd-online.com/Forums/openfoam/106545-irregular-model-simulation-chtmultiregionfoam-3.html#post471993]
 
 
 Still to answer, but take a long while to deal with:
