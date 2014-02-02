@@ -19,9 +19,6 @@ By the way, if you want to know some of the neat tricks I write about on the for
 Ongoing:
 
 TODO:
-# [http://www.cfd-online.com/Forums/paraview/128843-how-so-suppress-update-steady-objects-new-time-steps.html#post471937]
-# [http://www.cfd-online.com/Forums/engrid/128987-exporting-mesh-openfoam-chtmultiregion-case.html#post471929]
-#* Need to read the first post once again.
 # [http://www.cfd-online.com/Forums/engrid/128910-problem-extruding-boundary-mesh.html#post471909]
 # [http://www.cfd-online.com/Forums/openfoam-installation/128274-foam-extend-3-0-installed-error-ubuntu-about-thirdparty-allmake-stage4.html#post472635]
 # [http://www.cfd-online.com/Forums/openfoam-paraview/129131-wall-bounded-streamlines.html#post472354]
@@ -29,6 +26,8 @@ TODO:
 # [http://www.cfd-online.com/Forums/openfoam-solving/119231-how-map-fields-openfoam-using-utility.html#post469197]
 #* [http://www.cfd-online.com/Forums/openfoam/105787-mapfield-same-mesh-one-more-patch.html#post469198]
 # [http://www.cfd-online.com/Forums/openfoam/106545-irregular-model-simulation-chtmultiregionfoam-3.html#post471993]
+# [http://www.cfd-online.com/Forums/engrid/128987-exporting-mesh-openfoam-chtmultiregion-case.html#post471929]
+#* Need to read the first post once again.
 
 
 Still to answer, but take a long while to deal with:
