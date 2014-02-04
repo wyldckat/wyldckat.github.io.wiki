@@ -26,7 +26,8 @@ TODO:
 #* Need to read the first post once again.
 # [http://www.cfd-online.com/Forums/paraview/128838-nan-color-tecplot-data.html#post473366]
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/122375-simple-open-channel-flow-inlet-outlet-periodic-2.html#post473035]
-# 
+# [http://www.cfd-online.com/Forums/openfoam-installation/129306-problem-using-parafoam.html#post473020]
+# []
 
 
 Still to answer, but take a long while to deal with:
@@ -37,6 +38,7 @@ Still to answer, but take a long while to deal with:
 #* The objective is to create something similar to foamFormatConvert, but meant for updating dimensions to the 7 element vectors.
 # [http://www.cfd-online.com/Forums/openfoam-solving/118770-how-run-openfoam-using-openmp.html#post472550]
 # [http://www.cfd-online.com/Forums/paraview/125704-pvbatch-script-saving-animations-modifing-each-frame.html#post472520]
+# [http://www.cfd-online.com/Forums/openfoam-post-processing/128669-wall-bounded-values-streamlines.html#post473032]
 
 
 ==== Threads and posts that I won't be able to answer any time soon: ====
