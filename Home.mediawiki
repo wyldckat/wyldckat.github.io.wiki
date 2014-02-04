@@ -24,6 +24,9 @@ TODO:
 #* [http://www.cfd-online.com/Forums/openfoam/105787-mapfield-same-mesh-one-more-patch.html#post469198]
 # [http://www.cfd-online.com/Forums/engrid/128987-exporting-mesh-openfoam-chtmultiregion-case.html#post471929]
 #* Need to read the first post once again.
+# [http://www.cfd-online.com/Forums/paraview/128838-nan-color-tecplot-data.html#post473366]
+# [http://www.cfd-online.com/Forums/openfoam-pre-processing/122375-simple-open-channel-flow-inlet-outlet-periodic-2.html#post473035]
+# 
 
 
 Still to answer, but take a long while to deal with:
