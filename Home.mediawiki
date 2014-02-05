@@ -20,6 +20,8 @@ Ongoing:
 
 
 TODO:
+# [http://www.cfd-online.com/Forums/openfoam-installation/96253-multiple-openfoam-versions-one-machine.html#post473504]
+# [http://www.cfd-online.com/Forums/openfoam-installation/129312-foam-extend-3-0-installed-error-ubuntu-about-thirdparty-allmake-stage3.html#post473461]
 # [http://www.cfd-online.com/Forums/openfoam-solving/119231-how-map-fields-openfoam-using-utility.html#post469197]
 #* [http://www.cfd-online.com/Forums/openfoam/105787-mapfield-same-mesh-one-more-patch.html#post469198]
 # [http://www.cfd-online.com/Forums/engrid/128987-exporting-mesh-openfoam-chtmultiregion-case.html#post471929]
