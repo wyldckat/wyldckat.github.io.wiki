@@ -21,7 +21,6 @@ Ongoing:
 
 TODO:
 # [http://www.cfd-online.com/Forums/openfoam-installation/96253-multiple-openfoam-versions-one-machine.html#post473504]
-# [http://www.cfd-online.com/Forums/openfoam-installation/129312-foam-extend-3-0-installed-error-ubuntu-about-thirdparty-allmake-stage3.html#post473461]
 # [http://www.cfd-online.com/Forums/openfoam-solving/119231-how-map-fields-openfoam-using-utility.html#post469197]
 #* [http://www.cfd-online.com/Forums/openfoam/105787-mapfield-same-mesh-one-more-patch.html#post469198]
 # [http://www.cfd-online.com/Forums/engrid/128987-exporting-mesh-openfoam-chtmultiregion-case.html#post471929]
@@ -30,6 +29,7 @@ TODO:
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/122375-simple-open-channel-flow-inlet-outlet-periodic-2.html#post473035]
 # [http://www.cfd-online.com/Forums/openfoam-installation/129306-problem-using-parafoam.html#post473020]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/87576-newbie-question-simple-ptraits.html#post473625]
+# [http://www.cfd-online.com/Forums/openfoam-installation/119569-paraview-python-install-problem.html#post473821]
 
 
 Still to answer, but take a long while to deal with:
@@ -43,6 +43,8 @@ Still to answer, but take a long while to deal with:
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/128669-wall-bounded-values-streamlines.html#post473032]
 # [http://www.cfd-online.com/Forums/openfoam/92884-adding-side-force-forcecoeffs-c.html#post473819]
 #* The idea is to create the wiki page for it and to improve the README file... or indicate in the README file to look into the wiki page.
+# [http://www.cfd-online.com/Forums/openfoam-installation/129312-foam-extend-3-0-installed-error-ubuntu-about-thirdparty-allmake-stage3.html#post473461]
+#* Building libccmio in 32bit requires some strangely deep hacking...
 
 
 ==== Threads and posts that I won't be able to answer any time soon: ====
