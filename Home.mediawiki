@@ -46,6 +46,7 @@ Still to answer, but take a long while to deal with:
 #* The idea is to create the wiki page for it and to improve the README file... or indicate in the README file to look into the wiki page.
 # [http://www.cfd-online.com/Forums/openfoam-installation/129312-foam-extend-3-0-installed-error-ubuntu-about-thirdparty-allmake-stage3.html#post473461]
 #* Building libccmio in 32bit requires some strangely deep hacking...
+# [http://www.cfd-online.com/Forums/openfoam-paraview/129452-script-go-through-range-slices-export-data.html]
 
 
 ==== Threads and posts that I won't be able to answer any time soon: ====
