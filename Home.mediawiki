@@ -30,6 +30,7 @@ TODO:
 # [http://www.cfd-online.com/Forums/openfoam-installation/129306-problem-using-parafoam.html#post473020]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/87576-newbie-question-simple-ptraits.html#post473625]
 # [http://www.cfd-online.com/Forums/openfoam-installation/119569-paraview-python-install-problem.html#post473821]
+# [http://www.cfd-online.com/Forums/paraview/129489-pvpython-find-centroid-dataset.html]
 
 
 Still to answer, but take a long while to deal with:
