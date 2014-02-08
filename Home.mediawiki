@@ -16,7 +16,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 '''Note''': Feel free to check these links and to answer to them yourself!
 
-Ongoing:
+Ongoing: Nothing at the moment.
 
 
 TODO:
@@ -31,9 +31,11 @@ TODO:
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/87576-newbie-question-simple-ptraits.html#post473625]
 # [http://www.cfd-online.com/Forums/openfoam-installation/119569-paraview-python-install-problem.html#post473821]
 # [http://www.cfd-online.com/Forums/paraview/129489-pvpython-find-centroid-dataset.html]
+# [http://www.cfd-online.com/Forums/paraview/129581-paraview-python-scripting-accessing-data-through-objects.html#post474009]
 
 
-Still to answer, but take a long while to deal with:
+==== Threads and posts that I want to answer sometime in the somewhat-near future: ====
+
 # [http://www.cfd-online.com/Forums/engrid/127481-core-dump-engrid-machine-limitation.html#post467656]
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/126102-get-values-scalar-matrix.html#post468096]
 #* Need to figure out how to add to the sampling library, the ability to sample cellSet, faceSet and pointSet data.
@@ -51,8 +53,8 @@ Still to answer, but take a long while to deal with:
 
 ==== Threads and posts that I won't be able to answer any time soon: ====
 
-# [http://www.cfd-online.com/Forums/openfoam-solving/111926-questions-dynamictopofvmesh-3.html#post460627]
-#* [http://www.cfd-online.com/Forums/openfoam-solving/110813-mesquite-adaptive-mesh-refinement-coarsening-5.html]
+* [http://www.cfd-online.com/Forums/openfoam-solving/111926-questions-dynamictopofvmesh-3.html#post460627]
+** [http://www.cfd-online.com/Forums/openfoam-solving/110813-mesquite-adaptive-mesh-refinement-coarsening-5.html]
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/113239-error-installing-swak4foam-5.html#post466025]
 ** The stand-by here is that some testing is needed to confirm this. Better wait for swak4Foam 0.3.0 to be released first.
