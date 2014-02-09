@@ -28,7 +28,6 @@ TODO:
 # [http://www.cfd-online.com/Forums/paraview/128838-nan-color-tecplot-data.html#post473366]
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/122375-simple-open-channel-flow-inlet-outlet-periodic-2.html#post473035]
 # [http://www.cfd-online.com/Forums/openfoam-installation/129306-problem-using-parafoam.html#post473020]
-# [http://www.cfd-online.com/Forums/openfoam-programming-development/87576-newbie-question-simple-ptraits.html#post473625]
 # [http://www.cfd-online.com/Forums/openfoam-installation/119569-paraview-python-install-problem.html#post473821]
 # [http://www.cfd-online.com/Forums/paraview/129489-pvpython-find-centroid-dataset.html]
 # [http://www.cfd-online.com/Forums/paraview/129581-paraview-python-scripting-accessing-data-through-objects.html#post474009]
