@@ -33,6 +33,7 @@ TODO:
 # [http://www.cfd-online.com/Forums/paraview/129581-paraview-python-scripting-accessing-data-through-objects.html#post474009]
 # [http://www.cfd-online.com/Forums/openfoam/92884-adding-side-force-forcecoeffs-c.html#post474082]
 # [http://www.cfd-online.com/Forums/openfoam-installation-windows-mac/127464-installing-openfoam-windows-7-64-a.html#post474068]
+# [http://www.cfd-online.com/Forums/openfoam-solving/128459-problem-sngrad-heat-flux.html#post469765]
 
 
 ==== Threads and posts that I want to answer sometime in the somewhat-near future: ====
