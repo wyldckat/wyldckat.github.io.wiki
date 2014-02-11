@@ -42,6 +42,8 @@ TODO:
 # [http://www.cfd-online.com/Forums/openfoam-installation-windows-mac/127281-mac-os-x-extrudemesh-addr2line4mac-py.html#post474165]
 # [http://www.cfd-online.com/Forums/openfoam/126652-conjugate-heat-transfer-openfoam-2.html#post474476]
 # [http://www.cfd-online.com/Forums/openfoam/86960-high-aspect-ratio-cells-paraview.html#post474377]
+# [http://openfoamwiki.net/index.php/Extend-bazaar/solvers/combustion/flameletFoam]
+#* Github'ify it...
 
 
 ==== Threads and posts that I want to answer sometime in the somewhat-near future: ====
