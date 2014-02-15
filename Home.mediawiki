@@ -17,7 +17,6 @@ By the way, if you want to know some of the neat tricks I write about on the for
 '''Note''': Feel free to check these links and to answer to them yourself!
 
 Ongoing:
-# [http://www.cfd-online.com/Forums/paraview/128838-nan-color-tecplot-data.html#post473366]
 # [http://www.cfd-online.com/Forums/engrid/129891-installation-issues-ubuntu-13-10-a.html#post475091]
 #* Need to install Ubuntu 13.10 from a fresh installation
 
