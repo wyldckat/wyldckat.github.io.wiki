@@ -25,9 +25,6 @@ Higher priority - Installation problems:
 ## [http://www.cfd-online.com/Forums/openfoam-installation/121996-error-installing-openfoam-2-2-0-centos-6-4-a-2.html#post474886]
 ##* [http://www.cfd-online.com/Forums/openfoam-installation/121996-error-installing-openfoam-2-2-0-centos-6-4-a-2.html#post474728]
 ## [http://www.cfd-online.com/Forums/openfoam-installation/129306-problem-using-parafoam.html#post473020]
-# [http://www.cfd-online.com/Forums/openfoam-installation-windows-mac/127281-mac-os-x-extrudemesh-addr2line4mac-py.html#post474165]
-# [http://www.cfd-online.com/Forums/openfoam-installation/96253-multiple-openfoam-versions-one-machine.html#post474762]
-# [http://www.cfd-online.com/Forums/openfoam-installation/96858-paraview-reader-module-build-problem-2.html#post474782]
 
 
 TODO:
