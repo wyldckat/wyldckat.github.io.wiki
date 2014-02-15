@@ -17,8 +17,6 @@ By the way, if you want to know some of the neat tricks I write about on the for
 '''Note''': Feel free to check these links and to answer to them yourself!
 
 Ongoing:
-# [http://www.cfd-online.com/Forums/engrid/129891-installation-issues-ubuntu-13-10-a.html#post475091]
-#* Need to install Ubuntu 13.10 from a fresh installation
 
 Higher priority - Installation problems:
 # CentOS 6.5 related - possibly related to this: [http://www.cfd-online.com/Forums/openfoam-installation/128274-foam-extend-3-0-installed-error-ubuntu-about-thirdparty-allmake-stage4.html#post473417]
