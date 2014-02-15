@@ -18,10 +18,6 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 Ongoing:
 
-Higher priority - Installation problems:
-# CentOS 6.5 related
-## [http://www.cfd-online.com/Forums/openfoam-installation/129306-problem-using-parafoam.html#post473020]
-
 
 TODO:
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/122375-simple-open-channel-flow-inlet-outlet-periodic-2.html#post473035]
