@@ -39,8 +39,6 @@ TODO:
 # [http://www.cfd-online.com/Forums/openfoam-installation-windows-mac/127281-mac-os-x-extrudemesh-addr2line4mac-py.html#post474165]
 # [http://www.cfd-online.com/Forums/openfoam/126652-conjugate-heat-transfer-openfoam-2.html#post474476]
 # [http://www.cfd-online.com/Forums/openfoam/86960-high-aspect-ratio-cells-paraview.html#post474377]
-# [http://openfoamwiki.net/index.php/Extend-bazaar/solvers/combustion/flameletFoam]
-#* Github'ify it...
 # [http://www.cfd-online.com/Forums/openfoam-meshing-other/123970-fluent3dmeshtofoam-conversion-problem.html#post474853]
 #* Add to FAQ and/or related wiki pages
 # [http://www.cfd-online.com/Forums/openfoam-installation/121996-error-installing-openfoam-2-2-0-centos-6-4-a-2.html#post474728]
@@ -51,6 +49,11 @@ TODO:
 # [http://www.cfd-online.com/Forums/engrid/129561-importing-volume-definitions.html#post473952]
 # [http://www.cfd-online.com/Forums/openfoam-installation/121996-error-installing-openfoam-2-2-0-centos-6-4-a-2.html#post474886]
 # [http://www.cfd-online.com/Forums/openfoam-installation/96858-paraview-reader-module-build-problem-2.html#post474782]
+
+===== Codes to githubify =====
+
+# [http://openfoamwiki.net/index.php/Extend-bazaar/solvers/combustion/flameletFoam]
+# [http://www.cfd-online.com/Forums/openfoam-solving/129703-running-nrel-sample-turbine.html#post474977]
 
 
 ==== Threads and posts that I want to answer sometime in the somewhat-near future: ====
