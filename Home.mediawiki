@@ -18,37 +18,40 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 Ongoing: Nothing at the moment.
 
-
-TODO:
+Higher priority - Installation problems:
+# [http://www.cfd-online.com/Forums/engrid/129891-installation-issues-ubuntu-13-10-a.html]
 # [http://www.cfd-online.com/Forums/openfoam-installation/129349-paraview-crash.html#post474263]
 #* http://www.cfd-online.com/Forums/openfoam-installation/129700-error-building-paraview-3-12-0-centos-6-5-a.html
 #* Something is wrong in CentOS 6.5... probably related to this: [http://www.cfd-online.com/Forums/openfoam-installation/128274-foam-extend-3-0-installed-error-ubuntu-about-thirdparty-allmake-stage4.html#post473417]
+# [http://www.cfd-online.com/Forums/openfoam-installation/121996-error-installing-openfoam-2-2-0-centos-6-4-a-2.html#post474886]
+#* [http://www.cfd-online.com/Forums/openfoam-installation/121996-error-installing-openfoam-2-2-0-centos-6-4-a-2.html#post474728]
+# [http://www.cfd-online.com/Forums/openfoam-installation/129306-problem-using-parafoam.html#post473020]
+# [http://www.cfd-online.com/Forums/openfoam-installation/119569-paraview-python-install-problem.html#post473821]
+# [http://www.cfd-online.com/Forums/openfoam-installation-windows-mac/127281-mac-os-x-extrudemesh-addr2line4mac-py.html#post474165]
+# [http://www.cfd-online.com/Forums/openfoam-installation/96253-multiple-openfoam-versions-one-machine.html#post474762]
+# [http://www.cfd-online.com/Forums/openfoam-installation/96858-paraview-reader-module-build-problem-2.html#post474782]
+
+
+TODO:
 # [http://www.cfd-online.com/Forums/openfoam-solving/119231-how-map-fields-openfoam-using-utility.html#post469197]
 #* [http://www.cfd-online.com/Forums/openfoam/105787-mapfield-same-mesh-one-more-patch.html#post469198]
 # [http://www.cfd-online.com/Forums/engrid/128987-exporting-mesh-openfoam-chtmultiregion-case.html#post471929]
 #* Need to read the first post once again.
 # [http://www.cfd-online.com/Forums/paraview/128838-nan-color-tecplot-data.html#post473366]
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/122375-simple-open-channel-flow-inlet-outlet-periodic-2.html#post473035]
-# [http://www.cfd-online.com/Forums/openfoam-installation/129306-problem-using-parafoam.html#post473020]
-# [http://www.cfd-online.com/Forums/openfoam-installation/119569-paraview-python-install-problem.html#post473821]
 # [http://www.cfd-online.com/Forums/paraview/129489-pvpython-find-centroid-dataset.html]
 # [http://www.cfd-online.com/Forums/paraview/129581-paraview-python-scripting-accessing-data-through-objects.html#post474009]
 # [http://www.cfd-online.com/Forums/openfoam/92884-adding-side-force-forcecoeffs-c.html#post474082]
 # [http://www.cfd-online.com/Forums/openfoam-solving/128459-problem-sngrad-heat-flux.html#post469765]
 # [http://www.cfd-online.com/Forums/openfoam/128864-interphasechangefoam-error.html#post474172]
-# [http://www.cfd-online.com/Forums/openfoam-installation-windows-mac/127281-mac-os-x-extrudemesh-addr2line4mac-py.html#post474165]
 # [http://www.cfd-online.com/Forums/openfoam/126652-conjugate-heat-transfer-openfoam-2.html#post474476]
 # [http://www.cfd-online.com/Forums/openfoam/86960-high-aspect-ratio-cells-paraview.html#post474377]
 # [http://www.cfd-online.com/Forums/openfoam-meshing-other/123970-fluent3dmeshtofoam-conversion-problem.html#post474853]
 #* Add to FAQ and/or related wiki pages
-# [http://www.cfd-online.com/Forums/openfoam-installation/121996-error-installing-openfoam-2-2-0-centos-6-4-a-2.html#post474728]
-# [http://www.cfd-online.com/Forums/openfoam-installation/96858-paraview-reader-module-build-problem-2.html#post474782]
-# [http://www.cfd-online.com/Forums/openfoam-installation/96253-multiple-openfoam-versions-one-machine.html#post474762]
 # [http://www.cfd-online.com/Forums/openfoam-bugs/128483-wallgradu-does-not-work-2-2-2-a.html#post474591]
 # [http://www.cfd-online.com/Forums/openfoam-paraview/117815-paraview-slice-type-cylinder-2.html#post474570]
 # [http://www.cfd-online.com/Forums/engrid/129561-importing-volume-definitions.html#post473952]
-# [http://www.cfd-online.com/Forums/openfoam-installation/121996-error-installing-openfoam-2-2-0-centos-6-4-a-2.html#post474886]
-# [http://www.cfd-online.com/Forums/openfoam-installation/96858-paraview-reader-module-build-problem-2.html#post474782]
+
 
 ===== Codes to githubify =====
 
