@@ -17,18 +17,14 @@ By the way, if you want to know some of the neat tricks I write about on the for
 '''Note''': Feel free to check these links and to answer to them yourself!
 
 Ongoing:
-# [http://www.cfd-online.com/Forums/openfoam-pre-processing/122375-simple-open-channel-flow-inlet-outlet-periodic-2.html#post473035]
 
 Higher priority - Installation problems:
-# CentOS 6.5 related - possibly related to this: [http://www.cfd-online.com/Forums/openfoam-installation/128274-foam-extend-3-0-installed-error-ubuntu-about-thirdparty-allmake-stage4.html#post473417]
-## [http://www.cfd-online.com/Forums/openfoam-installation/129349-paraview-crash.html#post474263]
-##* http://www.cfd-online.com/Forums/openfoam-installation/129700-error-building-paraview-3-12-0-centos-6-5-a.html
-## [http://www.cfd-online.com/Forums/openfoam-installation/121996-error-installing-openfoam-2-2-0-centos-6-4-a-2.html#post474886]
-##* [http://www.cfd-online.com/Forums/openfoam-installation/121996-error-installing-openfoam-2-2-0-centos-6-4-a-2.html#post474728]
+# CentOS 6.5 related
 ## [http://www.cfd-online.com/Forums/openfoam-installation/129306-problem-using-parafoam.html#post473020]
 
 
 TODO:
+# [http://www.cfd-online.com/Forums/openfoam-pre-processing/122375-simple-open-channel-flow-inlet-outlet-periodic-2.html#post473035]
 # [http://www.cfd-online.com/Forums/paraview/129489-pvpython-find-centroid-dataset.html]
 # [http://www.cfd-online.com/Forums/paraview/129581-paraview-python-scripting-accessing-data-through-objects.html#post474009]
 # [http://www.cfd-online.com/Forums/openfoam-paraview/117815-paraview-slice-type-cylinder-2.html#post474570]
