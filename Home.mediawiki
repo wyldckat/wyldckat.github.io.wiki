@@ -17,10 +17,11 @@ By the way, if you want to know some of the neat tricks I write about on the for
 '''Note''': Feel free to check these links and to answer to them yourself!
 
 Ongoing:
-
-Higher priority - Installation problems:
+# [http://www.cfd-online.com/Forums/paraview/128838-nan-color-tecplot-data.html#post473366]
 # [http://www.cfd-online.com/Forums/engrid/129891-installation-issues-ubuntu-13-10-a.html#post475091]
 #* Need to install Ubuntu 13.10 from a fresh installation
+
+Higher priority - Installation problems:
 # CentOS 6.5 related - possibly related to this: [http://www.cfd-online.com/Forums/openfoam-installation/128274-foam-extend-3-0-installed-error-ubuntu-about-thirdparty-allmake-stage4.html#post473417]
 ## [http://www.cfd-online.com/Forums/openfoam-installation/129349-paraview-crash.html#post474263]
 ##* http://www.cfd-online.com/Forums/openfoam-installation/129700-error-building-paraview-3-12-0-centos-6-5-a.html
@@ -30,11 +31,6 @@ Higher priority - Installation problems:
 
 
 TODO:
-# [http://www.cfd-online.com/Forums/openfoam-solving/119231-how-map-fields-openfoam-using-utility.html#post469197]
-#* [http://www.cfd-online.com/Forums/openfoam/105787-mapfield-same-mesh-one-more-patch.html#post469198]
-# [http://www.cfd-online.com/Forums/engrid/128987-exporting-mesh-openfoam-chtmultiregion-case.html#post471929]
-#* Need to read the first post once again.
-# [http://www.cfd-online.com/Forums/paraview/128838-nan-color-tecplot-data.html#post473366]
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/122375-simple-open-channel-flow-inlet-outlet-periodic-2.html#post473035]
 # [http://www.cfd-online.com/Forums/paraview/129489-pvpython-find-centroid-dataset.html]
 # [http://www.cfd-online.com/Forums/paraview/129581-paraview-python-scripting-accessing-data-through-objects.html#post474009]
@@ -71,6 +67,8 @@ TODO:
 # [http://www.cfd-online.com/Forums/openfoam-installation/129312-foam-extend-3-0-installed-error-ubuntu-about-thirdparty-allmake-stage3.html#post473461]
 #* Building libccmio in 32bit requires some strangely deep hacking...
 # [http://www.cfd-online.com/Forums/openfoam-paraview/129452-script-go-through-range-slices-export-data.html]
+# [http://www.cfd-online.com/Forums/openfoam-solving/119231-how-map-fields-openfoam-using-utility.html#post469197]
+#* [http://www.cfd-online.com/Forums/openfoam/105787-mapfield-same-mesh-one-more-patch.html#post469198]
 
 
 ==== Threads and posts that I won't be able to answer any time soon: ====
