@@ -20,7 +20,6 @@ Ongoing:
 
 
 TODO:
-# [http://www.cfd-online.com/Forums/openfoam/126652-conjugate-heat-transfer-openfoam-2.html#post474476]
 # [http://www.cfd-online.com/Forums/openfoam/86960-high-aspect-ratio-cells-paraview.html#post474377]
 # [http://www.cfd-online.com/Forums/openfoam-meshing-other/123970-fluent3dmeshtofoam-conversion-problem.html#post474853]
 #* Add to FAQ and/or related wiki pages
