@@ -17,10 +17,9 @@ By the way, if you want to know some of the neat tricks I write about on the for
 '''Note''': Feel free to check these links and to answer to them yourself!
 
 Ongoing:
-
+# [http://www.cfd-online.com/Forums/openfoam/86960-high-aspect-ratio-cells-paraview.html#post474377]
 
 TODO:
-# [http://www.cfd-online.com/Forums/openfoam/86960-high-aspect-ratio-cells-paraview.html#post474377]
 # [http://www.cfd-online.com/Forums/openfoam-meshing-other/123970-fluent3dmeshtofoam-conversion-problem.html#post474853]
 #* Add to FAQ and/or related wiki pages
 # [http://www.cfd-online.com/Forums/openfoam-bugs/128483-wallgradu-does-not-work-2-2-2-a.html#post474591]
