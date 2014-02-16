@@ -17,7 +17,6 @@ By the way, if you want to know some of the neat tricks I write about on the for
 '''Note''': Feel free to check these links and to answer to them yourself!
 
 Ongoing:
-# [http://www.cfd-online.com/Forums/openfoam-installation/129731-remote-vmware-paraview-parafoam-menus-does-not-work.html#post474560]
 
 
 TODO:
