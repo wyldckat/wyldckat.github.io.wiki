@@ -20,7 +20,6 @@ Ongoing:
 
 
 TODO:
-# [http://www.cfd-online.com/Forums/paraview/129489-pvpython-find-centroid-dataset.html]
 # [http://www.cfd-online.com/Forums/openfoam/92884-adding-side-force-forcecoeffs-c.html#post474082]
 # [http://www.cfd-online.com/Forums/openfoam-solving/128459-problem-sngrad-heat-flux.html#post469765]
 # [http://www.cfd-online.com/Forums/openfoam/128864-interphasechangefoam-error.html#post474172]
