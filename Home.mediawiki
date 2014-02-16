@@ -37,7 +37,6 @@ TODO:
 
 ===== Codes to githubify =====
 
-# [http://openfoamwiki.net/index.php/Extend-bazaar/solvers/combustion/flameletFoam]
 # [http://www.cfd-online.com/Forums/openfoam-solving/129703-running-nrel-sample-turbine.html#post474977]
 
 
