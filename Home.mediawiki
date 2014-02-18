@@ -19,7 +19,8 @@ By the way, if you want to know some of the neat tricks I write about on the for
 Ongoing:
 
 TODO:
-* All clear for now... at least in the short run.
+* [http://www.cfd-online.com/Forums/openfoam-installation/129810-installation-foam-extend-3-0-a.html]
+* 
 
 ==== Threads and posts that I want to answer sometime in the somewhat-near future: ====
 
