@@ -17,6 +17,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 '''Note''': Feel free to check these links and to answer to them yourself!
 
 Ongoing:
+* [http://www.cfd-online.com/Forums/paraview/130216-repair-holes-surface-haning-nodes.html#post476111]
 
 TODO:
 * [http://www.cfd-online.com/Forums/openfoam-installation/129810-installation-foam-extend-3-0-a.html]
@@ -30,9 +31,8 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-installation/129973-installation-openfoam-2-3-0-ubuntu-12-04-a.html]
 ** The remaining issue will be resolved when I write up the instructions for compiling 2.3.0 on Ubuntu 12.04...
 * [http://www.cfd-online.com/Forums/openfoam-installation/130205-paraview-4-redhat-possible.html]
-* [http://www.cfd-online.com/Forums/paraview/130164-writeimage-xyplot-when-script-running-problem.html]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/121114-foamtocgns-cgnstofoam-openfoam-2-1-1-a.html#post476157]
-* [http://www.cfd-online.com/Forums/paraview/130216-repair-holes-surface-haning-nodes.html#post476111]
+* [http://www.cfd-online.com/Forums/openfoam-programming-development/129966-regarding-modified-drag-force-formulation-application-dense-flows.html#post476231]
 
 
 ==== Threads and posts that I want to answer sometime in the somewhat-near future: ====
