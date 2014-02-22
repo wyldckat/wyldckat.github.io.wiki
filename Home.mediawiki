@@ -17,7 +17,6 @@ By the way, if you want to know some of the neat tricks I write about on the for
 '''Note''': Feel free to check these links and to answer to them yourself!
 
 Ongoing:
-* [http://www.cfd-online.com/Forums/paraview/130216-repair-holes-surface-haning-nodes.html#post476111]
 
 TODO:
 * [http://www.cfd-online.com/Forums/openfoam-installation/129810-installation-foam-extend-3-0-a.html]
