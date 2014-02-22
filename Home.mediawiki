@@ -29,7 +29,6 @@ TODO:
 ** Mental note: there is no hurry, since the forum member skipped to OpenFOAM 2.3.0 and is happily using it.
 * [http://www.cfd-online.com/Forums/openfoam-installation/129973-installation-openfoam-2-3-0-ubuntu-12-04-a.html]
 ** The remaining issue will be resolved when I write up the instructions for compiling 2.3.0 on Ubuntu 12.04...
-* [http://www.cfd-online.com/Forums/paraview/101749-read-multiple-solution-cgns-file-paraview.html#post475885]
 * [http://www.cfd-online.com/Forums/openfoam-installation/130205-paraview-4-redhat-possible.html]
 * [http://www.cfd-online.com/Forums/paraview/130164-writeimage-xyplot-when-script-running-problem.html]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/121114-foamtocgns-cgnstofoam-openfoam-2-1-1-a.html#post476157]
