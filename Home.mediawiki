@@ -35,6 +35,7 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-installation/130205-paraview-4-redhat-possible.html]
 * [http://www.cfd-online.com/Forums/paraview/130164-writeimage-xyplot-when-script-running-problem.html]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/121114-foamtocgns-cgnstofoam-openfoam-2-1-1-a.html#post476157]
+* [http://www.cfd-online.com/Forums/paraview/130216-repair-holes-surface-haning-nodes.html#post476111]
 
 
 ==== Threads and posts that I want to answer sometime in the somewhat-near future: ====
