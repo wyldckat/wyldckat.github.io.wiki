@@ -21,6 +21,7 @@ Ongoing: Nothing at the moment.
 TODO:
 * [http://www.cfd-online.com/Forums/openfoam-installation/129810-installation-foam-extend-3-0-a.html]
 * [http://www.cfd-online.com/Forums/openfoam/120722-density_based-turbo-openfoam-2-2-0-a.html#post475426]
+** Need to search a bit regarding density based solvers, to know if they exist on 2.3.
 * [http://www.cfd-online.com/Forums/openfoam/126652-conjugate-heat-transfer-openfoam-2.html#post475389]
 * [http://www.cfd-online.com/Forums/openfoam-solving/122541-movingwallvelocity-bc-lead-unphysical-pressure-then-velocity.html#post475351]
 * [http://www.cfd-online.com/Forums/openfoam-installation/129700-error-building-paraview-3-12-0-centos-6-5-a.html#post475346]
