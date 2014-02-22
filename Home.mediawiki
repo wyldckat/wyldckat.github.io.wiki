@@ -27,7 +27,6 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-installation/129700-error-building-paraview-3-12-0-centos-6-5-a.html#post475346]
 ** Strange bug in CMake... I think I got it in the past, but not sure how I solved it...
 ** Mental note: there is no hurry, since the forum member skipped to OpenFOAM 2.3.0 and is happily using it.
-* [http://www.cfd-online.com/Forums/openfoam/129523-heat-flux-bc.html#post475238]
 * [http://www.cfd-online.com/Forums/openfoam-installation/129973-installation-openfoam-2-3-0-ubuntu-12-04-a.html]
 * [http://www.cfd-online.com/Forums/openfoam-solving/129966-regarding-modified-drag-force-formulation-application-dense-flows.html#post475327]
 * [http://www.cfd-online.com/Forums/openfoam-pre-processing/116270-boundary-conditions-internal-faces.html#post475737]
