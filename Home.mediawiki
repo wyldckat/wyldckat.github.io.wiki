@@ -9,14 +9,14 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 === Availability to answer questions on the CFD-Online forum ===
 
-'''Likelly will only be able to answer more on the 23rd of February. Will try to answer a few random posts until then.'''
+'''Likelly will only be able to answer more on the 1st of March. Will try to answer a few random posts until then.'''
 
 
 ==== Threads and posts I still want to answer to: ====
 
 '''Note''': Feel free to check these links and to answer to them yourself!
 
-Ongoing:
+Ongoing: Nothing at the moment.
 
 TODO:
 * [http://www.cfd-online.com/Forums/openfoam-installation/129810-installation-foam-extend-3-0-a.html]
