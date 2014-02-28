@@ -31,6 +31,10 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-installation/118300-paraview-refuses-start-after-installation-openfoam.html#post476529]
 * [http://www.cfd-online.com/Forums/openfoam-installation/121996-error-installing-openfoam-2-2-0-centos-6-4-a-2.html#post476541]
 ** For reviewing the information provided.
+* [http://www.cfd-online.com/Forums/openfoam-post-processing/105630-paraview-gray-scale-white-black.html]
+** Improve details on how to use it...
+* [http://www.cfd-online.com/Forums/openfoam-solving/126450-simple-vs-laplace.html#post477321]
+** Create wiki page with a list of possible GPU implementations for OpenFOAM: [http://www.paralution.com/]
 
 Mental notes regarding installation instructions for 2.3.0:
 * [http://www.cfd-online.com/Forums/openfoam-installation/129700-error-building-paraview-3-12-0-centos-6-5-a.html#post475346]
