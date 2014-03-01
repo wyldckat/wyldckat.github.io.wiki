@@ -53,9 +53,6 @@ Mental notes regarding installation instructions for 2.3.0:
 * [http://www.cfd-online.com/Forums/openfoam-installation/129973-installation-openfoam-2-3-0-ubuntu-12-04-a.html]
 ** The remaining issue will be resolved when I write up the instructions for compiling 2.3.0 on Ubuntu 12.04...
 ** Still need to test with the 32bit build.
-* [http://www.cfd-online.com/Forums/openfoam-installation/130205-paraview-4-redhat-possible.html]
-** To build ParaView 4.1.0, which will need Qt 4.8.4 or 4.8.5.
-** http://www.cfd-online.com/Forums/openfoam-installation/130205-paraview-4-redhat-possible.html#post476443
 * [http://www.cfd-online.com/Forums/openfoam-installation/118300-paraview-refuses-start-after-installation-openfoam.html#post476529]
 * [http://www.cfd-online.com/Forums/openfoam-installation/130217-2-3-0-fedora-19-problem.html#post476355]
 * [http://www.cfd-online.com/Forums/openfoam-installation/130485-openfoam-gcc-configuration-problem.html#post477050]
