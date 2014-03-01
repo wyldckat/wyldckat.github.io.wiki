@@ -39,17 +39,25 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-solving/130143-cooling-tower-several-aspects.html#post476744]
 * [http://www.cfd-online.com/Forums/openfoam-solving/114645-steady-state-transient-slovers.html#post476746]
 * [http://www.cfd-online.com/Forums/openfoam-solving/127502-running-mpi-2-laptops.html#post476623]
-* []
+* [http://www.cfd-online.com/Forums/openfoam-programming-development/128459-problem-sngrad-heat-flux.html#post476479]
+
 
 Mental notes regarding installation instructions for 2.3.0:
 * [http://www.cfd-online.com/Forums/openfoam-installation/129700-error-building-paraview-3-12-0-centos-6-5-a.html#post475346]
 ** Strange bug in CMake... I think I got it in the past, but not sure how I solved it...
 ** Mental note: there is no hurry, since the forum member skipped to OpenFOAM 2.3.0 and is happily using it.
+** Seems related: [http://www.cfd-online.com/Forums/openfoam-installation/121996-error-installing-openfoam-2-2-0-centos-6-4-a-2.html#post476541]
 * [http://www.cfd-online.com/Forums/openfoam-installation/129973-installation-openfoam-2-3-0-ubuntu-12-04-a.html]
 ** The remaining issue will be resolved when I write up the instructions for compiling 2.3.0 on Ubuntu 12.04...
 * [http://www.cfd-online.com/Forums/openfoam-installation/130205-paraview-4-redhat-possible.html]
 ** To build ParaView 4.1.0, which will need Qt 4.8.5.
 ** http://www.cfd-online.com/Forums/openfoam-installation/130205-paraview-4-redhat-possible.html#post476443
+* [http://www.cfd-online.com/Forums/openfoam-installation/118300-paraview-refuses-start-after-installation-openfoam.html#post476529]
+* [http://www.cfd-online.com/Forums/openfoam-installation/130217-2-3-0-fedora-19-problem.html#post476355]
+
+
+Mental notes regarding installation instructions for swak4Foam:
+* [http://www.cfd-online.com/Forums/openfoam-installation/130348-installation-swak4foam-linux-newbie.html#post477352]
 
 ==== Threads and posts that I want to answer sometime in the somewhat-near future: ====
 
