@@ -40,6 +40,9 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-solving/114645-steady-state-transient-slovers.html#post476746]
 * [http://www.cfd-online.com/Forums/openfoam-solving/127502-running-mpi-2-laptops.html#post476623]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/128459-problem-sngrad-heat-flux.html#post476479]
+* [http://www.cfd-online.com/Forums/openfoam-post-processing/121843-foamtotecplot-360-openfoam-v221.html#post477391]
+** Create wiki page regarding this exporter.
+* [http://www.cfd-online.com/Forums/openfoam-solving/129234-pimpledymfoam-when-restarting-case-large-spike-forces.html#post477097]
 
 
 Mental notes regarding installation instructions for 2.3.0:
@@ -54,10 +57,12 @@ Mental notes regarding installation instructions for 2.3.0:
 ** http://www.cfd-online.com/Forums/openfoam-installation/130205-paraview-4-redhat-possible.html#post476443
 * [http://www.cfd-online.com/Forums/openfoam-installation/118300-paraview-refuses-start-after-installation-openfoam.html#post476529]
 * [http://www.cfd-online.com/Forums/openfoam-installation/130217-2-3-0-fedora-19-problem.html#post476355]
+* [http://www.cfd-online.com/Forums/openfoam-installation/130485-openfoam-gcc-configuration-problem.html#post477050]
 
 
 Mental notes regarding installation instructions for swak4Foam:
 * [http://www.cfd-online.com/Forums/openfoam-installation/130348-installation-swak4foam-linux-newbie.html#post477352]
+* [http://www.cfd-online.com/Forums/openfoam-installation/113239-error-installing-swak4foam-5.html#post477151]
 
 ==== Threads and posts that I want to answer sometime in the somewhat-near future: ====
 
