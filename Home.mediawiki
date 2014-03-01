@@ -59,6 +59,7 @@ Mental notes regarding installation instructions for 2.3.0:
 * [http://www.cfd-online.com/Forums/openfoam-installation/118300-paraview-refuses-start-after-installation-openfoam.html#post476529]
 * [http://www.cfd-online.com/Forums/openfoam-installation/130217-2-3-0-fedora-19-problem.html#post476355]
 * [http://www.cfd-online.com/Forums/openfoam-installation/130485-openfoam-gcc-configuration-problem.html#post477050]
+* [http://www.cfd-online.com/Forums/openfoam-installation/130553-openfoam-2-3-installation-question-prerequistes-salome-meca-debian.html#post477412]
 
 
 Mental notes regarding installation instructions for swak4Foam:
