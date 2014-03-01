@@ -44,6 +44,7 @@ TODO:
 ** Create wiki page regarding this exporter.
 * [http://www.cfd-online.com/Forums/openfoam-solving/129234-pimpledymfoam-when-restarting-case-large-spike-forces.html#post477097]
 * [http://www.cfd-online.com/Forums/openfoam/106545-irregular-model-simulation-chtmultiregionfoam-3.html#post476947]
+* [http://www.cfd-online.com/Forums/engrid/130530-engrid-1-4-installation-problem.html#post477489]
 
 
 Mental notes regarding installation instructions for 2.3.0:
