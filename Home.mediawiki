@@ -20,11 +20,8 @@ Ongoing:
 
 
 TODO:
-* [http://www.cfd-online.com/Forums/openfoam/120722-density_based-turbo-openfoam-2-2-0-a.html#post475426]
-** Need to search a bit regarding density based solvers, to know if they exist on 2.3.
 * [http://www.cfd-online.com/Forums/openfoam/126652-conjugate-heat-transfer-openfoam-2.html#post475389]
 ** Needs a deeper assessment of what the problem is with the slow flows. And needs some analytical analysis.
-* [http://www.cfd-online.com/Forums/openfoam-programming-development/121114-foamtocgns-cgnstofoam-openfoam-2-1-1-a.html#post476157]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/129966-regarding-modified-drag-force-formulation-application-dense-flows.html#post476231]
 * [http://www.cfd-online.com/Forums/openfoam-solving/128864-interphasechangefoam-error.html#post476406]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/128459-problem-sngrad-heat-flux.html#post476479]
@@ -37,7 +34,6 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-solving/130143-cooling-tower-several-aspects.html#post476744]
 * [http://www.cfd-online.com/Forums/openfoam-solving/114645-steady-state-transient-slovers.html#post476746]
 * [http://www.cfd-online.com/Forums/openfoam-solving/127502-running-mpi-2-laptops.html#post476623]
-* [http://www.cfd-online.com/Forums/openfoam-programming-development/128459-problem-sngrad-heat-flux.html#post476479]
 * [http://www.cfd-online.com/Forums/openfoam-post-processing/121843-foamtotecplot-360-openfoam-v221.html#post477391]
 ** Create wiki page regarding this exporter.
 * [http://www.cfd-online.com/Forums/openfoam-solving/129234-pimpledymfoam-when-restarting-case-large-spike-forces.html#post477097]
@@ -69,6 +65,7 @@ Mental notes regarding installation instructions for swak4Foam:
 # [http://www.cfd-online.com/Forums/paraview/125704-pvbatch-script-saving-animations-modifing-each-frame.html#post472520]
 # [http://www.cfd-online.com/Forums/openfoam-solving/119231-how-map-fields-openfoam-using-utility.html#post469197]
 #* [http://www.cfd-online.com/Forums/openfoam/105787-mapfield-same-mesh-one-more-patch.html#post469198]
+# [http://www.cfd-online.com/Forums/openfoam-programming-development/121114-foamtocgns-cgnstofoam-openfoam-2-1-1-a.html#post476157]
 
 
 ==== Threads and posts that I won't be able to answer any time soon: ====
