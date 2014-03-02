@@ -17,6 +17,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 '''Note''': Feel free to check these links and to answer to them yourself!
 
 Ongoing:
+* [http://www.cfd-online.com/Forums/openfoam-programming-development/128459-problem-sngrad-heat-flux.html#post476479]
 
 
 TODO:
@@ -24,7 +25,6 @@ TODO:
 ** Needs a deeper assessment of what the problem is with the slow flows. And needs some analytical analysis.
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/129966-regarding-modified-drag-force-formulation-application-dense-flows.html#post476231]
 * [http://www.cfd-online.com/Forums/openfoam-solving/128864-interphasechangefoam-error.html#post476406]
-* [http://www.cfd-online.com/Forums/openfoam-programming-development/128459-problem-sngrad-heat-flux.html#post476479]
 * [http://www.cfd-online.com/Forums/openfoam-installation/118300-paraview-refuses-start-after-installation-openfoam.html#post476529]
 * [http://www.cfd-online.com/Forums/openfoam-post-processing/105630-paraview-gray-scale-white-black.html]
 ** Improve details on how to use it...
