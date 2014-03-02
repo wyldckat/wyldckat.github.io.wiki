@@ -17,6 +17,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 '''Note''': Feel free to check these links and to answer to them yourself!
 
 Ongoing:
+* [http://www.cfd-online.com/Forums/openfoam-solving/114645-steady-state-transient-slovers.html#post476746]
 
 
 TODO:
@@ -24,11 +25,7 @@ TODO:
 ** Needs a deeper assessment of what the problem is with the slow flows. And needs some analytical analysis.
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/129966-regarding-modified-drag-force-formulation-application-dense-flows.html#post476231]
 * [http://www.cfd-online.com/Forums/openfoam-solving/128864-interphasechangefoam-error.html#post476406]
-* [http://www.cfd-online.com/Forums/openfoam-solving/126450-simple-vs-laplace.html#post477321]
-** Create wiki page with a list of possible GPU implementations for OpenFOAM: [http://www.paralution.com/]
 * [http://www.cfd-online.com/Forums/engrid/130221-stl-import-not-working.html#post476834]
-* [http://www.cfd-online.com/Forums/openfoam-solving/130143-cooling-tower-several-aspects.html#post476744]
-* [http://www.cfd-online.com/Forums/openfoam-solving/114645-steady-state-transient-slovers.html#post476746]
 * [http://www.cfd-online.com/Forums/openfoam-solving/127502-running-mpi-2-laptops.html#post476623]
 * [http://www.cfd-online.com/Forums/openfoam-post-processing/121843-foamtotecplot-360-openfoam-v221.html#post477391]
 ** Create wiki page regarding this exporter.
