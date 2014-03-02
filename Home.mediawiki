@@ -17,6 +17,11 @@ By the way, if you want to know some of the neat tricks I write about on the for
 '''Note''': Feel free to check these links and to answer to them yourself!
 
 Ongoing:
+* [http://www.cfd-online.com/Forums/openfoam/120722-density_based-turbo-openfoam-2-2-0-a.html#post477549]
+** Create wiki pages for these repositories:
+*** [http://sourceforge.net/p/openfoam-extend/DensityBasedTurbo/ci/master/tree/]
+*** [http://sourceforge.net/p/openfoam-extend/ShipHydroSIG/ci/master/tree/]
+
 
 TODO:
 * [http://www.cfd-online.com/Forums/openfoam/120722-density_based-turbo-openfoam-2-2-0-a.html#post475426]
