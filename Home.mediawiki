@@ -37,7 +37,6 @@ Mental notes regarding installation instructions for 2.3.0:
 ** Seems related: [http://www.cfd-online.com/Forums/openfoam-installation/121996-error-installing-openfoam-2-2-0-centos-6-4-a-2.html#post476541]
 * [http://www.cfd-online.com/Forums/openfoam-installation/129973-installation-openfoam-2-3-0-ubuntu-12-04-a.html]
 ** Still need to test with the 32bit build.
-* [http://openfoamwiki.net/index.php/Installation/Linux/OpenFOAM-2.3.0/openSUSE#openSUSE_13.1]
 
 
 Mental notes regarding installation instructions for swak4Foam:
