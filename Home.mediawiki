@@ -17,6 +17,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 '''Note''': Feel free to check these links and to answer to them yourself!
 
 Ongoing:
+* [http://www.cfd-online.com/Forums/openfoam/106545-irregular-model-simulation-chtmultiregionfoam-3.html#post476947]
 
 
 TODO:
@@ -25,7 +26,6 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/129966-regarding-modified-drag-force-formulation-application-dense-flows.html#post476231]
 * [http://www.cfd-online.com/Forums/openfoam-solving/128864-interphasechangefoam-error.html#post476406]
 * [http://www.cfd-online.com/Forums/engrid/130221-stl-import-not-working.html#post476834]
-* [http://www.cfd-online.com/Forums/openfoam/106545-irregular-model-simulation-chtmultiregionfoam-3.html#post476947]
 * [http://www.cfd-online.com/Forums/engrid/130530-engrid-1-4-installation-problem.html#post477489]
 * [http://www.cfd-online.com/Forums/openfoam-solving/130596-interdymfoam-sinking-ship-smiles.html#post477565]
 
