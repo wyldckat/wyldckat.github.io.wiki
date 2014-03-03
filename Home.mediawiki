@@ -9,14 +9,15 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 === Availability to answer questions on the CFD-Online forum ===
 
-'''Currently uncertain when I might be able to answer anyone.'''
+'''Currently uncertain when I might be able to answer anyone. Possibly during my vacation, on the 3rd and 4th of March, but then only on then 14th and 15th of March.'''
 
 
 ==== Threads and posts I still want to answer to: ====
 
 '''Note''': Feel free to check these links and to answer to them yourself!
 
-Ongoing: Nothing at the moment.
+Ongoing: 
+* [http://www.cfd-online.com/Forums/openfoam/130637-componentmixed-bc-motionu-file.html#post477738]
 
 
 TODO:
@@ -27,7 +28,6 @@ TODO:
 * [http://www.cfd-online.com/Forums/engrid/130530-engrid-1-4-installation-problem.html#post477489]
 * [http://www.cfd-online.com/Forums/openfoam-solving/130596-interdymfoam-sinking-ship-smiles.html#post477565]
 * [http://www.cfd-online.com/Forums/openfoam-solving/128864-interphasechangefoam-error-2.html#post477645]
-* [http://www.cfd-online.com/Forums/openfoam/130637-componentmixed-bc-motionu-file.html#post477738]
 * [http://www.cfd-online.com/Forums/paraview/130164-writeimage-xyplot-when-script-running-problem.html#post477737]
 
 
