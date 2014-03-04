@@ -17,12 +17,11 @@ By the way, if you want to know some of the neat tricks I write about on the for
 '''Note''': Feel free to check these links and to answer to them yourself!
 
 Ongoing: 
-* [http://www.cfd-online.com/Forums/openfoam-programming-development/129966-regarding-modified-drag-force-formulation-application-dense-flows.html#post476231]
-
-
-TODO:
 * [http://www.cfd-online.com/Forums/openfoam/126652-conjugate-heat-transfer-openfoam-2.html#post475389]
 ** Needs a deeper assessment of what the problem is with the slow flows. And needs some analytical analysis.
+** Actually, I need the analytical expression for heat convection for water, depending on mass flow or something...
+
+TODO:
 * [http://www.cfd-online.com/Forums/openfoam-solving/130596-interdymfoam-sinking-ship-smiles.html#post477565]
 
 
