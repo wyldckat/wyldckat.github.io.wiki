@@ -17,12 +17,9 @@ By the way, if you want to know some of the neat tricks I write about on the for
 '''Note''': Feel free to check these links and to answer to them yourself!
 
 Ongoing: 
-* [http://www.cfd-online.com/Forums/openfoam/126652-conjugate-heat-transfer-openfoam-2.html#post475389]
-** Needs a deeper assessment of what the problem is with the slow flows. And needs some analytical analysis.
-** Actually, I need the analytical expression for heat convection for water, depending on mass flow or something...
+* [http://www.cfd-online.com/Forums/openfoam-solving/130596-interdymfoam-sinking-ship-smiles.html#post477565]
 
 TODO:
-* [http://www.cfd-online.com/Forums/openfoam-solving/130596-interdymfoam-sinking-ship-smiles.html#post477565]
 
 
 Mental notes regarding installation instructions for 2.3.0:
@@ -30,12 +27,6 @@ Mental notes regarding installation instructions for 2.3.0:
 ** Strange bug in CMake... I think I got it in the past, but not sure how I solved it...
 ** Mental note: there is no hurry, since the forum member skipped to OpenFOAM 2.3.0 and is happily using it.
 ** Seems related: [http://www.cfd-online.com/Forums/openfoam-installation/121996-error-installing-openfoam-2-2-0-centos-6-4-a-2.html#post476541]
-* Check about this on CentOS 6.5: http://www.openfoam.org/mantisbt/view.php?id=1116#c2919
-
-
-Mental notes regarding installation instructions for swak4Foam:
-* [http://www.cfd-online.com/Forums/openfoam-installation/130348-installation-swak4foam-linux-newbie.html#post477352]
-* [http://www.cfd-online.com/Forums/openfoam-installation/113239-error-installing-swak4foam-5.html#post477151]
 
 
 ==== Threads and posts that I want to answer sometime in the somewhat-near future: ====
@@ -49,6 +40,10 @@ Mental notes regarding installation instructions for swak4Foam:
 # [http://www.cfd-online.com/Forums/openfoam-solving/119231-how-map-fields-openfoam-using-utility.html#post469197]
 #* [http://www.cfd-online.com/Forums/openfoam/105787-mapfield-same-mesh-one-more-patch.html#post469198]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/121114-foamtocgns-cgnstofoam-openfoam-2-1-1-a.html#post476157]
+
+Mental notes regarding installation instructions for a third-party instructions page for swak4Foam:
+* [http://www.cfd-online.com/Forums/openfoam-installation/130348-installation-swak4foam-linux-newbie.html#post477352]
+* [http://www.cfd-online.com/Forums/openfoam-installation/113239-error-installing-swak4foam-5.html#post477151]
 
 
 ==== Threads and posts that I won't be able to answer any time soon: ====
