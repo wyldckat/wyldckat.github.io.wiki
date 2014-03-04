@@ -9,7 +9,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 === Availability to answer questions on the CFD-Online forum ===
 
-'''Currently uncertain when I might be able to answer anyone. Possibly during my vacation, on the 3rd and 4th of March, but then only on then 14th and 15th of March.'''
+'''Currently uncertain when I might be able to answer anyone. Possibly only on the 14th and 15th of March.'''
 
 
 ==== Threads and posts I still want to answer to: ====
@@ -17,9 +17,9 @@ By the way, if you want to know some of the neat tricks I write about on the for
 '''Note''': Feel free to check these links and to answer to them yourself!
 
 Ongoing: 
-* [http://www.cfd-online.com/Forums/openfoam-solving/130596-interdymfoam-sinking-ship-smiles.html#post477565]
 
 TODO:
+* [http://www.cfd-online.com/Forums/openfoam-solving/130596-interdymfoam-sinking-ship-smiles.html#post477565]
 
 
 Mental notes regarding installation instructions for 2.3.0:
