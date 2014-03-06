@@ -23,6 +23,7 @@ Ongoing:
 TODO:
 * [http://www.cfd-online.com/Forums/openfoam-solving/130596-interdymfoam-sinking-ship-smiles.html#post477565]
 * [http://www.cfd-online.com/Forums/paraview/130853-calculate-mass-flow-rate-over-surface.html]
+* [http://www.cfd-online.com/Forums/openfoam-bugs/130476-using-calc-parallel-openfoam-2-2-2-a.html]
 
 
 Mental notes regarding installation instructions for 2.3.0:
