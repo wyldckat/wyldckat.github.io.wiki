@@ -25,6 +25,8 @@ TODO:
 * [http://www.cfd-online.com/Forums/paraview/130853-calculate-mass-flow-rate-over-surface.html]
 * [http://www.cfd-online.com/Forums/openfoam-bugs/130476-using-calc-parallel-openfoam-2-2-2-a.html]
 * [http://www.cfd-online.com/Forums/openfoam-bugs/130858-possible-bug-openfoam-interpolation-class.html]
+* [http://www.cfd-online.com/Forums/openfoam-programming-development/72558-dakota-openfoam.html#post478844]
+* [http://www.cfd-online.com/Forums/openfoam/106545-irregular-model-simulation-chtmultiregionfoam-3.html#post478834]
 
 
 Mental notes regarding installation instructions for 2.3.0:
