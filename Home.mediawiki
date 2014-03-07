@@ -28,6 +28,8 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/72558-dakota-openfoam.html#post478844]
 * [http://www.cfd-online.com/Forums/openfoam/106545-irregular-model-simulation-chtmultiregionfoam-3.html#post478834]
 * [http://www.cfd-online.com/Forums/openfoam-installation/130860-truncated-terminal-output-using-run-time-code-compilation-parallel.html#post478750]
+* [http://www.cfd-online.com/Forums/openfoam-solving/128864-interphasechangefoam-error-2.html#post478727]
+* [http://www.cfd-online.com/Forums/openfoam-installation/129810-installation-foam-extend-3-0-a.html#post478669]
 
 
 Mental notes regarding installation instructions for 2.3.0:
