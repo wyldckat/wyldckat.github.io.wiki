@@ -38,6 +38,8 @@ Mental notes regarding installation instructions for 2.3.0:
 ** Strange bug in CMake... I think I got it in the past, but not sure how I solved it...
 ** Mental note: there is no hurry, since the forum member skipped to OpenFOAM 2.3.0 and is happily using it.
 ** Seems related: [http://www.cfd-online.com/Forums/openfoam-installation/121996-error-installing-openfoam-2-2-0-centos-6-4-a-2.html#post476541]
+* [http://www.cfd-online.com/Forums/openfoam-installation/130920-openfoam-1-6-ext-installation-problem.html#post478890]
+** Write instructions for 1.6-ext on openSUSE 12.3?
 
 
 ==== Threads and posts that I want to answer sometime in the somewhat-near future: ====
