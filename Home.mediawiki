@@ -19,6 +19,7 @@ Apparently I'm able to answer at the end of each day, but I don't for how long..
 '''Note''': Feel free to check these links and to answer to them yourself!
 
 Ongoing: 
+* [http://www.cfd-online.com/Forums/openfoam-installation/131170-problems-installing-openfoam-2-3-0-1-6-ext-foam-extend-3-0-a.html]
 
 TODO:
 * [http://www.cfd-online.com/Forums/openfoam-solving/130596-interdymfoam-sinking-ship-smiles.html#post477565]
@@ -29,7 +30,6 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam/106545-irregular-model-simulation-chtmultiregionfoam-3.html#post478834]
 * [http://www.cfd-online.com/Forums/openfoam-installation/130860-truncated-terminal-output-using-run-time-code-compilation-parallel.html#post478750]
 * [http://www.cfd-online.com/Forums/openfoam-solving/128864-interphasechangefoam-error-2.html#post478727]
-* [http://www.cfd-online.com/Forums/openfoam-installation/129810-installation-foam-extend-3-0-a.html#post478669]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/131033-parafoam-aachenbomb-particle-tracing.html#post478860]
 * [http://www.cfd-online.com/Forums/openfoam-solving/59602-perturbu.html#post479118]
 
