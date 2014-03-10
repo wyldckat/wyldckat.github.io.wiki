@@ -18,8 +18,7 @@ Apparently I'm able to answer at the end of each day, but I don't for how long..
 
 '''Note''': Feel free to check these links and to answer to them yourself!
 
-Ongoing: 
-* [http://www.cfd-online.com/Forums/openfoam-installation/131170-problems-installing-openfoam-2-3-0-1-6-ext-foam-extend-3-0-a.html]
+Ongoing: Nothing at the moment.
 
 TODO:
 * [http://www.cfd-online.com/Forums/openfoam-solving/130596-interdymfoam-sinking-ship-smiles.html#post477565]
