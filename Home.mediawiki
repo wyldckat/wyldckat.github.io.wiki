@@ -31,6 +31,8 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-solving/128864-interphasechangefoam-error-2.html#post478727]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/131033-parafoam-aachenbomb-particle-tracing.html#post478860]
 * [http://www.cfd-online.com/Forums/openfoam-solving/59602-perturbu.html#post479118]
+* [http://www.cfd-online.com/Forums/openfoam-installation/80373-pstream-cray.html#post479354]
+* [http://www.cfd-online.com/Forums/openfoam-meshing-other/123970-fluent3dmeshtofoam-conversion-problem.html#post479512]
 
 
 Mental notes regarding installation instructions for 2.3.0:
