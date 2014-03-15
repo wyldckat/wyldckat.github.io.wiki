@@ -38,6 +38,8 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-installation/130788-how-install-swak4foam-2-3-a.html#post480163]
 ** Create a mirror of the HG repo of swak4Foam
 * [http://www.cfd-online.com/Forums/openfoam/131395-lagrangian-boundary-condition-interstitialinletvelocity.html#post479935]
+* [http://www.cfd-online.com/Forums/openfoam-paraview/131115-paraview-isolines.html]
+* [http://www.cfd-online.com/Forums/openfoam-paraview/75624-plot-temperature-vs-time-paraview-chtmultiregionfoam.html]
 
 Mental notes regarding installation instructions for 2.3.0:
 * [http://www.cfd-online.com/Forums/openfoam-installation/129700-error-building-paraview-3-12-0-centos-6-5-a.html#post475346]
