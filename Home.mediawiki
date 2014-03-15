@@ -16,10 +16,10 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 '''Note''': Feel free to check these links and to answer to them yourself!
 
-Ongoing: Nothing at the moment.
+Ongoing:
+* [http://www.cfd-online.com/Forums/openfoam-installation/131170-problems-installing-openfoam-2-3-0-1-6-ext-foam-extend-3-0-a.html#post479612]
 
 TODO:
-* [http://www.cfd-online.com/Forums/openfoam-installation/131170-problems-installing-openfoam-2-3-0-1-6-ext-foam-extend-3-0-a.html#post479612]
 * [http://www.cfd-online.com/Forums/openfoam-solving/130596-interdymfoam-sinking-ship-smiles.html#post477565]
 * [http://www.cfd-online.com/Forums/paraview/130853-calculate-mass-flow-rate-over-surface.html]
 * [http://www.cfd-online.com/Forums/openfoam-bugs/130476-using-calc-parallel-openfoam-2-2-2-a.html]
@@ -52,6 +52,10 @@ Mental notes regarding installation instructions for 2.3.0:
 ** About wget: <pre>ERROR: certificate common name `www.github.com' doesn't match requested host name `raw.github.com'.
 To connect to raw.github.com insecurely, use `--no-check-certificate'.</pre>
 ** About readline: <pre>$HOME/OpenFOAM/OpenFOAM-2.3.0/applications/utilities/mesh/manipulation/setSet/Allwmake NO_READLINE</pre>
+
+* To add to the wiki:
+** [https://github.com/nicolasedh/salomeToOpenFOAM]
+** [https://github.com/nicolasedh/hexBlocker]
 
 
 ==== Threads and posts that I want to answer sometime in the somewhat-near future: ====
