@@ -37,6 +37,8 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-bugs/130858-possible-bug-openfoam-interpolation-class.html]
 * [http://www.cfd-online.com/Forums/openfoam-solving/130596-interdymfoam-sinking-ship-smiles.html#post479889]
 * [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/126987-need-help-installing-helyx-os-ubuntu-12-04-a.html#post479806]
+* [http://www.cfd-online.com/Forums/openfoam-installation/130788-how-install-swak4foam-2-3-a.html#post480163]
+** Create a mirror of the HG repo of swak4Foam
 
 Mental notes regarding installation instructions for 2.3.0:
 * [http://www.cfd-online.com/Forums/openfoam-installation/129700-error-building-paraview-3-12-0-centos-6-5-a.html#post475346]
