@@ -9,9 +9,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 === Availability to answer questions on the CFD-Online forum ===
 
-'''Currently uncertain when I might be able to answer anyone. Possibly only on the 14th and 15th of March.'''
-
-Apparently I'm able to answer at the end of each day, but I don't for how long...
+'''Currently trying to answer as many as I can, during the 15th and 16th of March.'''
 
 
 ==== Threads and posts I still want to answer to: ====
@@ -39,6 +37,7 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/126987-need-help-installing-helyx-os-ubuntu-12-04-a.html#post479806]
 * [http://www.cfd-online.com/Forums/openfoam-installation/130788-how-install-swak4foam-2-3-a.html#post480163]
 ** Create a mirror of the HG repo of swak4Foam
+* [http://www.cfd-online.com/Forums/openfoam/131395-lagrangian-boundary-condition-interstitialinletvelocity.html#post479935]
 
 Mental notes regarding installation instructions for 2.3.0:
 * [http://www.cfd-online.com/Forums/openfoam-installation/129700-error-building-paraview-3-12-0-centos-6-5-a.html#post475346]
@@ -47,7 +46,10 @@ Mental notes regarding installation instructions for 2.3.0:
 ** Seems related: [http://www.cfd-online.com/Forums/openfoam-installation/121996-error-installing-openfoam-2-2-0-centos-6-4-a-2.html#post476541]
 * [http://www.cfd-online.com/Forums/openfoam-installation/130920-openfoam-1-6-ext-installation-problem.html#post478890]
 ** Write instructions for 1.6-ext on openSUSE 12.3?
-
+* To add to the FAQ page: [http://openfoamwiki.net/index.php/FAQ/Installation_and_Running]
+** About wget: <pre>ERROR: certificate common name `www.github.com' doesn't match requested host name `raw.github.com'.
+To connect to raw.github.com insecurely, use `--no-check-certificate'.</pre>
+** About readline: <pre>$HOME/OpenFOAM/OpenFOAM-2.3.0/applications/utilities/mesh/manipulation/setSet/Allwmake NO_READLINE</pre>
 
 
 ==== Threads and posts that I want to answer sometime in the somewhat-near future: ====
