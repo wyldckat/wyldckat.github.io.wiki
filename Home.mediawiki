@@ -19,6 +19,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 Ongoing: Nothing at the moment.
 
 TODO:
+* [http://www.cfd-online.com/Forums/openfoam-installation/131366-problems-installing-pv-4-1-mpi-2-3-a.html]
 * [http://www.cfd-online.com/Forums/openfoam-solving/130596-interdymfoam-sinking-ship-smiles.html#post477565]
 * [http://www.cfd-online.com/Forums/paraview/130853-calculate-mass-flow-rate-over-surface.html]
 * [http://www.cfd-online.com/Forums/openfoam-bugs/130476-using-calc-parallel-openfoam-2-2-2-a.html]
