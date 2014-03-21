@@ -19,7 +19,9 @@ By the way, if you want to know some of the neat tricks I write about on the for
 Ongoing: Nothing at the moment.
 
 TODO:
+* [www.cfd-online.com/Forums/openfoam-installation/131570-compile-thirdparty-2-3-0-a.html]
 * [http://www.cfd-online.com/Forums/openfoam-solving/130596-interdymfoam-sinking-ship-smiles.html#post477565]
+** Sort-of related: [https://github.com/OpenFOAM/OpenFOAM-2.3.x/commit/9d0ee459184976e87290028c7c4d6c746a5a1d02]
 * [http://www.cfd-online.com/Forums/paraview/130853-calculate-mass-flow-rate-over-surface.html]
 * [http://www.cfd-online.com/Forums/openfoam-bugs/130476-using-calc-parallel-openfoam-2-2-2-a.html]
 * [http://www.cfd-online.com/Forums/openfoam-bugs/130858-possible-bug-openfoam-interpolation-class.html]
