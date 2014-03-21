@@ -58,6 +58,7 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-solving/122541-movingwallvelocity-bc-lead-unphysical-pressure-then-velocity.html#post480885]
 * [http://www.cfd-online.com/Forums/openfoam/126652-conjugate-heat-transfer-openfoam-2.html#post481121]
 * [http://www.cfd-online.com/Forums/openfoam/131659-error-pimpledymfoam-propeller-tutorial.html#post481217]
+* [http://www.cfd-online.com/Forums/openfoam-post-processing/125447-fieldaverage-not-averaging.html#post481319]
 
 
 Mental notes regarding installation instructions for 2.3.0:
