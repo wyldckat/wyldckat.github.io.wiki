@@ -18,8 +18,12 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 Ongoing: Nothing at the moment.
 
-TODO:
+Installation issues first:
 * [www.cfd-online.com/Forums/openfoam-installation/131570-compile-thirdparty-2-3-0-a.html]
+* [http://www.cfd-online.com/Forums/openfoam-installation/107102-compilation-error-openfoam-ext-ubantu-10-04-32-bit.html#post481006]
+* [http://www.cfd-online.com/Forums/openfoam-installation/131366-problems-installing-pv-4-1-mpi-2-3-a.html#post481031]
+
+TODO:
 * [http://www.cfd-online.com/Forums/openfoam-solving/130596-interdymfoam-sinking-ship-smiles.html#post477565]
 ** Sort-of related: [https://github.com/OpenFOAM/OpenFOAM-2.3.x/commit/9d0ee459184976e87290028c7c4d6c746a5a1d02]
 * [http://www.cfd-online.com/Forums/paraview/130853-calculate-mass-flow-rate-over-surface.html]
@@ -46,6 +50,15 @@ TODO:
 * [http://www.cfd-online.com/Forums/paraview/131779-constant-mesh-vectors-changing-time.html]
 * [http://www.cfd-online.com/Forums/paraview/131778-contour-mage-defect.html]
 * [http://www.cfd-online.com/Forums/paraview/131599-unstructured-data-structured.html]
+* [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/104855-snappyhexmesh-doesnt-snap-2.html#post480610]
+* [http://www.cfd-online.com/Forums/openfoam-post-processing/125232-monitor-total-pressure-running-simulation-using-functionobjects.html#post480420]
+** It's CFD-Cat's post that matters.
+* [http://www.cfd-online.com/Forums/openfoam-programming-development/116302-cyclic-boundary-conditions-fsi.html#post480815]
+* [http://www.cfd-online.com/Forums/openfoam-post-processing/117621-i-want-openfoam-email-me-when-its-done-too-much-ask-2.html#post480837]
+* [http://www.cfd-online.com/Forums/openfoam-solving/122541-movingwallvelocity-bc-lead-unphysical-pressure-then-velocity.html#post480885]
+* [http://www.cfd-online.com/Forums/openfoam/126652-conjugate-heat-transfer-openfoam-2.html#post481121]
+* [http://www.cfd-online.com/Forums/openfoam/131659-error-pimpledymfoam-propeller-tutorial.html#post481217]
+
 
 Mental notes regarding installation instructions for 2.3.0:
 * [http://www.cfd-online.com/Forums/openfoam-installation/129700-error-building-paraview-3-12-0-centos-6-5-a.html#post475346]
