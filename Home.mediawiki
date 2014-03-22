@@ -18,7 +18,6 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 Ongoing:
 * [http://www.cfd-online.com/Forums/openfoam-installation/131170-problems-installing-openfoam-2-3-0-1-6-ext-foam-extend-3-0-a-2.html#post480387]
-* []
 
 Installation issues first:
 * [www.cfd-online.com/Forums/openfoam-installation/131570-compile-thirdparty-2-3-0-a.html]
