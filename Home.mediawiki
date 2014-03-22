@@ -17,13 +17,11 @@ By the way, if you want to know some of the neat tricks I write about on the for
 '''Note''': Feel free to check these links and to answer to them yourself!
 
 Ongoing:
-* [http://www.cfd-online.com/Forums/openfoam/103279-contrib-swak4foam-3.html#post481370]
-** Mental notes regarding installation instructions for a third-party instructions page for swak4Foam:
-*** [http://www.cfd-online.com/Forums/openfoam-installation/130348-installation-swak4foam-linux-newbie.html#post477352]
-*** [http://www.cfd-online.com/Forums/openfoam-installation/113239-error-installing-swak4foam-5.html#post477151]
 
 
 Installation issues first:
+* [http://openfoamwiki.net/index.php/Installation/Linux/foam-extend-3.0/Ubuntu]
+** Need to update instructions regarding swak4Foam.
 
 TODO:
 * [http://www.cfd-online.com/Forums/openfoam/131488-immersed-boundary-cylinder-tutorial-using-icoibfoam-application.html]
