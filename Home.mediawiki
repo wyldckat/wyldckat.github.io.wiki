@@ -17,7 +17,6 @@ By the way, if you want to know some of the neat tricks I write about on the for
 '''Note''': Feel free to check these links and to answer to them yourself!
 
 Ongoing:
-* [www.cfd-online.com/Forums/openfoam-installation/131570-compile-thirdparty-2-3-0-a.html]
 
 
 Installation issues first:
