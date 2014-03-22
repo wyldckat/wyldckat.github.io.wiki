@@ -22,6 +22,7 @@ Installation issues first:
 * [www.cfd-online.com/Forums/openfoam-installation/131570-compile-thirdparty-2-3-0-a.html]
 * [http://www.cfd-online.com/Forums/openfoam-installation/107102-compilation-error-openfoam-ext-ubantu-10-04-32-bit.html#post481006]
 * [http://www.cfd-online.com/Forums/openfoam-installation/131366-problems-installing-pv-4-1-mpi-2-3-a.html#post481031]
+* [http://www.cfd-online.com/Forums/openfoam/103279-contrib-swak4foam-3.html#post481370]
 
 TODO:
 * [http://www.cfd-online.com/Forums/openfoam/131488-immersed-boundary-cylinder-tutorial-using-icoibfoam-application.html]
