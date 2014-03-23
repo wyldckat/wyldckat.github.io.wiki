@@ -9,14 +9,14 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 === Availability to answer questions on the CFD-Online forum ===
 
-'''It's unlikely that I'll be able to answer much until the 22nd and 23rd of March. And even then...'''
+'''It's unlikely that I'll be able to answer much until the 29th and 30th of March. And even then...'''
 
 
 ==== Threads and posts I still want to answer to: ====
 
 '''Note''': Feel free to check these links and to answer to them yourself!
 
-Ongoing: Trying to answer to as many posts that can be answered in a quick way.
+Ongoing: Nothing at the moment.
 
 
 TODO:
@@ -26,9 +26,7 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-installation/130788-how-install-swak4foam-2-3-a.html#post480163]
 ** Create a mirror of the HG repo of swak4Foam
 ** Notes on the topic of hg-git: http://www.labradoc.com/i/follower/p/github-notes
-* [http://www.cfd-online.com/Forums/openfoam/131659-error-pimpledymfoam-propeller-tutorial.html#post481217]
 * [http://www.cfd-online.com/Forums/openfoam-post-processing/125447-fieldaverage-not-averaging.html#post481319]
-* [http://www.cfd-online.com/Forums/openfoam-paraview/131526-how-visualize-cellset-region.html]
 
 
 Mental notes regarding installation instructions for 2.3.0:
