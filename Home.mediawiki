@@ -26,7 +26,6 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-installation/130788-how-install-swak4foam-2-3-a.html#post480163]
 ** Create a mirror of the HG repo of swak4Foam
 ** Notes on the topic of hg-git: http://www.labradoc.com/i/follower/p/github-notes
-* [http://www.cfd-online.com/Forums/openfoam/126652-conjugate-heat-transfer-openfoam-2.html#post481121]
 * [http://www.cfd-online.com/Forums/openfoam/131659-error-pimpledymfoam-propeller-tutorial.html#post481217]
 * [http://www.cfd-online.com/Forums/openfoam-post-processing/125447-fieldaverage-not-averaging.html#post481319]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/131526-how-visualize-cellset-region.html]
