@@ -16,14 +16,11 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 '''Note''': Feel free to check these links and to answer to them yourself!
 
-Ongoing:
-* [http://www.cfd-online.com/Forums/openfoam-solving/130596-interdymfoam-sinking-ship-smiles.html#post477565]
-** Sort-of related: [https://github.com/OpenFOAM/OpenFOAM-2.3.x/commit/9d0ee459184976e87290028c7c4d6c746a5a1d02]
+Ongoing: Trying to answer to as many posts that can be answered in a quick way.
 
 
 TODO:
 * [http://www.cfd-online.com/Forums/openfoam/131488-immersed-boundary-cylinder-tutorial-using-icoibfoam-application.html]
-* [http://www.cfd-online.com/Forums/openfoam-bugs/130858-possible-bug-openfoam-interpolation-class.html]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/72558-dakota-openfoam.html#post478844]
 * [http://www.cfd-online.com/Forums/openfoam/106545-irregular-model-simulation-chtmultiregionfoam-3.html#post478834]
 * [http://www.cfd-online.com/Forums/openfoam-installation/130860-truncated-terminal-output-using-run-time-code-compilation-parallel.html#post478750]
