@@ -17,6 +17,8 @@ By the way, if you want to know some of the neat tricks I write about on the for
 '''Note''': Feel free to check these links and to answer to them yourself!
 
 Ongoing: Trying to answer to as many posts that can be answered in a quick way.
+* [http://www.cfd-online.com/Forums/openfoam-post-processing/125232-monitor-total-pressure-running-simulation-using-functionobjects.html#post480420]
+** It's CFD-Cat's post that matters.
 
 
 TODO:
@@ -26,8 +28,6 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-installation/130788-how-install-swak4foam-2-3-a.html#post480163]
 ** Create a mirror of the HG repo of swak4Foam
 ** Notes on the topic of hg-git: http://www.labradoc.com/i/follower/p/github-notes
-* [http://www.cfd-online.com/Forums/openfoam-post-processing/125232-monitor-total-pressure-running-simulation-using-functionobjects.html#post480420]
-** It's CFD-Cat's post that matters.
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/116302-cyclic-boundary-conditions-fsi.html#post480815]
 * [http://www.cfd-online.com/Forums/openfoam-post-processing/117621-i-want-openfoam-email-me-when-its-done-too-much-ask-2.html#post480837]
 * [http://www.cfd-online.com/Forums/openfoam-solving/122541-movingwallvelocity-bc-lead-unphysical-pressure-then-velocity.html#post480885]
