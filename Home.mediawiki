@@ -26,7 +26,6 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-installation/130788-how-install-swak4foam-2-3-a.html#post480163]
 ** Create a mirror of the HG repo of swak4Foam
 ** Notes on the topic of hg-git: http://www.labradoc.com/i/follower/p/github-notes
-* [http://www.cfd-online.com/Forums/openfoam/131395-lagrangian-boundary-condition-interstitialinletvelocity.html#post479935]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/131115-paraview-isolines.html]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/131586-particle-tracking-particle-pathlines-paraview.html]
 * [http://www.cfd-online.com/Forums/openfoam-installation/131326-parafoam-reader-module-libraries-do-not-exist.html]
