@@ -16,12 +16,8 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 '''Note''': Feel free to check these links and to answer to them yourself!
 
-Ongoing:
+Ongoing: Nothing at the moment.
 
-
-Installation issues first:
-* [http://openfoamwiki.net/index.php/Installation/Linux/foam-extend-3.0/Ubuntu]
-** Need to update instructions regarding swak4Foam.
 
 TODO:
 * [http://www.cfd-online.com/Forums/openfoam/131488-immersed-boundary-cylinder-tutorial-using-icoibfoam-application.html]
