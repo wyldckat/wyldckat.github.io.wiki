@@ -24,11 +24,6 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam/131488-immersed-boundary-cylinder-tutorial-using-icoibfoam-application.html]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/72558-dakota-openfoam.html#post478844]
 * [http://www.cfd-online.com/Forums/openfoam/106545-irregular-model-simulation-chtmultiregionfoam-3.html#post478834]
-* [http://www.cfd-online.com/Forums/openfoam-solving/59602-perturbu.html#post479118]
-* [http://www.cfd-online.com/Forums/openfoam-installation/80373-pstream-cray.html#post479354]
-* [http://www.cfd-online.com/Forums/openfoam-meshing-other/123970-fluent3dmeshtofoam-conversion-problem.html#post479512]
-* [http://www.cfd-online.com/Forums/openfoam-bugs/130858-possible-bug-openfoam-interpolation-class.html]
-* [http://www.cfd-online.com/Forums/openfoam-solving/130596-interdymfoam-sinking-ship-smiles.html#post479889]
 * [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/126987-need-help-installing-helyx-os-ubuntu-12-04-a.html#post479806]
 * [http://www.cfd-online.com/Forums/openfoam-installation/130788-how-install-swak4foam-2-3-a.html#post480163]
 ** Create a mirror of the HG repo of swak4Foam
