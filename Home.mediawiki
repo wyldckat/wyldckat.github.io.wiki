@@ -17,15 +17,13 @@ By the way, if you want to know some of the neat tricks I write about on the for
 '''Note''': Feel free to check these links and to answer to them yourself!
 
 Ongoing: Trying to answer to as many posts that can be answered in a quick way.
+* [http://www.cfd-online.com/Forums/openfoam-installation/130860-truncated-terminal-output-using-run-time-code-compilation-parallel.html#post478750]
 
 
 TODO:
 * [http://www.cfd-online.com/Forums/openfoam/131488-immersed-boundary-cylinder-tutorial-using-icoibfoam-application.html]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/72558-dakota-openfoam.html#post478844]
 * [http://www.cfd-online.com/Forums/openfoam/106545-irregular-model-simulation-chtmultiregionfoam-3.html#post478834]
-* [http://www.cfd-online.com/Forums/openfoam-installation/130860-truncated-terminal-output-using-run-time-code-compilation-parallel.html#post478750]
-* [http://www.cfd-online.com/Forums/openfoam-solving/128864-interphasechangefoam-error-2.html#post478727]
-* [http://www.cfd-online.com/Forums/openfoam-paraview/131033-parafoam-aachenbomb-particle-tracing.html#post478860]
 * [http://www.cfd-online.com/Forums/openfoam-solving/59602-perturbu.html#post479118]
 * [http://www.cfd-online.com/Forums/openfoam-installation/80373-pstream-cray.html#post479354]
 * [http://www.cfd-online.com/Forums/openfoam-meshing-other/123970-fluent3dmeshtofoam-conversion-problem.html#post479512]
