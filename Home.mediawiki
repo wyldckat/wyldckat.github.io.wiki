@@ -26,8 +26,6 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-installation/130788-how-install-swak4foam-2-3-a.html#post480163]
 ** Create a mirror of the HG repo of swak4Foam
 ** Notes on the topic of hg-git: http://www.labradoc.com/i/follower/p/github-notes
-* [http://www.cfd-online.com/Forums/openfoam-programming-development/116302-cyclic-boundary-conditions-fsi.html#post480815]
-* [http://www.cfd-online.com/Forums/openfoam-post-processing/117621-i-want-openfoam-email-me-when-its-done-too-much-ask-2.html#post480837]
 * [http://www.cfd-online.com/Forums/openfoam-solving/122541-movingwallvelocity-bc-lead-unphysical-pressure-then-velocity.html#post480885]
 * [http://www.cfd-online.com/Forums/openfoam/126652-conjugate-heat-transfer-openfoam-2.html#post481121]
 * [http://www.cfd-online.com/Forums/openfoam/131659-error-pimpledymfoam-propeller-tutorial.html#post481217]
