@@ -26,7 +26,6 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-installation/130788-how-install-swak4foam-2-3-a.html#post480163]
 ** Create a mirror of the HG repo of swak4Foam
 ** Notes on the topic of hg-git: http://www.labradoc.com/i/follower/p/github-notes
-* [http://www.cfd-online.com/Forums/paraview/131599-unstructured-data-structured.html]
 * [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/104855-snappyhexmesh-doesnt-snap-2.html#post480610]
 * [http://www.cfd-online.com/Forums/openfoam-post-processing/125232-monitor-total-pressure-running-simulation-using-functionobjects.html#post480420]
 ** It's CFD-Cat's post that matters.
