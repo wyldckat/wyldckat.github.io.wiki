@@ -34,6 +34,7 @@ TODO:
 ** Might need to check which version of CMake Ubuntu 13.10 is using nowadays...
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/131813-question-mesh-update-fsi.html#post481802]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/131630-2-2-x-derived-class-cellzone-undefined-symbol-error.html#post481791]
+* [http://www.cfd-online.com/Forums/openfoam-installation/113239-error-installing-swak4foam-6.html#post482663]
 
 Mental notes regarding installation instructions for 2.3.0:
 * [http://www.cfd-online.com/Forums/openfoam-installation/129700-error-building-paraview-3-12-0-centos-6-5-a.html#post475346]
