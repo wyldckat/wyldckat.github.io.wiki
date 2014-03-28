@@ -46,6 +46,9 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-solving/122541-movingwallvelocity-bc-lead-unphysical-pressure-then-velocity.html#post482037]
 * [http://www.cfd-online.com/Forums/openfoam-installation/131144-prolem-installing-openfoam-ver-2-3-0-source-ubuntu-13-1-0-vmware.html#post481990]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/131630-2-2-x-derived-class-cellzone-undefined-symbol-error.html#post481791]
+* [http://www.cfd-online.com/Forums/openfoam-paraview/132174-no-point-values-u-paraview.html]
+* [http://www.cfd-online.com/Forums/openfoam-paraview/132168-parafoam-opengl-warning.html]
+* [http://www.cfd-online.com/Forums/openfoam-paraview/132190-paraview-4-10-openfoam-2-3-0-multiregion-decomposed-case.html]
 
 Mental notes regarding installation instructions for 2.3.0:
 * [http://www.cfd-online.com/Forums/openfoam-installation/129700-error-building-paraview-3-12-0-centos-6-5-a.html#post475346]
