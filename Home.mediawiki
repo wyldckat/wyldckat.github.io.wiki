@@ -37,6 +37,10 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-installation/113239-error-installing-swak4foam-6.html#post482663]
 * [http://www.cfd-online.com/Forums/openfoam-installation/124385-how-install-ccm26tofoam-of2-2-x-convert-ccm-file.html#post481656]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/131813-question-mesh-update-fsi.html#post481802]
+* [http://www.cfd-online.com/Forums/openfoam-programming-development/132147-multiphaseeulerfoamnew-command-not-found.html#post482596]
+* [http://www.cfd-online.com/Forums/openfoam/126652-conjugate-heat-transfer-openfoam-3.html#post482516]
+* [http://www.cfd-online.com/Forums/openfoam-bugs/120728-decomposepar-4-core-warning-error.html#post482470]
+* [http://www.cfd-online.com/Forums/openfoam/99532-chtmultiregionfoam-problem-tutorial.html#post482454]
 
 Mental notes regarding installation instructions for 2.3.0:
 * [http://www.cfd-online.com/Forums/openfoam-installation/129700-error-building-paraview-3-12-0-centos-6-5-a.html#post475346]
