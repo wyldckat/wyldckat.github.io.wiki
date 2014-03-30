@@ -25,7 +25,6 @@ Shortlist:
 * [http://www.cfd-online.com/Forums/openfoam-installation/130788-how-install-swak4foam-2-3-a.html#post480163]
 ** Create a mirror of the HG repo of swak4Foam
 ** Notes on the topic of hg-git: http://www.labradoc.com/i/follower/p/github-notes
-* [http://www.cfd-online.com/Forums/openfoam-installation/131551-installation-problems-1-6-ext-ubuntu-12-04-suse.html#post482283]
 * [http://www.cfd-online.com/Forums/openfoam-installation/131144-prolem-installing-openfoam-ver-2-3-0-source-ubuntu-13-1-0-vmware.html#post481990]
 ** Might need to check which version of CMake Ubuntu 13.10 is using nowadays...
 * [http://www.cfd-online.com/Forums/openfoam-installation/132036-paraview-4-1-0-cmake-compiling-error-cuda-convolution-driver.html]
