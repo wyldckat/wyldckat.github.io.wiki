@@ -22,6 +22,10 @@ Shortlist:
 * [http://www.cfd-online.com/Forums/openfoam/80048-groovybc-funkysetfields-married-got-kid-named-swak4foam-9.html#post482781]
 ** Need to have a look into how to improve the dependency order
 ** [https://sourceforge.net/apps/mantisbt/openfoam-extend/view.php?id=214]
+
+  wmakeLnInclude .
+  wmake Make/linux64GccDPOpt/dependencies
+
 * [http://www.cfd-online.com/Forums/openfoam-installation/130788-how-install-swak4foam-2-3-a.html#post480163]
 ** Create a git mirror of the HG repo of swak4Foam
 ** Notes on the topic of hg-git: http://www.labradoc.com/i/follower/p/github-notes
