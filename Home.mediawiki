@@ -25,6 +25,12 @@ Shortlist:
 * [http://www.cfd-online.com/Forums/openfoam-installation/130788-how-install-swak4foam-2-3-a.html#post480163]
 ** Create a mirror of the HG repo of swak4Foam
 ** Notes on the topic of hg-git: http://www.labradoc.com/i/follower/p/github-notes
+* [http://www.cfd-online.com/Forums/openfoam-installation/113239-error-installing-swak4foam-6.html#post482663]
+* [http://www.cfd-online.com/Forums/openfoam-installation/124385-how-install-ccm26tofoam-of2-2-x-convert-ccm-file.html#post481656]
+* [http://www.cfd-online.com/Forums/openfoam-installation/131551-installation-problems-1-6-ext-ubuntu-12-04-suse.html#post482283]
+* [http://www.cfd-online.com/Forums/openfoam-installation/131144-prolem-installing-openfoam-ver-2-3-0-source-ubuntu-13-1-0-vmware.html#post481990]
+** Might need to check which version of CMake Ubuntu 13.10 is using nowadays...
+* [http://www.cfd-online.com/Forums/openfoam-installation/132036-paraview-4-1-0-cmake-compiling-error-cuda-convolution-driver.html]
 
 
 TODO:
@@ -32,29 +38,21 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/72558-dakota-openfoam.html#post478844]
 * [http://www.cfd-online.com/Forums/openfoam/106545-irregular-model-simulation-chtmultiregionfoam-3.html#post478834]
 * [http://www.cfd-online.com/Forums/openfoam-post-processing/125447-fieldaverage-not-averaging.html#post481319]
-* [http://www.cfd-online.com/Forums/openfoam-installation/131551-installation-problems-1-6-ext-ubuntu-12-04-suse.html#post482283]
 * [http://www.cfd-online.com/Forums/openfoam-bugs/130476-using-calc-parallel-openfoam-2-2-2-a.html#post482046]
 * [http://www.cfd-online.com/Forums/openfoam-solving/122541-movingwallvelocity-bc-lead-unphysical-pressure-then-velocity.html#post482037]
-* [http://www.cfd-online.com/Forums/openfoam-installation/131144-prolem-installing-openfoam-ver-2-3-0-source-ubuntu-13-1-0-vmware.html#post481990]
-** Might need to check which version of CMake Ubuntu 13.10 is using nowadays...
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/131813-question-mesh-update-fsi.html#post481802]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/131630-2-2-x-derived-class-cellzone-undefined-symbol-error.html#post481791]
-* [http://www.cfd-online.com/Forums/openfoam-installation/113239-error-installing-swak4foam-6.html#post482663]
-* [http://www.cfd-online.com/Forums/openfoam-installation/124385-how-install-ccm26tofoam-of2-2-x-convert-ccm-file.html#post481656]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/131813-question-mesh-update-fsi.html#post481802]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/132147-multiphaseeulerfoamnew-command-not-found.html#post482596]
 * [http://www.cfd-online.com/Forums/openfoam/126652-conjugate-heat-transfer-openfoam-3.html#post482516]
 * [http://www.cfd-online.com/Forums/openfoam-bugs/120728-decomposepar-4-core-warning-error.html#post482470]
 * [http://www.cfd-online.com/Forums/openfoam/99532-chtmultiregionfoam-problem-tutorial.html#post482454]
-* [http://www.cfd-online.com/Forums/openfoam-installation/131551-installation-problems-1-6-ext-ubuntu-12-04-suse.html#post482283]
 * [http://www.cfd-online.com/Forums/openfoam-bugs/130476-using-calc-parallel-openfoam-2-2-2-a.html#post482046]
 * [http://www.cfd-online.com/Forums/openfoam-solving/122541-movingwallvelocity-bc-lead-unphysical-pressure-then-velocity.html#post482037]
-* [http://www.cfd-online.com/Forums/openfoam-installation/131144-prolem-installing-openfoam-ver-2-3-0-source-ubuntu-13-1-0-vmware.html#post481990]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/131630-2-2-x-derived-class-cellzone-undefined-symbol-error.html#post481791]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/132174-no-point-values-u-paraview.html]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/132168-parafoam-opengl-warning.html]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/132190-paraview-4-10-openfoam-2-3-0-multiregion-decomposed-case.html]
-* [http://www.cfd-online.com/Forums/openfoam-installation/132036-paraview-4-1-0-cmake-compiling-error-cuda-convolution-driver.html]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/131586-particle-tracking-particle-pathlines-paraview.html#post482828]
 
 Mental notes regarding installation instructions for 2.3.0:
