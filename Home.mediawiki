@@ -39,6 +39,8 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-paraview/132168-parafoam-opengl-warning.html]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/132190-paraview-4-10-openfoam-2-3-0-multiregion-decomposed-case.html]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/131586-particle-tracking-particle-pathlines-paraview.html#post482828]
+* [http://www.cfd-online.com/Forums/openfoam-meshing-blockmesh/122845-blockmesh-how-use-prism.html#post483006]
+** [http://www.cfd-online.com/Forums/openfoam-meshing-blockmesh/107171-uniform-prism-cells-blockmesh.html]
 
 
 Mental notes regarding swak4Foam:
