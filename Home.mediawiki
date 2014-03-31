@@ -19,6 +19,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 Ongoing: Nothing at the moment.
 
 TODO:
+* [http://www.cfd-online.com/Forums/openfoam-installation/131170-problems-installing-openfoam-2-3-0-1-6-ext-foam-extend-3-0-a-2.html#post482948]
 * [http://www.cfd-online.com/Forums/openfoam/131488-immersed-boundary-cylinder-tutorial-using-icoibfoam-application.html]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/72558-dakota-openfoam.html#post478844]
 * [http://www.cfd-online.com/Forums/openfoam/106545-irregular-model-simulation-chtmultiregionfoam-3.html#post478834]
@@ -41,6 +42,7 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-paraview/131586-particle-tracking-particle-pathlines-paraview.html#post482828]
 * [http://www.cfd-online.com/Forums/openfoam-meshing-blockmesh/122845-blockmesh-how-use-prism.html#post483006]
 ** [http://www.cfd-online.com/Forums/openfoam-meshing-blockmesh/107171-uniform-prism-cells-blockmesh.html]
+* [http://www.cfd-online.com/Forums/openfoam-paraview/132287-how-run-specific-paraview-version.html#post482963]
 
 
 Mental notes regarding swak4Foam:
