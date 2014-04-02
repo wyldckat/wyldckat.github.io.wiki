@@ -46,6 +46,9 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-post-processing/121581-probesdict-issues.html#post483216]
 * [http://www.cfd-online.com/Forums/openfoam-post-processing/121843-foamtotecplot-360-openfoam-v221.html#post483439]
 ** Need to update local tecplot repo
+* [http://www.cfd-online.com/Forums/openfoam-post-processing/116371-sampledict-controldict.html#post483380]
+** Doesn't ''sample'' run in parallel?
+* [http://www.cfd-online.com/Forums/openfoam-meshing-blockmesh/122845-blockmesh-how-use-prism.html#post483358]
 
 
 Mental notes regarding swak4Foam:
