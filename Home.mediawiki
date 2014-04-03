@@ -49,6 +49,8 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-post-processing/116371-sampledict-controldict.html#post483380]
 ** Doesn't ''sample'' run in parallel?
 * [http://www.cfd-online.com/Forums/openfoam-meshing-blockmesh/122845-blockmesh-how-use-prism.html#post483358]
+* [http://www.cfd-online.com/Forums/openfoam-solving/127502-running-mpi-2-laptops.html#post483723]
+* [http://www.cfd-online.com/Forums/openfoam-paraview/82036-do-particle-tracking-paraview-2.html#post483718]
 
 
 Mental notes regarding swak4Foam:
