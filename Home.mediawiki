@@ -52,6 +52,7 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-solving/127502-running-mpi-2-laptops.html#post483723]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/82036-do-particle-tracking-paraview-2.html#post483718]
 * [http://www.cfd-online.com/Forums/openfoam-installation/127815-foam-extend-3-0-installation.html#post483525]
+* [http://www.cfd-online.com/Forums/openfoam-solving/103050-running-foam-multiple-nodes-small-cluster.html#post483790]
 
 
 Mental notes regarding swak4Foam:
