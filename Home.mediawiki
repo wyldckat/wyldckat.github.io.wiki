@@ -17,10 +17,10 @@ By the way, if you want to know some of the neat tricks I write about on the for
 '''Note''': Feel free to check these links and to answer to them yourself!
 
 Ongoing:
-* [http://www.cfd-online.com/Forums/openfoam/106545-irregular-model-simulation-chtmultiregionfoam-3.html#post478834]
+* [http://www.cfd-online.com/Forums/openfoam-post-processing/116371-sampledict-controldict.html#post483380]
+** Doesn't ''sample'' run in parallel?
 
 TODO:
-* [http://www.cfd-online.com/Forums/openfoam-programming-development/72558-dakota-openfoam.html#post478844]
 * [http://www.cfd-online.com/Forums/openfoam-post-processing/125447-fieldaverage-not-averaging.html#post481319]
 * [http://www.cfd-online.com/Forums/openfoam-bugs/130476-using-calc-parallel-openfoam-2-2-2-a.html#post482046]
 * [http://www.cfd-online.com/Forums/openfoam-solving/122541-movingwallvelocity-bc-lead-unphysical-pressure-then-velocity.html#post482037]
@@ -44,8 +44,6 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-post-processing/121581-probesdict-issues.html#post483216]
 * [http://www.cfd-online.com/Forums/openfoam-post-processing/121843-foamtotecplot-360-openfoam-v221.html#post483439]
 ** Need to update local tecplot repo
-* [http://www.cfd-online.com/Forums/openfoam-post-processing/116371-sampledict-controldict.html#post483380]
-** Doesn't ''sample'' run in parallel?
 * [http://www.cfd-online.com/Forums/openfoam-meshing-blockmesh/122845-blockmesh-how-use-prism.html#post483358]
 * [http://www.cfd-online.com/Forums/openfoam-solving/127502-running-mpi-2-laptops.html#post483723]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/82036-do-particle-tracking-paraview-2.html#post483718]
@@ -53,7 +51,8 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-solving/103050-running-foam-multiple-nodes-small-cluster.html#post483790]
 * [http://www.cfd-online.com/Forums/openfoam-solving/69561-foam-fatal-error-foam-findetcfile-could-not-find-mandatory-file.html#post483961]
 * [http://www.cfd-online.com/Forums/openfoam-pre-processing/131044-oscillating-cylinder-dynamic-mesh.html#post484025]
-* 
+* [http://www.cfd-online.com/Forums/openfoam-programming-development/72558-dakota-openfoam.html#post478844]
+
 
 Mental notes regarding swak4Foam:
 * [http://www.cfd-online.com/Forums/openfoam/80048-groovybc-funkysetfields-married-got-kid-named-swak4foam-9.html#post482781]
