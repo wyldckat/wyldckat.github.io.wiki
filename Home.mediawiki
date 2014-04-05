@@ -25,10 +25,7 @@ TODO:
 ** Need to update the plane2D tutorial for OF 2.3
 ** [http://www.cfd-online.com/Forums/openfoam/99532-chtmultiregionfoam-problem-tutorial.html#post482454]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/132174-no-point-values-u-paraview.html]
-* [http://www.cfd-online.com/Forums/openfoam-paraview/132190-paraview-4-10-openfoam-2-3-0-multiregion-decomposed-case.html]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/131586-particle-tracking-particle-pathlines-paraview.html#post482828]
-* [http://www.cfd-online.com/Forums/openfoam-meshing-blockmesh/122845-blockmesh-how-use-prism.html#post483006]
-** [http://www.cfd-online.com/Forums/openfoam-meshing-blockmesh/107171-uniform-prism-cells-blockmesh.html]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/132287-how-run-specific-paraview-version.html#post482963]
 * [http://www.cfd-online.com/Forums/openfoam-post-processing/121581-probesdict-issues.html#post483216]
 * [http://www.cfd-online.com/Forums/openfoam-post-processing/121843-foamtotecplot-360-openfoam-v221.html#post483439]
