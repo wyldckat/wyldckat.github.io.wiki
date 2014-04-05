@@ -17,13 +17,10 @@ By the way, if you want to know some of the neat tricks I write about on the for
 '''Note''': Feel free to check these links and to answer to them yourself!
 
 Ongoing:
-* [http://www.cfd-online.com/Forums/openfoam-post-processing/116371-sampledict-controldict.html#post483380]
-** Doesn't ''sample'' run in parallel?
 
 TODO:
 * [http://www.cfd-online.com/Forums/openfoam-post-processing/125447-fieldaverage-not-averaging.html#post481319]
 * [http://www.cfd-online.com/Forums/openfoam-bugs/130476-using-calc-parallel-openfoam-2-2-2-a.html#post482046]
-* [http://www.cfd-online.com/Forums/openfoam-solving/122541-movingwallvelocity-bc-lead-unphysical-pressure-then-velocity.html#post482037]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/131813-question-mesh-update-fsi.html#post481802]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/131630-2-2-x-derived-class-cellzone-undefined-symbol-error.html#post481791]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/131813-question-mesh-update-fsi.html#post481802]
@@ -32,7 +29,6 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-bugs/120728-decomposepar-4-core-warning-error.html#post482470]
 * [http://www.cfd-online.com/Forums/openfoam/99532-chtmultiregionfoam-problem-tutorial.html#post482454]
 * [http://www.cfd-online.com/Forums/openfoam-bugs/130476-using-calc-parallel-openfoam-2-2-2-a.html#post482046]
-* [http://www.cfd-online.com/Forums/openfoam-solving/122541-movingwallvelocity-bc-lead-unphysical-pressure-then-velocity.html#post482037]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/131630-2-2-x-derived-class-cellzone-undefined-symbol-error.html#post481791]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/132174-no-point-values-u-paraview.html]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/132168-parafoam-opengl-warning.html]
