@@ -23,10 +23,8 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-bugs/130476-using-calc-parallel-openfoam-2-2-2-a.html#post482046]
 * [http://www.cfd-online.com/Forums/openfoam/126652-conjugate-heat-transfer-openfoam-3.html#post482516]
 ** Need to update the plane2D tutorial for OF 2.3
-* [http://www.cfd-online.com/Forums/openfoam-bugs/120728-decomposepar-4-core-warning-error.html#post482470]
-* [http://www.cfd-online.com/Forums/openfoam/99532-chtmultiregionfoam-problem-tutorial.html#post482454]
+** [http://www.cfd-online.com/Forums/openfoam/99532-chtmultiregionfoam-problem-tutorial.html#post482454]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/132174-no-point-values-u-paraview.html]
-* [http://www.cfd-online.com/Forums/openfoam-paraview/132168-parafoam-opengl-warning.html]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/132190-paraview-4-10-openfoam-2-3-0-multiregion-decomposed-case.html]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/131586-particle-tracking-particle-pathlines-paraview.html#post482828]
 * [http://www.cfd-online.com/Forums/openfoam-meshing-blockmesh/122845-blockmesh-how-use-prism.html#post483006]
