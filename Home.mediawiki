@@ -21,9 +21,7 @@ Ongoing:
 TODO:
 * [http://www.cfd-online.com/Forums/openfoam-post-processing/125447-fieldaverage-not-averaging.html#post481319]
 * [http://www.cfd-online.com/Forums/openfoam-bugs/130476-using-calc-parallel-openfoam-2-2-2-a.html#post482046]
-* [http://www.cfd-online.com/Forums/openfoam-programming-development/131630-2-2-x-derived-class-cellzone-undefined-symbol-error.html#post481791]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/131813-question-mesh-update-fsi.html#post481802]
-* [http://www.cfd-online.com/Forums/openfoam-programming-development/132147-multiphaseeulerfoamnew-command-not-found.html#post482596]
 * [http://www.cfd-online.com/Forums/openfoam/126652-conjugate-heat-transfer-openfoam-3.html#post482516]
 * [http://www.cfd-online.com/Forums/openfoam-bugs/120728-decomposepar-4-core-warning-error.html#post482470]
 * [http://www.cfd-online.com/Forums/openfoam/99532-chtmultiregionfoam-problem-tutorial.html#post482454]
