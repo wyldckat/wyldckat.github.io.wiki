@@ -29,6 +29,7 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-installation/127815-foam-extend-3-0-installation.html#post483525]
 * [http://www.cfd-online.com/Forums/openfoam-pre-processing/131044-oscillating-cylinder-dynamic-mesh.html#post484025]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/72558-dakota-openfoam.html#post478844]
+* [http://www.cfd-online.com/Forums/openfoam-paraview/132637-field-average-paraview.html]
 
 
 
