@@ -56,6 +56,7 @@ To connect to raw.github.com insecurely, use `--no-check-certificate'.</pre>
 * To add to the wiki:
 ** [https://github.com/nicolasedh/salomeToOpenFOAM]
 ** [https://github.com/nicolasedh/hexBlocker]
+** [http://www.cfd-online.com/Forums/openfoam-meshing/132628-extend-blockmesh-smoothing-capability.html#post484113]
 
 
 ==== Threads and posts that I want to answer sometime in the somewhat-near future: ====
