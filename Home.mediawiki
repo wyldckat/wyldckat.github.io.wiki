@@ -17,10 +17,6 @@ By the way, if you want to know some of the neat tricks I write about on the for
 '''Note''': Feel free to check these links and to answer to them yourself!
 
 Ongoing:
-Mental notes regarding swak4Foam:
-* [http://www.cfd-online.com/Forums/openfoam/80048-groovybc-funkysetfields-married-got-kid-named-swak4foam-9.html#post482781]
-** Need to have a look into how to improve the dependency order
-** [https://sourceforge.net/apps/mantisbt/openfoam-extend/view.php?id=214]
 
 
 TODO:
