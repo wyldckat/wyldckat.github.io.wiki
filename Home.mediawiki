@@ -30,6 +30,7 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-pre-processing/131044-oscillating-cylinder-dynamic-mesh.html#post484025]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/72558-dakota-openfoam.html#post478844]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/132637-field-average-paraview.html]
+* [http://www.cfd-online.com/Forums/openfoam/132594-how-use-mppicfoam-turbulence-effects-particle-motion.html#post484300]
 
 
 
