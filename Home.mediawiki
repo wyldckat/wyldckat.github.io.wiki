@@ -31,6 +31,7 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/72558-dakota-openfoam.html#post478844]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/132637-field-average-paraview.html]
 * [http://www.cfd-online.com/Forums/openfoam/132594-how-use-mppicfoam-turbulence-effects-particle-motion.html#post484300]
+* [http://www.cfd-online.com/Forums/openfoam-programming-development/130398-use-les-filter-operation.html#post484591]
 
 
 
