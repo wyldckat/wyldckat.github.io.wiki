@@ -34,6 +34,7 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/130398-use-les-filter-operation.html#post484591]
 * [http://openfoamwiki.net/index.php/Tecplot]
 ** Needs updating
+* [http://www.cfd-online.com/Forums/openfoam-meshing-utilities/125651-help-how-use-refinehexmesh-just-2-direction.html#post484755]
 
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/130788-how-install-swak4foam-2-3-a.html#post480163]
