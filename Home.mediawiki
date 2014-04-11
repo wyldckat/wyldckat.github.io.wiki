@@ -38,6 +38,7 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-installation-windows-mac/133099-win-7-64-bit-installer.html]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/124543-problem-compiling-paraview-thirdparty.html#post485411]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/132660-objectregistry-related-problems.html#post485342]
+* [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/132762-trying-mesh-turbinesiting-case-without-terrain-snappy-crashing.html#post485545]
 
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/130788-how-install-swak4foam-2-3-a.html#post480163]
