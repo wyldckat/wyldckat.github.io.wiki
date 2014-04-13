@@ -17,28 +17,27 @@ By the way, if you want to know some of the neat tricks I write about on the for
 '''Note''': Feel free to check these links and to answer to them yourself!
 
 Ongoing:
-* [http://www.cfd-online.com/Forums/openfoam-programming-development/132660-objectregistry-related-problems.html#post485342]
 
 
 TODO:
 * [http://openfoamwiki.net/index.php/Tecplot]
 ** Needs updating
-* [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/132762-trying-mesh-turbinesiting-case-without-terrain-snappy-crashing.html#post485545]
 * [http://www.cfd-online.com/Forums/openfoam/126652-conjugate-heat-transfer-openfoam-3.html#post482516]
 ** Need to update the plane2D tutorial for OF 2.3
 ** [http://www.cfd-online.com/Forums/openfoam/99532-chtmultiregionfoam-problem-tutorial.html#post482454]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/131586-particle-tracking-particle-pathlines-paraview.html#post482828]
 ** [http://www.cfd-online.com/Forums/openfoam-paraview/82036-do-particle-tracking-paraview-2.html#post483718]
-* [http://www.cfd-online.com/Forums/openfoam-installation/127815-foam-extend-3-0-installation.html#post483525]
-** Interpret and test the building instructions for CentOS 6.5.
-* [http://www.cfd-online.com/Forums/openfoam-programming-development/72558-dakota-openfoam.html#post478844]
-** Requires testing this on CentOS 6.5.
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/130788-how-install-swak4foam-2-3-a.html#post480163]
 ** Create a git mirror of the HG repo of swak4Foam
 ** Notes on the topic of hg-git: http://www.labradoc.com/i/follower/p/github-notes
 
-Mental notes regarding installation instructions for 2.3.0:
+
+Mental notes regarding installation instructions for ''several stuff'':
+* [http://www.cfd-online.com/Forums/openfoam-programming-development/72558-dakota-openfoam.html#post478844]
+** Requires testing this on CentOS 6.5.
+* [http://www.cfd-online.com/Forums/openfoam-installation/127815-foam-extend-3-0-installation.html#post483525]
+** Interpret and test the building instructions for CentOS 6.5.
 * [http://www.cfd-online.com/Forums/openfoam-installation/129700-error-building-paraview-3-12-0-centos-6-5-a.html#post475346]
 ** Strange bug in CMake... I think I got it in the past, but not sure how I solved it...
 ** Mental note: there is no hurry, since the forum member skipped to OpenFOAM 2.3.0 and is happily using it.
@@ -49,6 +48,7 @@ Mental notes regarding installation instructions for 2.3.0:
 ** About wget: <pre>ERROR: certificate common name `www.github.com' doesn't match requested host name `raw.github.com'.
 To connect to raw.github.com insecurely, use `--no-check-certificate'.</pre>
 ** About readline: <pre>$HOME/OpenFOAM/OpenFOAM-2.3.0/applications/utilities/mesh/manipulation/setSet/Allwmake NO_READLINE</pre>
+
 
 * To add to the wiki:
 ** [https://github.com/nicolasedh/salomeToOpenFOAM]
