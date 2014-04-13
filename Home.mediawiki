@@ -20,15 +20,6 @@ Ongoing: Nothing at the moment
 
 
 TODO:
-* [http://www.cfd-online.com/Forums/openfoam-post-processing/125447-fieldaverage-not-averaging.html#post481319]
-* [http://www.cfd-online.com/Forums/openfoam/126652-conjugate-heat-transfer-openfoam-3.html#post482516]
-** Need to update the plane2D tutorial for OF 2.3
-** [http://www.cfd-online.com/Forums/openfoam/99532-chtmultiregionfoam-problem-tutorial.html#post482454]
-* [http://www.cfd-online.com/Forums/openfoam-paraview/131586-particle-tracking-particle-pathlines-paraview.html#post482828]
-** [http://www.cfd-online.com/Forums/openfoam-paraview/82036-do-particle-tracking-paraview-2.html#post483718]
-* [http://www.cfd-online.com/Forums/openfoam-installation/127815-foam-extend-3-0-installation.html#post483525]
-* [http://www.cfd-online.com/Forums/openfoam-pre-processing/131044-oscillating-cylinder-dynamic-mesh.html#post484025]
-* [http://www.cfd-online.com/Forums/openfoam-programming-development/72558-dakota-openfoam.html#post478844]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/132637-field-average-paraview.html]
 * [http://www.cfd-online.com/Forums/openfoam/132594-how-use-mppicfoam-turbulence-effects-particle-motion.html#post484300]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/130398-use-les-filter-operation.html#post484591]
@@ -39,7 +30,15 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-paraview/124543-problem-compiling-paraview-thirdparty.html#post485411]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/132660-objectregistry-related-problems.html#post485342]
 * [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/132762-trying-mesh-turbinesiting-case-without-terrain-snappy-crashing.html#post485545]
-
+* [http://www.cfd-online.com/Forums/openfoam/126652-conjugate-heat-transfer-openfoam-3.html#post482516]
+** Need to update the plane2D tutorial for OF 2.3
+** [http://www.cfd-online.com/Forums/openfoam/99532-chtmultiregionfoam-problem-tutorial.html#post482454]
+* [http://www.cfd-online.com/Forums/openfoam-paraview/131586-particle-tracking-particle-pathlines-paraview.html#post482828]
+** [http://www.cfd-online.com/Forums/openfoam-paraview/82036-do-particle-tracking-paraview-2.html#post483718]
+* [http://www.cfd-online.com/Forums/openfoam-installation/127815-foam-extend-3-0-installation.html#post483525]
+** Interpret and test the building instructions for CentOS 6.5.
+* [http://www.cfd-online.com/Forums/openfoam-programming-development/72558-dakota-openfoam.html#post478844]
+** Requires testing this on CentOS 6.5.
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/130788-how-install-swak4foam-2-3-a.html#post480163]
 ** Create a git mirror of the HG repo of swak4Foam
@@ -75,7 +74,8 @@ To connect to raw.github.com insecurely, use `--no-check-certificate'.</pre>
 # [http://www.cfd-online.com/Forums/openfoam-solving/119231-how-map-fields-openfoam-using-utility.html#post469197]
 #* [http://www.cfd-online.com/Forums/openfoam/105787-mapfield-same-mesh-one-more-patch.html#post469198]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/121114-foamtocgns-cgnstofoam-openfoam-2-1-1-a.html#post476157]
-
+# [http://www.cfd-online.com/Forums/openfoam-post-processing/125447-fieldaverage-not-averaging.html#post481319]
+#* Requires creating a test case.
 
 
 ==== Threads and posts that I won't be able to answer any time soon: ====
