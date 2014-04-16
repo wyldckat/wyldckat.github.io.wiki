@@ -36,6 +36,9 @@ TODO:
 * [http://www.cfd-online.com/Forums/paraview/133307-how-write-script-get-multiple-slices-paraview.html#post486189]
 * [http://www.cfd-online.com/Forums/hardware/133289-hardware-cells.html#post486169]
 * [http://www.cfd-online.com/Forums/openfoam/81352-help-reactingfoam-3.html#post486147]
+* [http://www.cfd-online.com/Forums/openfoam-meshing-blockmesh/133541-face-reduced-less-than-3-points-simple-cubic-blocks.html#post486509]
+* [http://www.cfd-online.com/Forums/openfoam-meshing-blockmesh/133559-any-simple-way-view-blockmeshdict-vertex-numbers-indices.html]
+** Add this to wiki...
 
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/130788-how-install-swak4foam-2-3-a.html#post480163]
