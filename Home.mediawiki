@@ -40,6 +40,9 @@ cp /usr/include/scotch/* scotch/include/
 
 apt-get install paraview paraview-python paraview-dev
 
+echo export ParaView_DIR=/usr > ~/.OpenFOAM/2.3.0/config/paraview.sh
+echo export ParaView_INCLUDE_DIR=/usr/include/paraview >> ~/.OpenFOAM/2.3.0/config/paraview.sh
+echo export PV_PLUGIN_PATH=\$FOAM_LIBBIN/paraview-4.0.1 >> ~/.OpenFOAM/2.3.0/config/paraview.sh
 
 
 TODO:
