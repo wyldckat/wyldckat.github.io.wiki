@@ -18,6 +18,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 Ongoing: Building OpenFOAM 2.3.0 on Ubuntu 14.04, only based on system packages.
 
+```
 apt-get install libscotch-5.1 libscotch-dev libptscotch-5.1 libptscotch-dev libmetis-dev libmetis5 libcgal-dev
 
 ln -s /usr/lib/x86_64-linux-gnu/libmetis.so /usr/lib/libmetis.so
@@ -40,6 +41,7 @@ mkdir -p scotch/include/openmpi-system
 mkdir scotch/lib
 cp /usr/include/scotch/* scotch/include/openmpi-system/
 cp /usr/include/scotch/* scotch/include/
+```
 
 
 
@@ -155,10 +157,12 @@ This threads and posts are those that I would like to answer to, but I won't be 
 
 === Ideas on the back burner ===
 This still doesn't work, because the development packages are missing several vtk files for building ParaView and VTK files.
-<bash>sudo apt-get install paraview paraview-python paraview-dev
+
+```
+sudo apt-get install paraview paraview-python paraview-dev
 
 echo export ParaView_VERSION=4.0.1 > ~/.OpenFOAM/2.3.0/config/paraview.sh
 echo export ParaView_DIR=/usr >> ~/.OpenFOAM/2.3.0/config/paraview.sh
 echo export ParaView_INCLUDE_DIR=/usr/include/paraview >> ~/.OpenFOAM/2.3.0/config/paraview.sh
 echo export PV_PLUGIN_PATH=\$FOAM_LIBBIN/paraview-4.0.1 >> ~/.OpenFOAM/2.3.0/config/paraview.sh
-</bash>
+```
