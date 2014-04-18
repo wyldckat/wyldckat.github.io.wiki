@@ -38,6 +38,9 @@ cp /usr/include/scotch/* scotch/include/openmpi-system/
 cp /usr/include/scotch/* scotch/include/
 
 
+apt-get install paraview paraview-python paraview-dev
+
+
 
 TODO:
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/131630-2-2-x-derived-class-cellzone-undefined-symbol-error.html#post483021]
