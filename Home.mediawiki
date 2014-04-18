@@ -16,7 +16,17 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 '''Note''': Feel free to check these links and to answer to them yourself!
 
-Ongoing: Nothing at the moment.
+Ongoing: Building OpenFOAM 2.3.0 on Ubuntu 14.04, only based on system packages.
+
+mkdir -p ~/.OpenFOAM/2.3.0/config
+echo export SCOTCH_VERSION=scotch_5.1 > ~/.OpenFOAM/2.3.0/config/scotch.sh
+echo export SCOTCH_ARCH_PATH=/usr >> ~/.OpenFOAM/2.3.0/config/scotch.sh
+
+echo export METIS_VERSION=metis-5.1.0
+echo export METIS_ARCH_PATH=/usr
+
+apt-get install libscotch-5.1 libscotch-dev libptscotch-5.1 libptscotch-dev libmetis-dev libmetis5
+
 
 
 TODO:
