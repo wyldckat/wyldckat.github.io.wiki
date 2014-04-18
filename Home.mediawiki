@@ -39,6 +39,8 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-meshing-blockmesh/133541-face-reduced-less-than-3-points-simple-cubic-blocks.html#post486509]
 * [http://www.cfd-online.com/Forums/openfoam-meshing-blockmesh/133559-any-simple-way-view-blockmeshdict-vertex-numbers-indices.html]
 ** Add this to wiki...
+* [http://www.cfd-online.com/Forums/openfoam-pre-processing/112417-turbinesiting-tutorial-error.html#post486626]
+* [http://www.cfd-online.com/Forums/paraview/133519-strange-color-mapping-stress.html#post486631]
 
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/130788-how-install-swak4foam-2-3-a.html#post480163]
