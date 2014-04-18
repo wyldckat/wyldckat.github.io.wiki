@@ -26,7 +26,7 @@ TODO:
 * [http://openfoamwiki.net/index.php/Tecplot]
 ** Needs updating
 * [http://www.cfd-online.com/Forums/openfoam/126652-conjugate-heat-transfer-openfoam-3.html#post482516]
-** Need to update the plane2D tutorial for OF 2.3
+** Need to update the planeWall2D tutorial for OF 2.3
 ** [http://www.cfd-online.com/Forums/openfoam/99532-chtmultiregionfoam-problem-tutorial.html#post482454]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/131586-particle-tracking-particle-pathlines-paraview.html#post482828]
 ** [http://www.cfd-online.com/Forums/openfoam-paraview/82036-do-particle-tracking-paraview-2.html#post483718]
@@ -37,8 +37,6 @@ TODO:
 * [http://www.cfd-online.com/Forums/hardware/133289-hardware-cells.html#post486169]
 * [http://www.cfd-online.com/Forums/openfoam/81352-help-reactingfoam-3.html#post486147]
 * [http://www.cfd-online.com/Forums/openfoam-meshing-blockmesh/133541-face-reduced-less-than-3-points-simple-cubic-blocks.html#post486509]
-* [http://www.cfd-online.com/Forums/openfoam-meshing-blockmesh/133559-any-simple-way-view-blockmeshdict-vertex-numbers-indices.html]
-** Add this to wiki...
 * [http://www.cfd-online.com/Forums/openfoam-pre-processing/112417-turbinesiting-tutorial-error.html#post486626]
 * [http://www.cfd-online.com/Forums/paraview/133519-strange-color-mapping-stress.html#post486631]
 
@@ -70,7 +68,7 @@ To connect to raw.github.com insecurely, use `--no-check-certificate'.</pre>
 ** [https://github.com/nicolasedh/hexBlocker]
 ** [http://www.cfd-online.com/Forums/openfoam-meshing/132628-extend-blockmesh-smoothing-capability.html#post484113]
 ** [https://bitbucket.org/albertop/dynamicsmagorinsky]
-
+** [http://www.cfd-online.com/Forums/openfoam-meshing-blockmesh/133559-any-simple-way-view-blockmeshdict-vertex-numbers-indices.html]
 
 ==== Threads and posts that I want to answer sometime in the somewhat-near future: ====
 
