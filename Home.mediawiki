@@ -20,6 +20,10 @@ Ongoing: Building OpenFOAM 2.3.0 on Ubuntu 14.04, only based on system packages.
 
 apt-get install libscotch-5.1 libscotch-dev libptscotch-5.1 libptscotch-dev libmetis-dev libmetis5 libcgal-dev
 
+ln -s /usr/lib/x86_64-linux-gnu/libmetis.so /usr/lib/libmetis.so
+
+
+
 mkdir -p ~/.OpenFOAM/2.3.0/config
 
 echo export SCOTCH_VERSION=scotch_5.1 > ~/.OpenFOAM/2.3.0/config/scotch.sh
@@ -37,8 +41,6 @@ mkdir scotch/lib
 cp /usr/include/scotch/* scotch/include/openmpi-system/
 cp /usr/include/scotch/* scotch/include/
 
-#after sourcing the environment
-ln -s /usr/lib/x86_64-linux-gnu/libmetis.so $FOAM_LIBBIN/libmetis.so
 
 
 
