@@ -16,7 +16,8 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 '''Note''': Feel free to check these links and to answer to them yourself!
 
-Ongoing: Nothing at the moment.
+Ongoing:
+* [http://www.cfd-online.com/Forums/paraview/133519-strange-color-mapping-stress.html#post486631]
 
 
 TODO:
@@ -28,8 +29,6 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam/126652-conjugate-heat-transfer-openfoam-3.html#post482516]
 ** Need to update the planeWall2D tutorial for OF 2.3
 ** [http://www.cfd-online.com/Forums/openfoam/99532-chtmultiregionfoam-problem-tutorial.html#post482454]
-* [http://www.cfd-online.com/Forums/openfoam-paraview/131586-particle-tracking-particle-pathlines-paraview.html#post482828]
-** [http://www.cfd-online.com/Forums/openfoam-paraview/82036-do-particle-tracking-paraview-2.html#post483718]
 * [http://www.cfd-online.com/Forums/openfoam/133211-interfoam-fails-predict-suspended-stationary-liquid-column-capillary-channel.html#post485883]
 * [http://www.cfd-online.com/Forums/openfoam/131488-immersed-boundary-cylinder-tutorial-using-icoibfoam-application.html#post485892]
 * [http://www.cfd-online.com/Forums/openfoam-bugs/104318-sprayfoam-aachenbomb-fatal-error-when-running-combustion.html#post486307]
@@ -38,7 +37,6 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam/81352-help-reactingfoam-3.html#post486147]
 * [http://www.cfd-online.com/Forums/openfoam-meshing-blockmesh/133541-face-reduced-less-than-3-points-simple-cubic-blocks.html#post486509]
 * [http://www.cfd-online.com/Forums/openfoam-pre-processing/112417-turbinesiting-tutorial-error.html#post486626]
-* [http://www.cfd-online.com/Forums/paraview/133519-strange-color-mapping-stress.html#post486631]
 
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/130788-how-install-swak4foam-2-3-a.html#post480163]
@@ -85,6 +83,8 @@ To connect to raw.github.com insecurely, use `--no-check-certificate'.</pre>
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/121114-foamtocgns-cgnstofoam-openfoam-2-1-1-a.html#post476157]
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/125447-fieldaverage-not-averaging.html#post481319]
 #* Requires creating a test case.
+* [http://www.cfd-online.com/Forums/openfoam-paraview/131586-particle-tracking-particle-pathlines-paraview.html#post482828]
+** [http://www.cfd-online.com/Forums/openfoam-paraview/82036-do-particle-tracking-paraview-2.html#post483718]
 
 
 ==== Threads and posts that I won't be able to answer any time soon: ====
