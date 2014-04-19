@@ -16,11 +16,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 '''Note''': Feel free to check these links and to answer to them yourself!
 
-Ongoing:
-* Wiki'fy blockMesh
-** [http://www.cfd-online.com/Forums/openfoam-meshing-blockmesh/133559-any-simple-way-view-blockmeshdict-vertex-numbers-indices.html]
-*** [http://www.cfd-online.com/Forums/openfoam-meshing/108336-bananasplit-helper-openfoam-blockmesh.html]
-*** [http://www.cfd-online.com/Forums/openfoam-meshing-blockmesh/133541-face-reduced-less-than-3-points-simple-cubic-blocks.html#post486509]
+Ongoing: Nothing at the moment.
 
 
 TODO:
