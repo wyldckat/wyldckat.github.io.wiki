@@ -17,6 +17,10 @@ By the way, if you want to know some of the neat tricks I write about on the for
 '''Note''': Feel free to check these links and to answer to them yourself!
 
 Ongoing:
+* Wiki'fy blockMesh
+** [http://www.cfd-online.com/Forums/openfoam-meshing-blockmesh/133559-any-simple-way-view-blockmeshdict-vertex-numbers-indices.html]
+*** [http://www.cfd-online.com/Forums/openfoam-meshing/108336-bananasplit-helper-openfoam-blockmesh.html]
+*** [http://www.cfd-online.com/Forums/openfoam-meshing-blockmesh/133541-face-reduced-less-than-3-points-simple-cubic-blocks.html#post486509]
 
 
 TODO:
@@ -34,7 +38,6 @@ TODO:
 * [http://www.cfd-online.com/Forums/paraview/133307-how-write-script-get-multiple-slices-paraview.html#post486189]
 * [http://www.cfd-online.com/Forums/hardware/133289-hardware-cells.html#post486169]
 * [http://www.cfd-online.com/Forums/openfoam/81352-help-reactingfoam-3.html#post486147]
-* [http://www.cfd-online.com/Forums/openfoam-meshing-blockmesh/133541-face-reduced-less-than-3-points-simple-cubic-blocks.html#post486509]
 
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/130788-how-install-swak4foam-2-3-a.html#post480163]
@@ -64,8 +67,6 @@ To connect to raw.github.com insecurely, use `--no-check-certificate'.</pre>
 ** [https://github.com/nicolasedh/hexBlocker]
 ** [http://www.cfd-online.com/Forums/openfoam-meshing/132628-extend-blockmesh-smoothing-capability.html#post484113]
 ** [https://bitbucket.org/albertop/dynamicsmagorinsky]
-** [http://www.cfd-online.com/Forums/openfoam-meshing-blockmesh/133559-any-simple-way-view-blockmeshdict-vertex-numbers-indices.html]
-*** [http://www.cfd-online.com/Forums/openfoam-meshing/108336-bananasplit-helper-openfoam-blockmesh.html]
 
 
 ==== Threads and posts that I want to answer sometime in the somewhat-near future: ====
