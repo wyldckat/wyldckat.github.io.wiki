@@ -17,7 +17,6 @@ By the way, if you want to know some of the neat tricks I write about on the for
 '''Note''': Feel free to check these links and to answer to them yourself!
 
 Ongoing:
-* [http://www.cfd-online.com/Forums/paraview/133519-strange-color-mapping-stress.html#post486631]
 
 
 TODO:
@@ -36,7 +35,6 @@ TODO:
 * [http://www.cfd-online.com/Forums/hardware/133289-hardware-cells.html#post486169]
 * [http://www.cfd-online.com/Forums/openfoam/81352-help-reactingfoam-3.html#post486147]
 * [http://www.cfd-online.com/Forums/openfoam-meshing-blockmesh/133541-face-reduced-less-than-3-points-simple-cubic-blocks.html#post486509]
-* [http://www.cfd-online.com/Forums/openfoam-pre-processing/112417-turbinesiting-tutorial-error.html#post486626]
 
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/130788-how-install-swak4foam-2-3-a.html#post480163]
