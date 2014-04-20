@@ -17,7 +17,6 @@ By the way, if you want to know some of the neat tricks I write about on the for
 '''Note''': Feel free to check these links and to answer to them yourself!
 
 Ongoing:
-* [http://www.cfd-online.com/Forums/paraview/133307-how-write-script-get-multiple-slices-paraview.html#post486189]
 
 
 TODO:
@@ -31,7 +30,6 @@ TODO:
 ** [http://www.cfd-online.com/Forums/openfoam/99532-chtmultiregionfoam-problem-tutorial.html#post482454]
 * [http://www.cfd-online.com/Forums/openfoam/133211-interfoam-fails-predict-suspended-stationary-liquid-column-capillary-channel.html#post485883]
 * [http://www.cfd-online.com/Forums/openfoam/131488-immersed-boundary-cylinder-tutorial-using-icoibfoam-application.html#post485892]
-* [http://www.cfd-online.com/Forums/openfoam-bugs/104318-sprayfoam-aachenbomb-fatal-error-when-running-combustion.html#post486307]
 
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/130788-how-install-swak4foam-2-3-a.html#post480163]
