@@ -30,6 +30,8 @@ TODO:
 ** Need to update the planeWall2D tutorial for OF 2.3
 ** [http://www.cfd-online.com/Forums/openfoam/99532-chtmultiregionfoam-problem-tutorial.html#post482454]
 * [http://www.cfd-online.com/Forums/openfoam/131488-immersed-boundary-cylinder-tutorial-using-icoibfoam-application.html#post485892]
+* [http://www.cfd-online.com/Forums/openfoam-meshing-other/133730-problem-cyclic-boundaries-openfoam-2-3-mesh-import-icem.html#post487140]
+* [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/133750-cant-use-snappyhexmesh.html#post487131]
 
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/130788-how-install-swak4foam-2-3-a.html#post480163]
