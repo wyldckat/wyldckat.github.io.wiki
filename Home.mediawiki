@@ -17,8 +17,6 @@ By the way, if you want to know some of the neat tricks I write about on the for
 '''Note''': Feel free to check these links and to answer to them yourself!
 
 Ongoing:
-* [http://www.cfd-online.com/Forums/openfoam-meshing-other/133730-problem-cyclic-boundaries-openfoam-2-3-mesh-import-icem.html#post487140]
-* [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/133750-cant-use-snappyhexmesh.html#post487131]
 
 
 TODO:
