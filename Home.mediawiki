@@ -17,6 +17,8 @@ By the way, if you want to know some of the neat tricks I write about on the for
 '''Note''': Feel free to check these links and to answer to them yourself!
 
 Ongoing:
+* [http://www.cfd-online.com/Forums/openfoam/126652-conjugate-heat-transfer-openfoam-3.html#post482516]
+** Need to update the planeWall2D tutorial for OF 2.3
 
 
 TODO:
@@ -25,9 +27,6 @@ TODO:
 ** Pending feedback.
 * [http://openfoamwiki.net/index.php/Tecplot]
 ** Needs updating
-* [http://www.cfd-online.com/Forums/openfoam/126652-conjugate-heat-transfer-openfoam-3.html#post482516]
-** Need to update the planeWall2D tutorial for OF 2.3
-** [http://www.cfd-online.com/Forums/openfoam/99532-chtmultiregionfoam-problem-tutorial.html#post482454]
 
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/130788-how-install-swak4foam-2-3-a.html#post480163]
