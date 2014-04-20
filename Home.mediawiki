@@ -32,8 +32,6 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam/131488-immersed-boundary-cylinder-tutorial-using-icoibfoam-application.html#post485892]
 * [http://www.cfd-online.com/Forums/openfoam-bugs/104318-sprayfoam-aachenbomb-fatal-error-when-running-combustion.html#post486307]
 * [http://www.cfd-online.com/Forums/paraview/133307-how-write-script-get-multiple-slices-paraview.html#post486189]
-* [http://www.cfd-online.com/Forums/hardware/133289-hardware-cells.html#post486169]
-* [http://www.cfd-online.com/Forums/openfoam/81352-help-reactingfoam-3.html#post486147]
 
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/130788-how-install-swak4foam-2-3-a.html#post480163]
