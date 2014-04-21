@@ -55,6 +55,7 @@ To connect to raw.github.com insecurely, use `--no-check-certificate'.</pre>
 ** [https://github.com/nicolasedh/salomeToOpenFOAM]
 ** [https://github.com/nicolasedh/hexBlocker]
 ** [https://bitbucket.org/albertop/dynamicsmagorinsky]
+** [http://www.cfd-online.com/Forums/openfoam-meshing/133486-patcheditor-blender-addon-edit-patches.html#post486332]
 
 
 ==== Threads and posts that I want to answer sometime in the somewhat-near future: ====
