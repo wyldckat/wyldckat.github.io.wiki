@@ -25,6 +25,7 @@ TODO:
 ** Pending feedback.
 * [http://openfoamwiki.net/index.php/Tecplot]
 ** Needs updating
+* [http://www.cfd-online.com/Forums/openfoam-solving/133742-parallel-decomposition-error-moving-mesh.html]
 
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/130788-how-install-swak4foam-2-3-a.html#post480163]
