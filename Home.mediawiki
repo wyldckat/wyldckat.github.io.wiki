@@ -9,7 +9,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 === Availability to answer questions on the CFD-Online forum ===
 
-'''Not sure when I'll be able to answer. Possibly only on the 20th of April, but perhaps sooner.'''
+'''Not sure when I'll be able to answer. Possibly only on the 25th of April, but perhaps sooner.'''
 
 
 ==== Threads and posts I still want to answer to: ====
@@ -58,6 +58,7 @@ To connect to raw.github.com insecurely, use `--no-check-certificate'.</pre>
 ** [https://github.com/nicolasedh/hexBlocker]
 ** [https://bitbucket.org/albertop/dynamicsmagorinsky]
 ** [http://www.cfd-online.com/Forums/openfoam-meshing/133486-patcheditor-blender-addon-edit-patches.html#post486332]
+** [http://www.cfd-online.com/Forums/openfoam/133927-abe-kondoh-nagano-low-re-k-epsilon-model.html#post487564]
 
 
 ==== Threads and posts that I want to answer sometime in the somewhat-near future: ====
