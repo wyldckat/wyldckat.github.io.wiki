@@ -38,6 +38,7 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-installation/114360-install-optional-packages-ubuntu-12-10-repositories.html#post487592]
 * [http://www.cfd-online.com/Forums/openfoam-meshing-utilities/106159-reconstruct-addedcells-set-parallel-meshing.html#post488000]
 * [http://www.cfd-online.com/Forums/openfoam-installation/134009-error-when-generating-pdflatex-using-doxygen.html#post487745]
+* [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/61504-inside-outside-mesh-snappyhexmesh.html#post488047]
 
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/130788-how-install-swak4foam-2-3-a.html#post480163]
