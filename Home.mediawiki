@@ -26,6 +26,7 @@ TODO:
 * [http://openfoamwiki.net/index.php/Tecplot]
 ** Needs updating
 * [http://www.cfd-online.com/Forums/openfoam-solving/133742-parallel-decomposition-error-moving-mesh.html]
+** [http://www.cfd-online.com/Forums/openfoam-installation/134055-compiling-scotch-method.html#post487834]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/110265-meshtomesh-parallel.html#post487238]
 * [http://www.cfd-online.com/Forums/openfoam/133890-openfoam-2-machines-passwordless-ssh.html]
 * [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/133750-cant-use-snappyhexmesh.html#post487426]
@@ -36,6 +37,7 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-solving/133913-problems-running-openfoam-2-3-parallel.html]
 * [http://www.cfd-online.com/Forums/openfoam-installation/114360-install-optional-packages-ubuntu-12-10-repositories.html#post487592]
 * [http://www.cfd-online.com/Forums/openfoam-meshing-utilities/106159-reconstruct-addedcells-set-parallel-meshing.html#post488000]
+* [http://www.cfd-online.com/Forums/openfoam-installation/134009-error-when-generating-pdflatex-using-doxygen.html#post487745]
 
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/130788-how-install-swak4foam-2-3-a.html#post480163]
