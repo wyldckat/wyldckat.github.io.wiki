@@ -29,6 +29,12 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/110265-meshtomesh-parallel.html#post487238]
 * [http://www.cfd-online.com/Forums/openfoam/133890-openfoam-2-machines-passwordless-ssh.html]
 * [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/133750-cant-use-snappyhexmesh.html#post487426]
+* [http://www.cfd-online.com/Forums/openfoam-installation-windows-mac/106384-openfoam-tablet-ipad.html#post487917]
+* [http://www.cfd-online.com/Forums/openfoam-paraview/82036-do-particle-tracking-paraview-2.html#post487768]
+* [http://www.cfd-online.com/Forums/openfoam-solving/101882-why-pointvectorfields-not-mapped-using-mapfields.html#post487752]
+* [http://www.cfd-online.com/Forums/paraview/133519-strange-color-mapping-stress.html#post487737]
+* [http://www.cfd-online.com/Forums/openfoam-solving/133913-problems-running-openfoam-2-3-parallel.html]
+* [http://www.cfd-online.com/Forums/openfoam-installation/114360-install-optional-packages-ubuntu-12-10-repositories.html#post487592]
 
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/130788-how-install-swak4foam-2-3-a.html#post480163]
