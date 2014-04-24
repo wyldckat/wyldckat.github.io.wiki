@@ -35,6 +35,7 @@ TODO:
 * [http://www.cfd-online.com/Forums/paraview/133519-strange-color-mapping-stress.html#post487737]
 * [http://www.cfd-online.com/Forums/openfoam-solving/133913-problems-running-openfoam-2-3-parallel.html]
 * [http://www.cfd-online.com/Forums/openfoam-installation/114360-install-optional-packages-ubuntu-12-10-repositories.html#post487592]
+* [http://www.cfd-online.com/Forums/openfoam-meshing-utilities/106159-reconstruct-addedcells-set-parallel-meshing.html#post488000]
 
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/130788-how-install-swak4foam-2-3-a.html#post480163]
