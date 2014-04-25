@@ -31,7 +31,6 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-paraview/82036-do-particle-tracking-paraview-2.html#post487768]
 * [http://www.cfd-online.com/Forums/openfoam-solving/101882-why-pointvectorfields-not-mapped-using-mapfields.html#post487752]
 * [http://www.cfd-online.com/Forums/openfoam-solving/133913-problems-running-openfoam-2-3-parallel.html]
-* [http://www.cfd-online.com/Forums/openfoam-installation/114360-install-optional-packages-ubuntu-12-10-repositories.html#post487592]
 * [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/61504-inside-outside-mesh-snappyhexmesh.html#post488047]
 
 
