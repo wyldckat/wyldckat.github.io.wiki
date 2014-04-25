@@ -20,8 +20,6 @@ Ongoing: Nothing at the moment.
 
 
 TODO:
-* [http://www.cfd-online.com/Forums/paraview/133519-strange-color-mapping-stress.html#post487737]
-** The problem is that there are 2 pieces in the VTS file, with 8 points each.
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/131630-2-2-x-derived-class-cellzone-undefined-symbol-error.html#post483021]
 ** Have gotten a test case through PM.
 ** Pending feedback.
