@@ -41,6 +41,7 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-installation/134009-error-when-generating-pdflatex-using-doxygen.html#post487745]
 * [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/61504-inside-outside-mesh-snappyhexmesh.html#post488047]
 * [http://www.cfd-online.com/Forums/openfoam-installation/119061-help-openfoam-2-2-0-installation-cluster-redhat-4-1-2-48-a-2.html#post488097]
+** [http://www.cfd-online.com/Forums/openfoam-installation/134184-openfoam-2-3-0-centos-6-5-a.html#post488204]
 * [http://www.cfd-online.com/Forums/paraview/134080-warping-cells-vectors.html#post488133]
 
 
