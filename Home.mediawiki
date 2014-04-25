@@ -18,6 +18,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 Ongoing:
 * [http://www.cfd-online.com/Forums/openfoam-solving/101882-why-pointvectorfields-not-mapped-using-mapfields.html#post487752]
+* [http://www.cfd-online.com/Forums/openfoam-installation/134184-openfoam-2-3-0-centos-6-5-a.html#post488244]
 
 
 TODO:
