@@ -27,7 +27,6 @@ TODO:
 ** [http://www.cfd-online.com/Forums/openfoam-installation/134055-compiling-scotch-method.html#post487834]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/110265-meshtomesh-parallel.html#post487238]
 * [http://www.cfd-online.com/Forums/openfoam/133890-openfoam-2-machines-passwordless-ssh.html]
-* [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/133750-cant-use-snappyhexmesh.html#post487426]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/82036-do-particle-tracking-paraview-2.html#post487768]
 * [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/61504-inside-outside-mesh-snappyhexmesh.html#post488047]
 
