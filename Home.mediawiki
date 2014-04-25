@@ -20,9 +20,6 @@ Ongoing: Nothing at the moment.
 
 
 TODO:
-* [http://www.cfd-online.com/Forums/openfoam-programming-development/131630-2-2-x-derived-class-cellzone-undefined-symbol-error.html#post483021]
-** Have gotten a test case through PM.
-** Pending feedback.
 * [http://openfoamwiki.net/index.php/Tecplot]
 ** Needs updating
 * [http://www.cfd-online.com/Forums/openfoam-solving/133742-parallel-decomposition-error-moving-mesh.html]
