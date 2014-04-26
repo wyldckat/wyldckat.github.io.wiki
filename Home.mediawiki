@@ -32,6 +32,7 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-paraview/82036-do-particle-tracking-paraview-2.html#post487768]
 * [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/61504-inside-outside-mesh-snappyhexmesh.html#post488047]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/99665-paraview-crashes-maybe-i-am-doing-something-wrong.html#post488276]
+* [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/131185-error-snappyhexmesh-multiple-outside-loops.html]
 
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/130788-how-install-swak4foam-2-3-a.html#post480163]
