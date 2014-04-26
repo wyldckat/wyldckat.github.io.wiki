@@ -20,6 +20,7 @@ Ongoing:
 * [http://www.cfd-online.com/Forums/openfoam-installation/134184-openfoam-2-3-0-centos-6-5-a.html#post488244]
 ** [http://openfoamwiki.net/index.php/Installation/Linux/OpenFOAM-2.3.0/CentOS_SL_RHEL#CentOS_6.5]
 ** Still ongoing... problems with WebKit!?
+* [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/134237-using-snappyhexmesh-create-multi-region-mesh-whole-building.html]
 
 
 TODO:
@@ -27,7 +28,6 @@ TODO:
 ** Needs updating
 * [http://www.cfd-online.com/Forums/openfoam/133890-openfoam-2-machines-passwordless-ssh.html]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/82036-do-particle-tracking-paraview-2.html#post487768]
-* [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/61504-inside-outside-mesh-snappyhexmesh.html#post488047]
 
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/130788-how-install-swak4foam-2-3-a.html#post480163]
