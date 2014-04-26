@@ -16,9 +16,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 '''Note''': Feel free to check these links and to answer to them yourself!
 
-Ongoing:
-* [http://www.cfd-online.com/Forums/paraview/134080-warping-cells-vectors.html#post488369]
-* [http://www.cfd-online.com/Forums/openfoam/133890-openfoam-2-machines-passwordless-ssh.html]
+Ongoing: Nothing at the moment.
 
 
 TODO:
