@@ -25,6 +25,7 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-paraview/82036-do-particle-tracking-paraview-2.html#post487768]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/99665-paraview-crashes-maybe-i-am-doing-something-wrong.html#post488418]
 * [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/134237-using-snappyhexmesh-create-multi-region-mesh-whole-building.html#post488423]
+* [http://www.cfd-online.com/Forums/openfoam-solving/95697-problem-using-ami-11.html#post488482]
 
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/130788-how-install-swak4foam-2-3-a.html#post480163]
