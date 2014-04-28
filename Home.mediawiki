@@ -9,7 +9,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 === Availability to answer questions on the CFD-Online forum ===
 
-'''Ongoing weekend... answers will be esporadic during this weekend...'''
+'''Complicated week. May 1st is a holiday, so expect more answers only then.'''
 
 
 ==== Threads and posts I still want to answer to: ====
@@ -17,6 +17,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 '''Note''': Feel free to check these links and to answer to them yourself!
 
 Ongoing: Nothing at the moment.
+* [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/134237-using-snappyhexmesh-create-multi-region-mesh-whole-building.html#post488423]
 
 
 TODO:
@@ -24,9 +25,7 @@ TODO:
 ** Needs updating
 * [http://www.cfd-online.com/Forums/openfoam-paraview/82036-do-particle-tracking-paraview-2.html#post487768]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/99665-paraview-crashes-maybe-i-am-doing-something-wrong.html#post488418]
-* [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/134237-using-snappyhexmesh-create-multi-region-mesh-whole-building.html#post488423]
 * [http://www.cfd-online.com/Forums/openfoam-solving/95697-problem-using-ami-11.html#post488482]
-* [http://www.cfd-online.com/Forums/site-help-feedback-discussions/117239-suggestion-new-sub-forum-openfoams-forum.html#post488519]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/131813-question-mesh-update-fsi.html#post488631]
 ** Will wait to see if someone more experienced will pitch in.
 
