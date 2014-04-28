@@ -17,7 +17,6 @@ By the way, if you want to know some of the neat tricks I write about on the for
 '''Note''': Feel free to check these links and to answer to them yourself!
 
 Ongoing: Nothing at the moment.
-* [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/134237-using-snappyhexmesh-create-multi-region-mesh-whole-building.html#post488423]
 
 
 TODO:
