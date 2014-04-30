@@ -29,6 +29,7 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam/126792-error-during-reconstructing-lagarangian-fields.html#post488819]
 * [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/134237-using-snappyhexmesh-create-multi-region-mesh-whole-building.html#post488752]
 * [http://www.cfd-online.com/Forums/paraview/134414-defining-groups-cells-share-data.html]
+* [http://www.openfoam.org/mantisbt/view.php?id=1266#c3034]
 
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/130788-how-install-swak4foam-2-3-a.html#post480163]
