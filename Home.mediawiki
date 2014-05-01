@@ -16,7 +16,9 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 '''Note''': Feel free to check these links and to answer to them yourself!
 
-Ongoing: Nothing at the moment.
+Ongoing:
+* [https://github.com/wyldckat/solidMechanics]
+** Porting to OpenFOAM 2.3.x
 
 
 TODO:
