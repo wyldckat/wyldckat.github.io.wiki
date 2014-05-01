@@ -23,7 +23,6 @@ TODO:
 * [http://openfoamwiki.net/index.php/Tecplot]
 ** Needs updating
 * [http://www.cfd-online.com/Forums/openfoam-paraview/82036-do-particle-tracking-paraview-2.html#post487768]
-* [http://www.cfd-online.com/Forums/openfoam/126792-error-during-reconstructing-lagarangian-fields.html#post488819]
 * [http://www.cfd-online.com/Forums/paraview/134414-defining-groups-cells-share-data.html]
 * [http://openfoamwiki.net/index.php/Installation/Linux/foam-extend-3.0/Ubuntu]
 ** Need to deprecate better these somewhat outdated pages...
