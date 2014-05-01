@@ -9,15 +9,14 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 === Availability to answer questions on the CFD-Online forum ===
 
-'''Complicated week. May 1st is a holiday, so expect more answers only then.'''
+'''Extended holiday+vacation weekend, ending on the 4th of May. Answers will be occasional.'''
 
 
 ==== Threads and posts I still want to answer to: ====
 
 '''Note''': Feel free to check these links and to answer to them yourself!
 
-Ongoing:
-* [http://www.cfd-online.com/Forums/openfoam-solving/132594-how-use-mppicfoam-turbulence-effects-particle-motion.html#post488830]
+Ongoing: 
 
 
 TODO:
@@ -30,6 +29,8 @@ TODO:
 ** Need to deprecate better these somewhat outdated pages...
 ** And to improve the instructions on the main page, as they're not very easy to follow...
 * [http://www.cfd-online.com/Forums/openfoam-pre-processing/131044-oscillating-cylinder-dynamic-mesh-2.html#post489299]
+* [http://www.cfd-online.com/Wiki/OpenFOAM]
+** Rectify links.
 
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/130788-how-install-swak4foam-2-3-a.html#post480163]
