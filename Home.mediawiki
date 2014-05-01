@@ -30,6 +30,9 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam/126792-error-during-reconstructing-lagarangian-fields.html#post488819]
 * [http://www.cfd-online.com/Forums/paraview/134414-defining-groups-cells-share-data.html]
 * [http://www.openfoam.org/mantisbt/view.php?id=1266#c3034]
+* [http://openfoamwiki.net/index.php/Installation/Linux/foam-extend-3.0/Ubuntu]
+** Need to deprecate better these somewhat outdated pages...
+** And to improve the instructions on the main page, as they're not very easy to follow...
 
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/130788-how-install-swak4foam-2-3-a.html#post480163]
