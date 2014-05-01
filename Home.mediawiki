@@ -17,9 +17,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 '''Note''': Feel free to check these links and to answer to them yourself!
 
 Ongoing:
-* [https://github.com/wyldckat/solidMechanics]
-** Porting to OpenFOAM 2.3.x
-
+* [http://www.cfd-online.com/Forums/openfoam-installation/134055-compiling-scotch-method.html#post489321]
 
 TODO:
 * [http://openfoamwiki.net/index.php/Tecplot]
