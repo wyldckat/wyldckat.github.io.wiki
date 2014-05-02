@@ -16,8 +16,9 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 '''Note''': Feel free to check these links and to answer to them yourself!
 
-Ongoing: Nothing at the moment.
+Ongoing:
 * [http://www.cfd-online.com/Forums/openfoam-installation/134055-compiling-scotch-method.html#post489511]
+
 
 TODO:
 * [http://www.cfd-online.com/Forums/openfoam-solving/134568-foam-fatal-io-error-cannot-find-file.html#post489494]
