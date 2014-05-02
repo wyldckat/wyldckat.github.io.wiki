@@ -19,6 +19,8 @@ By the way, if you want to know some of the neat tricks I write about on the for
 Ongoing: Nothing at the moment.
 
 TODO:
+* [http://www.cfd-online.com/Forums/openfoam-installation/134055-compiling-scotch-method.html#post489511]
+* [http://www.cfd-online.com/Forums/openfoam-solving/134568-foam-fatal-io-error-cannot-find-file.html#post489494]
 * [http://openfoamwiki.net/index.php/Tecplot]
 ** Needs updating
 * [http://www.cfd-online.com/Forums/openfoam-paraview/82036-do-particle-tracking-paraview-2.html#post487768]
