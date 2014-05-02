@@ -17,11 +17,11 @@ By the way, if you want to know some of the neat tricks I write about on the for
 '''Note''': Feel free to check these links and to answer to them yourself!
 
 Ongoing:
-* [http://www.cfd-online.com/Forums/openfoam-installation/134055-compiling-scotch-method.html#post489511]
+* [http://www.cfd-online.com/Wiki/OpenFOAM]
+** Rectify links.
 
 
 TODO:
-* [http://www.cfd-online.com/Forums/openfoam-solving/134568-foam-fatal-io-error-cannot-find-file.html#post489494]
 * [http://openfoamwiki.net/index.php/Tecplot]
 ** Needs updating
 * [http://www.cfd-online.com/Forums/openfoam-paraview/82036-do-particle-tracking-paraview-2.html#post487768]
@@ -29,8 +29,6 @@ TODO:
 ** Need to deprecate better these somewhat outdated pages...
 ** And to improve the instructions on the main page, as they're not very easy to follow...
 * [http://www.cfd-online.com/Forums/openfoam-pre-processing/131044-oscillating-cylinder-dynamic-mesh-2.html#post489299]
-* [http://www.cfd-online.com/Wiki/OpenFOAM]
-** Rectify links.
 * [http://www.cfd-online.com/Forums/openfoam/106545-irregular-model-simulation-chtmultiregionfoam-3.html#post489419]
 * [http://www.cfd-online.com/Forums/site-help-feedback-discussions/117239-suggestion-new-sub-forum-openfoams-forum.html#post489351]
 
