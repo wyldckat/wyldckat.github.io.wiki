@@ -17,11 +17,11 @@ By the way, if you want to know some of the neat tricks I write about on the for
 '''Note''': Feel free to check these links and to answer to them yourself!
 
 Ongoing:
-* [http://www.cfd-online.com/Forums/openfoam-installation/134055-compiling-scotch-method.html#post489546]
+* [http://www.cfd-online.com/Forums/openfoam-solving/134055-problems-turbdymenginefoam-using-dynamictopofvmesh-load-balancing.html]
+* [http://www.cfd-online.com/Forums/site-help-feedback-discussions/117239-suggestion-new-sub-forum-openfoams-forum.html#post489351]
 
 
 TODO:
-* [http://www.cfd-online.com/Forums/site-help-feedback-discussions/117239-suggestion-new-sub-forum-openfoams-forum.html#post489351]
 * [http://www.cfd-online.com/Forums/openfoam/106545-irregular-model-simulation-chtmultiregionfoam-3.html#post489419]
 * [http://www.cfd-online.com/Forums/openfoam-pre-processing/131044-oscillating-cylinder-dynamic-mesh-2.html#post489299]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/82036-do-particle-tracking-paraview-2.html#post487768]
