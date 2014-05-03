@@ -19,14 +19,14 @@ By the way, if you want to know some of the neat tricks I write about on the for
 Ongoing:
 * [http://www.cfd-online.com/Forums/openfoam-solving/134055-problems-turbdymenginefoam-using-dynamictopofvmesh-load-balancing.html]
 
-
-TODO:
-* [http://www.cfd-online.com/Forums/openfoam-pre-processing/131044-oscillating-cylinder-dynamic-mesh-2.html#post489299]
-* [http://www.cfd-online.com/Forums/openfoam-paraview/82036-do-particle-tracking-paraview-2.html#post487768]
-
 * [http://www.cfd-online.com/Forums/openfoam-installation/130788-how-install-swak4foam-2-3-a.html#post480163]
 ** Create a git mirror of the HG repo of swak4Foam
 ** Notes on the topic of hg-git: http://www.labradoc.com/i/follower/p/github-notes
+
+
+TODO:
+* [http://www.cfd-online.com/Forums/openfoam-paraview/82036-do-particle-tracking-paraview-2.html#post487768]
+
 
 
 Mental notes regarding installation instructions for ''several stuff'':
