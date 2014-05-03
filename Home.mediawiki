@@ -18,7 +18,6 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 Ongoing:
 * [http://www.cfd-online.com/Forums/openfoam-solving/134055-problems-turbdymenginefoam-using-dynamictopofvmesh-load-balancing.html]
-* [http://www.cfd-online.com/Forums/site-help-feedback-discussions/117239-suggestion-new-sub-forum-openfoams-forum.html#post489351]
 
 
 TODO:
