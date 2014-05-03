@@ -16,19 +16,14 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 '''Note''': Feel free to check these links and to answer to them yourself!
 
-Ongoing:
-* [http://www.cfd-online.com/Forums/site-help-feedback-discussions/117239-suggestion-new-sub-forum-openfoams-forum.html#post489351]
+Ongoing: Nothing at the moment...
 
 
 TODO:
-* [http://openfoamwiki.net/index.php/Tecplot]
-** Needs updating
-* [http://www.cfd-online.com/Forums/openfoam-paraview/82036-do-particle-tracking-paraview-2.html#post487768]
-* [http://openfoamwiki.net/index.php/Installation/Linux/foam-extend-3.0/Ubuntu]
-** Need to deprecate better these somewhat outdated pages...
-** And to improve the instructions on the main page, as they're not very easy to follow...
-* [http://www.cfd-online.com/Forums/openfoam-pre-processing/131044-oscillating-cylinder-dynamic-mesh-2.html#post489299]
+* [http://www.cfd-online.com/Forums/site-help-feedback-discussions/117239-suggestion-new-sub-forum-openfoams-forum.html#post489351]
 * [http://www.cfd-online.com/Forums/openfoam/106545-irregular-model-simulation-chtmultiregionfoam-3.html#post489419]
+* [http://www.cfd-online.com/Forums/openfoam-pre-processing/131044-oscillating-cylinder-dynamic-mesh-2.html#post489299]
+* [http://www.cfd-online.com/Forums/openfoam-paraview/82036-do-particle-tracking-paraview-2.html#post487768]
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/130788-how-install-swak4foam-2-3-a.html#post480163]
 ** Create a git mirror of the HG repo of swak4Foam
@@ -46,11 +41,21 @@ Mental notes regarding installation instructions for ''several stuff'':
 ** Seems related: [http://www.cfd-online.com/Forums/openfoam-installation/121996-error-installing-openfoam-2-2-0-centos-6-4-a-2.html#post476541]
 * [http://www.cfd-online.com/Forums/openfoam-installation/130920-openfoam-1-6-ext-installation-problem.html#post478890]
 ** Write instructions for 1.6-ext on openSUSE 12.3?
+
+
+==== Wiki related TODO's ====
+
+* [http://openfoamwiki.net/index.php/Tecplot]
+** Needs updating
+
+* [http://openfoamwiki.net/index.php/Installation/Linux/foam-extend-3.0/Ubuntu]
+** Need to deprecate better these somewhat outdated pages...
+** And to improve the instructions on the main page, as they're not very easy to follow...
+
 * To add to the FAQ page: [http://openfoamwiki.net/index.php/FAQ/Installation_and_Running]
 ** About wget: <pre>ERROR: certificate common name `www.github.com' doesn't match requested host name `raw.github.com'.
 To connect to raw.github.com insecurely, use `--no-check-certificate'.</pre>
 ** About readline: <pre>$HOME/OpenFOAM/OpenFOAM-2.3.0/applications/utilities/mesh/manipulation/setSet/Allwmake NO_READLINE</pre>
-
 
 * To add to the wiki:
 ** [https://github.com/nicolasedh/salomeToOpenFOAM]
