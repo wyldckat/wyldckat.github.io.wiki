@@ -17,9 +17,8 @@ By the way, if you want to know some of the neat tricks I write about on the for
 '''Note''': Feel free to check these links and to answer to them yourself!
 
 Ongoing:
-* [http://www.cfd-online.com/Forums/openfoam-installation/130788-how-install-swak4foam-2-3-a.html#post480163]
-** Create a git mirror of the HG repo of swak4Foam
-** Notes on the topic of hg-git: http://www.labradoc.com/i/follower/p/github-notes
+* [http://www.cfd-online.com/Forums/openfoam-programming-development/72558-dakota-openfoam.html#post478844]
+** Requires testing this on CentOS 6.5.
 
 
 TODO:
@@ -28,8 +27,6 @@ TODO:
 
 
 Mental notes regarding installation instructions for ''several stuff'':
-* [http://www.cfd-online.com/Forums/openfoam-programming-development/72558-dakota-openfoam.html#post478844]
-** Requires testing this on CentOS 6.5.
 * [http://www.cfd-online.com/Forums/openfoam-installation/127815-foam-extend-3-0-installation.html#post483525]
 ** Interpret and test the building instructions for CentOS 6.5.
 * [http://www.cfd-online.com/Forums/openfoam-installation/129700-error-building-paraview-3-12-0-centos-6-5-a.html#post475346]
