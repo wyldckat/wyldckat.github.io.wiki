@@ -9,16 +9,14 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 === Availability to answer questions on the CFD-Online forum ===
 
-'''Extended holiday+vacation weekend, ending on the 4th of May. Answers will be occasional.'''
+'''Busy week. Don't expect answers before the 11th of May.'''
 
 
 ==== Threads and posts I still want to answer to: ====
 
 '''Note''': Feel free to check these links and to answer to them yourself!
 
-Ongoing:
-* [http://www.cfd-online.com/Forums/openfoam-programming-development/72558-dakota-openfoam.html#post478844]
-** Requires testing this on CentOS 6.5.
+Ongoing: Nothing at the moment.
 
 
 TODO:
