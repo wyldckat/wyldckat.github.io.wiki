@@ -27,6 +27,7 @@ TODO:
 ** There are still some issues... [http://www.cfd-online.com/Forums/engrid/130530-engrid-1-4-installation-problem.html#post489811]
 * [http://www.cfd-online.com/Forums/openfoam-installation/134747-how-install-openfoam-2-2-2-ubuntu-14-04-a.html]
 * [http://www.cfd-online.com/Forums/openfoam-solving/130289-fuel-cell-simulation-openfoam.html#post490156]
+** [http://www.cfd-online.com/Forums/openfoam-solving/130289-fuel-cell-simulation-openfoam.html#post489438]
 * [http://www.cfd-online.com/Forums/openfoam/134605-particle-collision-model-mppicfoam.html]
 
 
