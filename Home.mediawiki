@@ -30,6 +30,9 @@ TODO:
 ** [http://www.cfd-online.com/Forums/openfoam-solving/130289-fuel-cell-simulation-openfoam.html#post489438]
 * [http://www.cfd-online.com/Forums/openfoam/134605-particle-collision-model-mppicfoam.html]
 * [http://www.cfd-online.com/Forums/openfoam-bugs/75110-particles-not-hitting-wall.html#post490328]
+* [http://www.cfd-online.com/Forums/openfoam/134859-mixing_plane.html]
+* [http://www.cfd-online.com/Forums/openfoam-pre-processing/131044-oscillating-cylinder-dynamic-mesh-2.html#post490423]
+* [http://www.cfd-online.com/Forums/openfoam-paraview/124049-xlib-extension-nv-glx-missing-display-ip-address.html#post490284]
 
 
 Mental notes regarding installation instructions for ''several stuff'':
@@ -65,6 +68,8 @@ To connect to raw.github.com insecurely, use `--no-check-certificate'.</pre>
 ** [http://www.cfd-online.com/Forums/openfoam/133927-abe-kondoh-nagano-low-re-k-epsilon-model.html#post487564]
 ** [http://www.cfd-online.com/Forums/openfoam/82197-dsmcfoam-modified-version-download.html]
 *** [http://www.physimmasters.com/wordpress/?page_id=224]
+** [http://www.cfd-online.com/Forums/openfoam-solving/59602-perturbu.html]
+*** Requires auxiliary git repository and respective ports
 
 
 ==== Threads and posts that I want to answer sometime in the somewhat-near future: ====
