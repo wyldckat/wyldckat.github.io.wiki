@@ -29,6 +29,7 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-solving/130289-fuel-cell-simulation-openfoam.html#post490156]
 ** [http://www.cfd-online.com/Forums/openfoam-solving/130289-fuel-cell-simulation-openfoam.html#post489438]
 * [http://www.cfd-online.com/Forums/openfoam/134605-particle-collision-model-mppicfoam.html]
+* [http://www.cfd-online.com/Forums/openfoam-bugs/75110-particles-not-hitting-wall.html#post490328]
 
 
 Mental notes regarding installation instructions for ''several stuff'':
