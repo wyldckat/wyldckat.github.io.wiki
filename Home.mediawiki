@@ -33,6 +33,8 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam/134859-mixing_plane.html]
 * [http://www.cfd-online.com/Forums/openfoam-pre-processing/131044-oscillating-cylinder-dynamic-mesh-2.html#post490423]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/124049-xlib-extension-nv-glx-missing-display-ip-address.html#post490284]
+* [http://www.cfd-online.com/Forums/openfoam-solving/96641-floating-object-tutorial.html#post490798]
+* [http://www.cfd-online.com/Forums/openfoam-meshing-utilities/109885-contribution-new-utility-refine-wall-layer-mesh-based-yplus-field-3.html#post490736]
 
 
 Mental notes regarding installation instructions for ''several stuff'':
