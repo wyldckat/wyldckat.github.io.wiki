@@ -37,6 +37,7 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-meshing-utilities/109885-contribution-new-utility-refine-wall-layer-mesh-based-yplus-field-3.html#post490736]
 * [http://openfoamwiki.net/index.php/Extend-bazaar/solvers/combustion/flameletFoam]
 ** Need to update the GIT repository.
+* [http://www.cfd-online.com/Forums/openfoam-installation/135094-complile-doxygen-source-guide-foam-extend-3-0-a.html]
 
 
 Mental notes regarding installation instructions for ''several stuff'':
