@@ -38,6 +38,8 @@ TODO:
 * [http://openfoamwiki.net/index.php/Extend-bazaar/solvers/combustion/flameletFoam]
 ** Need to update the GIT repository.
 * [http://www.cfd-online.com/Forums/openfoam-installation/135094-complile-doxygen-source-guide-foam-extend-3-0-a.html]
+* [http://www.cfd-online.com/Forums/paraview/135044-paraview-1d-plots.html]
+* [http://www.cfd-online.com/Forums/paraview/134968-particle-tracking-providing-particle-position-csv-format.html]
 
 
 Mental notes regarding installation instructions for ''several stuff'':
