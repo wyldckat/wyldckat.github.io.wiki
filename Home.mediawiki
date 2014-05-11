@@ -18,6 +18,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 Ongoing:
 * [http://www.cfd-online.com/Forums/openfoam-installation/135094-complile-doxygen-source-guide-foam-extend-3-0-a.html]
+* [http://www.cfd-online.com/Forums/openfoam-paraview/124049-xlib-extension-nv-glx-missing-display-ip-address.html#post490284]
 
 
 TODO:
@@ -31,9 +32,7 @@ TODO:
 ** [http://www.cfd-online.com/Forums/openfoam-solving/130289-fuel-cell-simulation-openfoam.html#post489438]
 * [http://www.cfd-online.com/Forums/openfoam/134605-particle-collision-model-mppicfoam.html]
 * [http://www.cfd-online.com/Forums/openfoam-bugs/75110-particles-not-hitting-wall.html#post490328]
-* [http://www.cfd-online.com/Forums/openfoam/134859-mixing_plane.html]
 * [http://www.cfd-online.com/Forums/openfoam-pre-processing/131044-oscillating-cylinder-dynamic-mesh-2.html#post490423]
-* [http://www.cfd-online.com/Forums/openfoam-paraview/124049-xlib-extension-nv-glx-missing-display-ip-address.html#post490284]
 * [http://www.cfd-online.com/Forums/openfoam-solving/96641-floating-object-tutorial.html#post490798]
 * [http://www.cfd-online.com/Forums/openfoam-meshing-utilities/109885-contribution-new-utility-refine-wall-layer-mesh-based-yplus-field-3.html#post490736]
 * [http://www.cfd-online.com/Forums/paraview/135044-paraview-1d-plots.html]
