@@ -16,7 +16,10 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 '''Note''': Feel free to check these links and to answer to them yourself!
 
-Ongoing: Nothing at the moment.
+Ongoing:
+* [http://www.cfd-online.com/Forums/openfoam-installation/135094-complile-doxygen-source-guide-foam-extend-3-0-a.html]
+* [http://openfoamwiki.net/index.php/Extend-bazaar/solvers/combustion/flameletFoam]
+** Need to update the GIT repository.
 
 
 TODO:
@@ -35,11 +38,9 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-paraview/124049-xlib-extension-nv-glx-missing-display-ip-address.html#post490284]
 * [http://www.cfd-online.com/Forums/openfoam-solving/96641-floating-object-tutorial.html#post490798]
 * [http://www.cfd-online.com/Forums/openfoam-meshing-utilities/109885-contribution-new-utility-refine-wall-layer-mesh-based-yplus-field-3.html#post490736]
-* [http://openfoamwiki.net/index.php/Extend-bazaar/solvers/combustion/flameletFoam]
-** Need to update the GIT repository.
-* [http://www.cfd-online.com/Forums/openfoam-installation/135094-complile-doxygen-source-guide-foam-extend-3-0-a.html]
 * [http://www.cfd-online.com/Forums/paraview/135044-paraview-1d-plots.html]
 * [http://www.cfd-online.com/Forums/paraview/134968-particle-tracking-providing-particle-position-csv-format.html]
+* [http://www.cfd-online.com/Forums/openfoam/103304-calculate-wall-shear-stress-of210-les-simulation-2.html#post491118]
 
 
 Mental notes regarding installation instructions for ''several stuff'':
