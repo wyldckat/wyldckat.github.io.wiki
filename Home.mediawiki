@@ -17,11 +17,11 @@ By the way, if you want to know some of the neat tricks I write about on the for
 '''Note''': Feel free to check these links and to answer to them yourself!
 
 Ongoing:
-* [http://www.cfd-online.com/Forums/openfoam-installation/135094-complile-doxygen-source-guide-foam-extend-3-0-a.html]
-* [http://www.cfd-online.com/Forums/openfoam-paraview/124049-xlib-extension-nv-glx-missing-display-ip-address.html#post490284]
+* [http://www.cfd-online.com/Forums/openfoam-meshing-utilities/109885-contribution-new-utility-refine-wall-layer-mesh-based-yplus-field-3.html#post490736]
 
 
 TODO:
+* [http://www.cfd-online.com/Forums/openfoam-installation/135094-complile-doxygen-source-guide-foam-extend-3-0-a.html]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/82036-do-particle-tracking-paraview-2.html#post487768]
 * [http://www.cfd-online.com/Forums/openfoam-meshing-utilities/134709-autopach-usage.html#post489726]
 * [http://www.cfd-online.com/Forums/engrid/130530-engrid-1-4-installation-problem.html#post489750]
@@ -34,7 +34,6 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-bugs/75110-particles-not-hitting-wall.html#post490328]
 * [http://www.cfd-online.com/Forums/openfoam-pre-processing/131044-oscillating-cylinder-dynamic-mesh-2.html#post490423]
 * [http://www.cfd-online.com/Forums/openfoam-solving/96641-floating-object-tutorial.html#post490798]
-* [http://www.cfd-online.com/Forums/openfoam-meshing-utilities/109885-contribution-new-utility-refine-wall-layer-mesh-based-yplus-field-3.html#post490736]
 * [http://www.cfd-online.com/Forums/paraview/135044-paraview-1d-plots.html]
 * [http://www.cfd-online.com/Forums/paraview/134968-particle-tracking-providing-particle-position-csv-format.html]
 * [http://www.cfd-online.com/Forums/openfoam/103304-calculate-wall-shear-stress-of210-les-simulation-2.html#post491118]
