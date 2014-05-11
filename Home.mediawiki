@@ -18,8 +18,6 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 Ongoing:
 * [http://www.cfd-online.com/Forums/openfoam-installation/135094-complile-doxygen-source-guide-foam-extend-3-0-a.html]
-* [http://openfoamwiki.net/index.php/Extend-bazaar/solvers/combustion/flameletFoam]
-** Need to update the GIT repository.
 
 
 TODO:
