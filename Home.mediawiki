@@ -35,6 +35,9 @@ TODO:
 * [http://www.cfd-online.com/Forums/paraview/135044-paraview-1d-plots.html]
 * [http://www.cfd-online.com/Forums/paraview/134968-particle-tracking-providing-particle-position-csv-format.html]
 * [http://www.cfd-online.com/Forums/openfoam/103304-calculate-wall-shear-stress-of210-les-simulation-2.html#post491118]
+* [http://www.cfd-online.com/Forums/openfoam-bugs/97117-aachenbomb-sprayfoam-not-working.html#post491923]
+** [http://www.cfd-online.com/Forums/openfoam/90640-multiple-injection-points-sprayfoam.html#post490399]
+* [http://www.cfd-online.com/Forums/openfoam/134605-particle-collision-model-mppicfoam.html#post491914]
 
 
 Mental notes regarding installation instructions for ''several stuff'':
