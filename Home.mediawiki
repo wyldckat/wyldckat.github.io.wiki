@@ -38,6 +38,7 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-bugs/97117-aachenbomb-sprayfoam-not-working.html#post491923]
 ** [http://www.cfd-online.com/Forums/openfoam/90640-multiple-injection-points-sprayfoam.html#post490399]
 * [http://www.cfd-online.com/Forums/openfoam/134605-particle-collision-model-mppicfoam.html#post491914]
+* [http://www.cfd-online.com/Forums/openfoam-programming-development/135597-wmake-options-parallel-code-using-omp-h.html]
 
 
 Mental notes regarding installation instructions for ''several stuff'':
