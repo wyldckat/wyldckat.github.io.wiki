@@ -16,8 +16,10 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 '''Note''': Feel free to check these links and to answer to them yourself!
 
-Ongoing: Nothing at the moment.
-
+Ongoing:
+* [http://www.cfd-online.com/Forums/openfoam-installation/135694-unable-get-openfoam-work-after-upgrading-ubuntu-14-04-a.html]
+** [http://www.cfd-online.com/Forums/openfoam-installation/134747-how-install-openfoam-2-2-2-ubuntu-14-04-a.html]
+** OpenFOAM 2.2.2 for Ubuntu 14.04
 
 TODO:
 * [http://www.cfd-online.com/Forums/openfoam-installation/135094-complile-doxygen-source-guide-foam-extend-3-0-a.html]
@@ -26,7 +28,6 @@ TODO:
 * [http://www.cfd-online.com/Forums/engrid/130530-engrid-1-4-installation-problem.html#post489750]
 ** Need to update the instructions on the enGrid wiki.
 ** There are still some issues... [http://www.cfd-online.com/Forums/engrid/130530-engrid-1-4-installation-problem.html#post489811]
-* [http://www.cfd-online.com/Forums/openfoam-installation/134747-how-install-openfoam-2-2-2-ubuntu-14-04-a.html]
 * [http://www.cfd-online.com/Forums/openfoam-solving/130289-fuel-cell-simulation-openfoam.html#post490156]
 ** [http://www.cfd-online.com/Forums/openfoam-solving/130289-fuel-cell-simulation-openfoam.html#post489438]
 * [http://www.cfd-online.com/Forums/openfoam-bugs/75110-particles-not-hitting-wall.html#post490328]
@@ -41,9 +42,7 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/135597-wmake-options-parallel-code-using-omp-h.html]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/124049-xlib-extension-nv-glx-missing-display-ip-address.html#post492262]
 * [http://www.cfd-online.com/Forums/openfoam-installation/83584-osig-turbomachinery-libraries-able-work-under-openfoam-1-6-ext-2.html#post492486]
-* [http://www.cfd-online.com/Forums/openfoam-installation/135638-openfoam-without-mpi.html]
 * [http://www.cfd-online.com/Forums/openfoam-installation/135658-openfoam-2-3-0-installation-rhel-5-a.html]
-* [http://www.cfd-online.com/Forums/openfoam-installation/135694-unable-get-openfoam-work-after-upgrading-ubuntu-14-04-a.html]
 
 
 Mental notes regarding installation instructions for ''several stuff'':
