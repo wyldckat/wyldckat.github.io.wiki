@@ -9,7 +9,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 === Availability to answer questions on the CFD-Online forum ===
 
-'''Seriously busy week. Don't expect answers before the 18th of May.'''
+'''Seriously busy week. Don't expect answers before the 25th of May.'''
 
 
 ==== Threads and posts I still want to answer to: ====
@@ -58,6 +58,8 @@ Mental notes regarding installation instructions for ''several stuff'':
 
 * [http://openfoamwiki.net/index.php/Tecplot]
 ** Needs updating
+** [http://www.cfd-online.com/Forums/openfoam-post-processing/91473-tecplot-360-2011-r2-preview-openfoam-data-loader-available-evaluation-2.html#post493166]
+*** Instructions can be found there, and there is some additional info regarding how to open in Tecplot.
 
 * [http://openfoamwiki.net/index.php/Installation/Linux/foam-extend-3.0/Ubuntu]
 ** Need to deprecate better these somewhat outdated pages...
