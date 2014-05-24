@@ -28,6 +28,7 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-installation/83584-osig-turbomachinery-libraries-able-work-under-openfoam-1-6-ext-2.html#post492486]
 * [http://www.cfd-online.com/Forums/openfoam-installation/135658-openfoam-2-3-0-installation-rhel-5-a.html]
 ** [http://openfoamwiki.net/index.php/Thread:User_talk:Wyldckat/Temporary_write_up_of_the_installation_instructions_of_OepnFOAM_2.3.0_for_CentOS_5.10_%282%29]
+* [http://www.cfd-online.com/Forums/openfoam-installation/136166-install-openfoam-2-3-0-rhel4.html]
 * [http://www.cfd-online.com/Forums/openfoam-installation/135316-paraview-execute-problem.html#post491228]
 * [http://www.cfd-online.com/Forums/openfoam-installation/135638-openfoam-without-mpi.html#post492750]
 * [http://www.cfd-online.com/Forums/openfoam-installation/135801-paraview-running-slowly-after-installation-2-3-ubuntu-14-a.html#post492733]
