@@ -20,12 +20,20 @@ Ongoing: Nothing at the moment.
 
 
 TODO:
-* [http://www.cfd-online.com/Forums/openfoam-installation/135094-complile-doxygen-source-guide-foam-extend-3-0-a.html]
-* [http://www.cfd-online.com/Forums/openfoam-paraview/82036-do-particle-tracking-paraview-2.html#post487768]
-* [http://www.cfd-online.com/Forums/openfoam-meshing-utilities/134709-autopach-usage.html#post489726]
 * [http://www.cfd-online.com/Forums/engrid/130530-engrid-1-4-installation-problem.html#post489750]
 ** Need to update the instructions on the enGrid wiki.
 ** There are still some issues... [http://www.cfd-online.com/Forums/engrid/130530-engrid-1-4-installation-problem.html#post489811]
+** [http://www.cfd-online.com/Forums/engrid/136120-engrid-1-4-installation-issue-fedora-20-vtk.html]
+* [http://www.cfd-online.com/Forums/openfoam-installation/135094-complile-doxygen-source-guide-foam-extend-3-0-a.html]
+* [http://www.cfd-online.com/Forums/openfoam-installation/83584-osig-turbomachinery-libraries-able-work-under-openfoam-1-6-ext-2.html#post492486]
+* [http://www.cfd-online.com/Forums/openfoam-installation/135658-openfoam-2-3-0-installation-rhel-5-a.html]
+** [http://openfoamwiki.net/index.php/Thread:User_talk:Wyldckat/Temporary_write_up_of_the_installation_instructions_of_OepnFOAM_2.3.0_for_CentOS_5.10_%282%29]
+* [http://www.cfd-online.com/Forums/openfoam-installation/135316-paraview-execute-problem.html#post491228]
+* [http://www.cfd-online.com/Forums/openfoam-installation/135638-openfoam-without-mpi.html#post492750]
+* [http://www.cfd-online.com/Forums/openfoam-installation/135801-paraview-running-slowly-after-installation-2-3-ubuntu-14-a.html#post492733]
+
+* [http://www.cfd-online.com/Forums/openfoam-paraview/82036-do-particle-tracking-paraview-2.html#post487768]
+* [http://www.cfd-online.com/Forums/openfoam-meshing-utilities/134709-autopach-usage.html#post489726]
 * [http://www.cfd-online.com/Forums/openfoam-solving/130289-fuel-cell-simulation-openfoam.html#post490156]
 ** [http://www.cfd-online.com/Forums/openfoam-solving/130289-fuel-cell-simulation-openfoam.html#post489438]
 * [http://www.cfd-online.com/Forums/openfoam-bugs/75110-particles-not-hitting-wall.html#post490328]
@@ -37,18 +45,13 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-bugs/97117-aachenbomb-sprayfoam-not-working.html#post491923]
 ** [http://www.cfd-online.com/Forums/openfoam/90640-multiple-injection-points-sprayfoam.html#post490399]
 * [http://www.cfd-online.com/Forums/openfoam/134605-particle-collision-model-mppicfoam.html#post491914]
-* [http://www.cfd-online.com/Forums/openfoam-installation/83584-osig-turbomachinery-libraries-able-work-under-openfoam-1-6-ext-2.html#post492486]
-* [http://www.cfd-online.com/Forums/openfoam-installation/135658-openfoam-2-3-0-installation-rhel-5-a.html]
-** [http://openfoamwiki.net/index.php/Thread:User_talk:Wyldckat/Temporary_write_up_of_the_installation_instructions_of_OepnFOAM_2.3.0_for_CentOS_5.10_%282%29]
-* [http://www.cfd-online.com/Forums/openfoam-installation/135316-paraview-execute-problem.html#post491228]
 * [http://www.cfd-online.com/Forums/openfoam-post-processing/101972-wallheatflux-utility-incompressible-case-2.html#post492845]
-* [http://www.cfd-online.com/Forums/openfoam-installation/135638-openfoam-without-mpi.html#post492750]
-* [http://www.cfd-online.com/Forums/openfoam-installation/135801-paraview-running-slowly-after-installation-2-3-ubuntu-14-a.html#post492733]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/116960-ok-compile-but-not-find-solver.html#post493068]
 * [http://www.cfd-online.com/Forums/openfoam/60683-pyfoam-15.html#post493020]
 * [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/134237-using-snappyhexmesh-create-multi-region-mesh-whole-building.html#post492919]
 * [http://www.cfd-online.com/Forums/paraview/135695-reading-fluent-gzip-compressed-files-paraview.html#post492902]
 * [http://www.cfd-online.com/Forums/openfoam-solving/135630-unable-run-case-openfoam-1-6-ext-works-openfoam-2-3-0-a.html#post493271]
+* [http://www.cfd-online.com/Forums/openfoam-solving/130167-mappedpatch-channel-flow-3.html#post493741]
 
 
 Mental notes regarding installation instructions for ''several stuff'':
