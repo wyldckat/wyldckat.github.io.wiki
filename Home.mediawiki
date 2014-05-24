@@ -34,6 +34,7 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-installation/118552-openfoam-build-intel-xeon-phi.html#post493866]
 ** [http://www.cfd-online.com/Forums/openfoam-installation/135638-openfoam-without-mpi.html#post493821]
 
+* [http://www.cfd-online.com/Forums/paraview/134414-defining-groups-cells-share-data.html#post493540]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/82036-do-particle-tracking-paraview-2.html#post487768]
 * [http://www.cfd-online.com/Forums/openfoam-meshing-utilities/134709-autopach-usage.html#post489726]
 * [http://www.cfd-online.com/Forums/openfoam-solving/130289-fuel-cell-simulation-openfoam.html#post490156]
