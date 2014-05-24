@@ -17,6 +17,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 '''Note''': Feel free to check these links and to answer to them yourself!
 
 Ongoing: Nothing at the moment.
+* [http://www.cfd-online.com/Forums/openfoam-programming-development/116960-ok-compile-but-not-find-solver.html#post493068]
 
 
 TODO:
@@ -36,6 +37,7 @@ TODO:
 ** [http://www.cfd-online.com/Forums/openfoam-installation/135638-openfoam-without-mpi.html#post493821]
 * [http://www.cfd-online.com/Forums/openfoam-solving/130289-fuel-cell-simulation-openfoam.html#post490156]
 ** [http://www.cfd-online.com/Forums/openfoam-solving/130289-fuel-cell-simulation-openfoam.html#post489438]
+* [http://www.cfd-online.com/Forums/openfoam-programming-development/135891-problem-compiling-new-solver.html]
 
 * [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/134237-using-snappyhexmesh-create-multi-region-mesh-whole-building.html#post492919]
 ** [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/134237-using-snappyhexmesh-create-multi-region-mesh-whole-building.html#post493886]
@@ -55,12 +57,13 @@ TODO:
 ** [http://www.cfd-online.com/Forums/openfoam/90640-multiple-injection-points-sprayfoam.html#post490399]
 * [http://www.cfd-online.com/Forums/openfoam/134605-particle-collision-model-mppicfoam.html#post491914]
 * [http://www.cfd-online.com/Forums/openfoam-post-processing/101972-wallheatflux-utility-incompressible-case-2.html#post492845]
-* [http://www.cfd-online.com/Forums/openfoam-programming-development/116960-ok-compile-but-not-find-solver.html#post493068]
 * [http://www.cfd-online.com/Forums/openfoam/60683-pyfoam-15.html#post493020]
 * [http://www.cfd-online.com/Forums/paraview/135695-reading-fluent-gzip-compressed-files-paraview.html#post492902]
 * [http://www.cfd-online.com/Forums/openfoam-solving/135630-unable-run-case-openfoam-1-6-ext-works-openfoam-2-3-0-a.html#post493271]
 * [http://www.cfd-online.com/Forums/openfoam-solving/130167-mappedpatch-channel-flow-3.html#post493741]
 * [http://www.cfd-online.com/Forums/openfoam/103813-parabolic-boundary-condition-openfoam-2.html#post493685]
+* [http://www.cfd-online.com/Forums/openfoam-solving/135540-velocity-differences-before-after-running.html]
+** Had asked in the verification/validation forum...
 
 
 Mental notes regarding installation instructions for ''several stuff'':
