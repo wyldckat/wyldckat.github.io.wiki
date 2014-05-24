@@ -31,6 +31,8 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-installation/135316-paraview-execute-problem.html#post491228]
 * [http://www.cfd-online.com/Forums/openfoam-installation/135638-openfoam-without-mpi.html#post492750]
 * [http://www.cfd-online.com/Forums/openfoam-installation/135801-paraview-running-slowly-after-installation-2-3-ubuntu-14-a.html#post492733]
+* [http://www.cfd-online.com/Forums/openfoam-installation/118552-openfoam-build-intel-xeon-phi.html#post493866]
+** [http://www.cfd-online.com/Forums/openfoam-installation/135638-openfoam-without-mpi.html#post493821]
 
 * [http://www.cfd-online.com/Forums/openfoam-paraview/82036-do-particle-tracking-paraview-2.html#post487768]
 * [http://www.cfd-online.com/Forums/openfoam-meshing-utilities/134709-autopach-usage.html#post489726]
@@ -52,6 +54,7 @@ TODO:
 * [http://www.cfd-online.com/Forums/paraview/135695-reading-fluent-gzip-compressed-files-paraview.html#post492902]
 * [http://www.cfd-online.com/Forums/openfoam-solving/135630-unable-run-case-openfoam-1-6-ext-works-openfoam-2-3-0-a.html#post493271]
 * [http://www.cfd-online.com/Forums/openfoam-solving/130167-mappedpatch-channel-flow-3.html#post493741]
+* [http://www.cfd-online.com/Forums/openfoam/103813-parabolic-boundary-condition-openfoam-2.html#post493685]
 
 
 Mental notes regarding installation instructions for ''several stuff'':
