@@ -9,14 +9,17 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 === Availability to answer questions on the CFD-Online forum ===
 
-'''Seriously busy week. Don't expect answers before the 25th of May.'''
+'''Weekend with a 2 day vacation. Sporadic answers between the 24th and the 27th of May.'''
 
 
 ==== Threads and posts I still want to answer to: ====
 
 '''Note''': Feel free to check these links and to answer to them yourself!
 
-Ongoing: Nothing at the moment.
+Ongoing:
+* [http://www.cfd-online.com/Forums/openfoam-installation/135658-openfoam-2-3-0-installation-rhel-5-a.html]
+** [http://openfoamwiki.net/index.php/Thread:User_talk:Wyldckat/Temporary_write_up_of_the_installation_instructions_of_OepnFOAM_2.3.0_for_CentOS_5.10_%282%29]
+* [http://www.cfd-online.com/Forums/openfoam-installation/136166-install-openfoam-2-3-0-rhel4.html]
 
 
 TODO:
@@ -26,9 +29,6 @@ TODO:
 ** [http://www.cfd-online.com/Forums/engrid/136120-engrid-1-4-installation-issue-fedora-20-vtk.html]
 * [http://www.cfd-online.com/Forums/openfoam-installation/135094-complile-doxygen-source-guide-foam-extend-3-0-a.html]
 * [http://www.cfd-online.com/Forums/openfoam-installation/83584-osig-turbomachinery-libraries-able-work-under-openfoam-1-6-ext-2.html#post492486]
-* [http://www.cfd-online.com/Forums/openfoam-installation/135658-openfoam-2-3-0-installation-rhel-5-a.html]
-** [http://openfoamwiki.net/index.php/Thread:User_talk:Wyldckat/Temporary_write_up_of_the_installation_instructions_of_OepnFOAM_2.3.0_for_CentOS_5.10_%282%29]
-* [http://www.cfd-online.com/Forums/openfoam-installation/136166-install-openfoam-2-3-0-rhel4.html]
 * [http://www.cfd-online.com/Forums/openfoam-installation/135316-paraview-execute-problem.html#post491228]
 * [http://www.cfd-online.com/Forums/openfoam-installation/135638-openfoam-without-mpi.html#post492750]
 * [http://www.cfd-online.com/Forums/openfoam-installation/135801-paraview-running-slowly-after-installation-2-3-ubuntu-14-a.html#post492733]
