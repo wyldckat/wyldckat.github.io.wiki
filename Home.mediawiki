@@ -16,7 +16,11 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 '''Note''': Feel free to check these links and to answer to them yourself!
 
-Ongoing: Nothing at the moment.
+Ongoing:
+* [http://www.cfd-online.com/Forums/openfoam-installation/135638-openfoam-without-mpi.html#post492750]
+* [http://www.cfd-online.com/Forums/openfoam-installation/118552-openfoam-build-intel-xeon-phi.html#post493866]
+** [http://www.cfd-online.com/Forums/openfoam-installation/135638-openfoam-without-mpi.html#post493821]
+* [http://www.cfd-online.com/Forums/openfoam-programming-development/135891-problem-compiling-new-solver.html]
 
 
 TODO:
@@ -27,13 +31,9 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-installation/135094-complile-doxygen-source-guide-foam-extend-3-0-a.html]
 * [http://www.cfd-online.com/Forums/openfoam-installation/83584-osig-turbomachinery-libraries-able-work-under-openfoam-1-6-ext-2.html#post492486]
 * [http://www.cfd-online.com/Forums/openfoam-installation/135316-paraview-execute-problem.html#post491228]
-* [http://www.cfd-online.com/Forums/openfoam-installation/135638-openfoam-without-mpi.html#post492750]
 * [http://www.cfd-online.com/Forums/openfoam-installation/135801-paraview-running-slowly-after-installation-2-3-ubuntu-14-a.html#post492733]
-* [http://www.cfd-online.com/Forums/openfoam-installation/118552-openfoam-build-intel-xeon-phi.html#post493866]
-** [http://www.cfd-online.com/Forums/openfoam-installation/135638-openfoam-without-mpi.html#post493821]
 * [http://www.cfd-online.com/Forums/openfoam-solving/130289-fuel-cell-simulation-openfoam.html#post490156]
 ** [http://www.cfd-online.com/Forums/openfoam-solving/130289-fuel-cell-simulation-openfoam.html#post489438]
-* [http://www.cfd-online.com/Forums/openfoam-programming-development/135891-problem-compiling-new-solver.html]
 
 * [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/134237-using-snappyhexmesh-create-multi-region-mesh-whole-building.html#post492919]
 ** [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/134237-using-snappyhexmesh-create-multi-region-mesh-whole-building.html#post493886]
