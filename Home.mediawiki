@@ -18,10 +18,8 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * Feel free to check these links and to answer to them yourself!
 * '''I won't be able to answer all of the questions from the list below before August 2014''' :(
 
-  
+
 Ongoing:
-* [http://www.cfd-online.com/Forums/openfoam-installation/136477-inconsistency-detected-ld-so-2-3-0-ubuntu-14-04-a.html#post494732]
-** Going to install MPICH2 on Ubuntu 14.04, to see if this triggers the same problem.
 
 
 TODO:
@@ -36,8 +34,6 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-installation/135801-paraview-running-slowly-after-installation-2-3-ubuntu-14-a.html#post492733]
 * [http://www.cfd-online.com/Forums/openfoam-solving/130289-fuel-cell-simulation-openfoam.html#post490156]
 ** [http://www.cfd-online.com/Forums/openfoam-solving/130289-fuel-cell-simulation-openfoam.html#post489438]
-
-
 
 * [http://www.cfd-online.com/Forums/paraview/135930-contour-filter.html#post494602]
 
