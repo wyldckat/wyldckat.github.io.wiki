@@ -20,6 +20,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 
 Ongoing:
+* [http://www.cfd-online.com/Forums/paraview/134414-defining-groups-cells-share-data.html#post493540]
 
 
 TODO:
@@ -35,10 +36,7 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-solving/130289-fuel-cell-simulation-openfoam.html#post490156]
 ** [http://www.cfd-online.com/Forums/openfoam-solving/130289-fuel-cell-simulation-openfoam.html#post489438]
 
-* [http://www.cfd-online.com/Forums/paraview/135930-contour-filter.html#post494602]
 
-* [http://www.cfd-online.com/Forums/paraview/134414-defining-groups-cells-share-data.html#post493540]
-* [http://www.cfd-online.com/Forums/openfoam-meshing-utilities/125651-help-how-use-refinehexmesh-just-2-direction.html#post493447]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/82036-do-particle-tracking-paraview-2.html#post487768]
 * [http://www.cfd-online.com/Forums/openfoam-meshing-utilities/134709-autopach-usage.html#post489726]
 
