@@ -16,7 +16,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 '''Notes''':
 * Feel free to check these links and to answer to them yourself!
-* I won't be able to answer all of the questions from the list below before August :(
+* '''I won't be able to answer all of the questions from the list below before August 2014''' :(
 
   
 Ongoing: Nothing at the moment.
@@ -35,12 +35,12 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-installation/135801-paraview-running-slowly-after-installation-2-3-ubuntu-14-a.html#post492733]
 * [http://www.cfd-online.com/Forums/openfoam-solving/130289-fuel-cell-simulation-openfoam.html#post490156]
 ** [http://www.cfd-online.com/Forums/openfoam-solving/130289-fuel-cell-simulation-openfoam.html#post489438]
-* [http://www.cfd-online.com/Forums/openfoam-installation/118552-openfoam-build-intel-xeon-phi.html#post493866]
-** The only way I'll be able to help here is if I download the evaluation version of ICC with MIC.
 
 
 * [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/134237-using-snappyhexmesh-create-multi-region-mesh-whole-building.html#post492919]
 ** [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/134237-using-snappyhexmesh-create-multi-region-mesh-whole-building.html#post493886]
+
+* [http://www.cfd-online.com/Forums/paraview/135930-contour-filter.html#post494602]
 
 * [http://www.cfd-online.com/Forums/paraview/134414-defining-groups-cells-share-data.html#post493540]
 * [http://www.cfd-online.com/Forums/openfoam-meshing-utilities/125651-help-how-use-refinehexmesh-just-2-direction.html#post493447]
@@ -67,6 +67,7 @@ TODO:
 ** Need to assess if it's still a bug in the official version
 * [http://www.cfd-online.com/Forums/openfoam-post-processing/136535-openfoam-files-into-csv-format.html]
 * [http://www.cfd-online.com/Forums/openfoam-installation/97289-metis-openfoam-2-1-0-a.html#post494922]
+* [http://www.cfd-online.com/Forums/openfoam-meshing-other/120886-plot3dtofoam-beginner.html#post494717]
 
 
 Mental notes regarding installation instructions for ''several stuff'':
