@@ -22,6 +22,9 @@ By the way, if you want to know some of the neat tricks I write about on the for
 Ongoing:
 * [http://www.cfd-online.com/Forums/openfoam-installation/136477-inconsistency-detected-ld-so-2-3-0-ubuntu-14-04-a.html#post494732]
 ** Going to install MPICH2 on Ubuntu 14.04, to see if this triggers the same problem.
+* [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/134237-using-snappyhexmesh-create-multi-region-mesh-whole-building.html#post492919]
+** [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/134237-using-snappyhexmesh-create-multi-region-mesh-whole-building.html#post493886]
+
 
 TODO:
 * Change the instructions on the wiki, regarding the building and installation of ParaView, before OpenFOAM is built.
@@ -37,8 +40,6 @@ TODO:
 ** [http://www.cfd-online.com/Forums/openfoam-solving/130289-fuel-cell-simulation-openfoam.html#post489438]
 
 
-* [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/134237-using-snappyhexmesh-create-multi-region-mesh-whole-building.html#post492919]
-** [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/134237-using-snappyhexmesh-create-multi-region-mesh-whole-building.html#post493886]
 
 * [http://www.cfd-online.com/Forums/paraview/135930-contour-filter.html#post494602]
 
