@@ -61,6 +61,8 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-solving/130167-mappedpatch-channel-flow-3.html#post493741]
 * [http://www.cfd-online.com/Forums/openfoam-solving/135540-velocity-differences-before-after-running.html]
 ** Had asked in the verification/validation forum...
+* [http://www.cfd-online.com/Forums/openfoam-programming-development/88937-lowerptr_-upperptr_-unallocated.html#post494951]
+** Need to assess if it's still a bug in the official version
 
 
 Mental notes regarding installation instructions for ''several stuff'':
