@@ -9,7 +9,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 === Availability to answer questions on the CFD-Online forum ===
 
-'''Cutting the vacation short. Expect a few answers only on the 1st of June.'''
+'''Expect a few answers only on the 7th and 8th of June. If you get any answers before that, consider yourself very lucky!'''
 
 
 ==== Threads and posts I still want to answer to: ====
@@ -24,8 +24,6 @@ Ongoing: Nothing at the moment.
 
 TODO:
 * http://www.cfd-online.com/Forums/engrid/136120-engrid-1-4-installation-issue-fedora-20-vtk.html#post495049
-* Change the instructions on the wiki, regarding the building and installation of ParaView, before OpenFOAM is built.
-** Ubuntu is already done, still have the others...
 * [http://www.cfd-online.com/Forums/engrid/130530-engrid-1-4-installation-problem.html#post489750]
 ** Need to update the instructions on the enGrid wiki.
 ** There are still some issues... [http://www.cfd-online.com/Forums/engrid/130530-engrid-1-4-installation-problem.html#post489811]
@@ -78,6 +76,10 @@ Mental notes regarding installation instructions for ''several stuff'':
 
 
 ==== Wiki related TODO's ====
+
+* Change the instructions on the wiki, regarding the building and installation of ParaView, before OpenFOAM is built.
+** Ubuntu is already done, still have the others...
+** Need to create a wiki page that explains how to clean up after the build is complete, so that the user can save space.
 
 * [http://openfoamwiki.net/index.php/Tecplot]
 ** Needs updating
