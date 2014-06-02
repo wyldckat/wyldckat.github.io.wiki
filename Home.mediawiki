@@ -23,6 +23,8 @@ Ongoing: Nothing at the moment.
 
 
 TODO:
+* [http://www.cfd-online.com/Forums/openfoam-installation/136477-inconsistency-detected-ld-so-2-3-0-ubuntu-14-04-a.html#post495126]
+* [http://www.cfd-online.com/Forums/openfoam-installation/136630-virtualbox-ubuntu-3d-acceleration-error.html]
 * http://www.cfd-online.com/Forums/engrid/136120-engrid-1-4-installation-issue-fedora-20-vtk.html#post495049
 * [http://www.cfd-online.com/Forums/engrid/130530-engrid-1-4-installation-problem.html#post489750]
 ** Need to update the instructions on the enGrid wiki.
@@ -67,6 +69,7 @@ TODO:
 Mental notes regarding installation instructions for ''several stuff'':
 * [http://www.cfd-online.com/Forums/openfoam-installation/127815-foam-extend-3-0-installation.html#post483525]
 ** Interpret and test the building instructions for CentOS 6.5.
+** [http://www.cfd-online.com/Forums/openfoam-installation/136667-paraview-4-0-1-did-not-compile-foam-extend-3-0-installation.html]
 * [http://www.cfd-online.com/Forums/openfoam-installation/129700-error-building-paraview-3-12-0-centos-6-5-a.html#post475346]
 ** Strange bug in CMake... I think I got it in the past, but not sure how I solved it...
 ** Mental note: there is no hurry, since the forum member skipped to OpenFOAM 2.3.0 and is happily using it.
