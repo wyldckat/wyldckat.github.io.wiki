@@ -102,6 +102,7 @@ To connect to raw.github.com insecurely, use `--no-check-certificate'.</pre>
 ** [http://www.cfd-online.com/Forums/openfoam-solving/59602-perturbu.html]
 *** Requires auxiliary git repository and respective ports
 ** [http://www.cfd-online.com/Forums/openfoam-solving/126256-multi-region-solver-electric-magnetic-fields-charged-particles.html#post495054]
+** [http://www.cfd-online.com/Forums/openfoam-programming-development/122668-new-solver-ddtfoam.html#post495175]
 
 
 ==== Threads and posts that I want to answer sometime in the somewhat-near future: ====
