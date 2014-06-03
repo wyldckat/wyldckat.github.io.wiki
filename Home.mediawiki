@@ -74,8 +74,9 @@ Mental notes regarding installation instructions for ''several stuff'':
 ** Strange bug in CMake... I think I got it in the past, but not sure how I solved it...
 ** Mental note: there is no hurry, since the forum member skipped to OpenFOAM 2.3.0 and is happily using it.
 ** Seems related: [http://www.cfd-online.com/Forums/openfoam-installation/121996-error-installing-openfoam-2-2-0-centos-6-4-a-2.html#post476541]
+** Have to compare issue with this one: [http://www.cfd-online.com/Forums/openfoam-installation/135658-openfoam-2-3-0-installation-rhel-5-a.html#post495262]
 * [http://www.cfd-online.com/Forums/openfoam-installation/130920-openfoam-1-6-ext-installation-problem.html#post478890]
-** Write instructions for 1.6-ext on openSUSE 12.3?
+** Write instructions for 1.6-ext on openSUSE 12.3 or 13.1?
 
 
 ==== Wiki related TODO's ====
