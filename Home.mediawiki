@@ -26,6 +26,9 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam/136733-les-openfoam-open-position-zurich.html#post495351]
 * [http://www.cfd-online.com/Forums/main/136732-call-papers-discrete-dynamics-nature-society.html#post495350]
 
+* [http://www.cfd-online.com/Forums/openfoam-installation/135658-openfoam-2-3-0-installation-rhel-5-a.html#post495929]
+* [http://www.cfd-online.com/Forums/openfoam-installation/136667-paraview-4-0-1-did-not-compile-foam-extend-3-0-installation.html#post495463]
+* [http://www.cfd-online.com/Forums/openfoam-installation/82413-how-use-doxygen-generate-pdf-openfoams-source-code-documentation.html#post495445]
 * [http://www.cfd-online.com/Forums/openfoam-installation/136696-unable-install-openfoam-2-3-0-mpich.html]
 * [http://www.cfd-online.com/Forums/openfoam-installation/136477-inconsistency-detected-ld-so-2-3-0-ubuntu-14-04-a.html#post495126]
 * [http://www.cfd-online.com/Forums/openfoam-installation/136630-virtualbox-ubuntu-3d-acceleration-error.html]
@@ -118,6 +121,8 @@ To connect to raw.github.com insecurely, use `--no-check-certificate'.</pre>
 *** Requires auxiliary git repository and respective ports
 ** [http://www.cfd-online.com/Forums/openfoam-solving/126256-multi-region-solver-electric-magnetic-fields-charged-particles.html#post495054]
 ** [http://www.cfd-online.com/Forums/openfoam-programming-development/122668-new-solver-ddtfoam.html#post495175]
+** [http://www.cfd-online.com/Forums/openfoam-solving/58551-iapwsif97-water-properties-4.html]
+*** Needs extracting the changes into its own toolkit...
 
 
 ==== Threads and posts that I want to answer sometime in the somewhat-near future: ====
