@@ -103,6 +103,9 @@ Mental notes regarding installation instructions for ''several stuff'':
 To connect to raw.github.com insecurely, use `--no-check-certificate'.</pre>
 ** About readline: <pre>$HOME/OpenFOAM/OpenFOAM-2.3.0/applications/utilities/mesh/manipulation/setSet/Allwmake NO_READLINE</pre>
 
+* Page dedicated to detail several possibilities for residual plotting
+** http://www.cfd-online.com/Forums/openfoam-solving/64146-tutorial-how-plot-residuals-5.html#post495916
+
 * To add to the wiki:
 ** [https://github.com/nicolasedh/salomeToOpenFOAM]
 ** [https://github.com/nicolasedh/hexBlocker]
