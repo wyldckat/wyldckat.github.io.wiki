@@ -28,7 +28,6 @@ TODO:
 
 * [http://www.cfd-online.com/Forums/paraview/136923-python-programmable-vtkimagedata.html]
 * [http://www.cfd-online.com/Forums/paraview/136258-calculating-plotting-nusselt-number-paraview.html]
-* [http://www.cfd-online.com/Forums/openfoam-installation/135658-openfoam-2-3-0-installation-rhel-5-a.html#post495929]
 * [http://www.cfd-online.com/Forums/openfoam-installation/136667-paraview-4-0-1-did-not-compile-foam-extend-3-0-installation.html#post495463]
 * [http://www.cfd-online.com/Forums/openfoam-installation/82413-how-use-doxygen-generate-pdf-openfoams-source-code-documentation.html#post495445]
 * [http://www.cfd-online.com/Forums/openfoam-installation/136696-unable-install-openfoam-2-3-0-mpich.html]
