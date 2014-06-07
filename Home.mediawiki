@@ -19,15 +19,15 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * '''I won't be able to answer all of the questions from the list below before August 2014''' :(
 
 
-Ongoing:
-* [http://www.cfd-online.com/Forums/openfoam-installation/136504-paraview-not-found-when-installing-openfoam-ubuntu-14-04-a.html#post496054]
-* [http://www.cfd-online.com/Forums/paraview/136923-python-programmable-vtkimagedata.html]
+Ongoing: Nothing at the moment.
 
 
 TODO:
 * [http://www.cfd-online.com/Forums/openfoam/136733-les-openfoam-open-position-zurich.html#post495351]
 * [http://www.cfd-online.com/Forums/main/136732-call-papers-discrete-dynamics-nature-society.html#post495350]
 
+* [http://www.cfd-online.com/Forums/openfoam-installation/136504-paraview-not-found-when-installing-openfoam-ubuntu-14-04-a.html#post496054]
+* [http://www.cfd-online.com/Forums/paraview/136923-python-programmable-vtkimagedata.html]
 * [http://www.cfd-online.com/Forums/paraview/136258-calculating-plotting-nusselt-number-paraview.html]
 * [http://www.cfd-online.com/Forums/openfoam-installation/136667-paraview-4-0-1-did-not-compile-foam-extend-3-0-installation.html#post495463]
 * [http://www.cfd-online.com/Forums/openfoam-installation/82413-how-use-doxygen-generate-pdf-openfoams-source-code-documentation.html#post495445]
