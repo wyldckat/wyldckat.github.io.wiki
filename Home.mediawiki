@@ -74,6 +74,7 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-installation/97289-metis-openfoam-2-1-0-a.html#post494922]
 * [http://www.cfd-online.com/Forums/openfoam-meshing-other/120886-plot3dtofoam-beginner.html#post494717]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/136913-writing-boundary-information-using-u-write.html#post496099]
+* [http://www.cfd-online.com/Forums/openfoam-solving/136512-handling-bad-cells-solver-level.html]
 
 
 Mental notes regarding installation instructions for ''several stuff'':
