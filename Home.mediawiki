@@ -20,7 +20,6 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 
 Ongoing:
-* [http://www.cfd-online.com/Forums/paraview/136923-python-programmable-vtkimagedata.html]
 
 
 TODO:
