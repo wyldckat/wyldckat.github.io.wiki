@@ -20,6 +20,8 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 
 Ongoing:
+* [http://www.cfd-online.com/Forums/openfoam-solving/130289-fuel-cell-simulation-openfoam.html#post490156]
+** [http://www.cfd-online.com/Forums/openfoam-solving/130289-fuel-cell-simulation-openfoam.html#post489438]
 
 
 TODO:
@@ -35,10 +37,6 @@ TODO:
 ** [http://www.cfd-online.com/Forums/engrid/136120-engrid-1-4-installation-issue-fedora-20-vtk.html]
 *** [http://www.cfd-online.com/Forums/openfoam-meshing-open/135798-meshing-cheap-idiots-opensource-windows-os.html]
 
-* [http://www.cfd-online.com/Forums/openfoam-installation/135316-paraview-execute-problem.html#post491228]
-* [http://www.cfd-online.com/Forums/openfoam-installation/135801-paraview-running-slowly-after-installation-2-3-ubuntu-14-a.html#post492733]
-* [http://www.cfd-online.com/Forums/openfoam-solving/130289-fuel-cell-simulation-openfoam.html#post490156]
-** [http://www.cfd-online.com/Forums/openfoam-solving/130289-fuel-cell-simulation-openfoam.html#post489438]
 
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/136425-problem-rbf-tho-foam-3-0-extend.html#post495096]
 * [http://www.cfd-online.com/Forums/openfoam-solving/134739-externalwallheatfluxtemperature.html#post495002]
