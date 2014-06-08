@@ -20,7 +20,6 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 
 Ongoing:
-* [http://www.cfd-online.com/Forums/openfoam-installation/136696-unable-install-openfoam-2-3-0-mpich.html]
 
 
 TODO:
