@@ -20,8 +20,6 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 
 Ongoing:
-* [http://www.cfd-online.com/Forums/openfoam/136733-les-openfoam-open-position-zurich.html#post495351]
-* [http://www.cfd-online.com/Forums/main/136732-call-papers-discrete-dynamics-nature-society.html#post495350]
 * [http://www.cfd-online.com/Forums/openfoam-installation/136504-paraview-not-found-when-installing-openfoam-ubuntu-14-04-a.html#post496054]
 * [http://www.cfd-online.com/Forums/paraview/136923-python-programmable-vtkimagedata.html]
 
