@@ -19,8 +19,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * '''I won't be able to answer all of the questions from the list below before August 2014''' :(
 
 
-Ongoing:
-* [http://www.cfd-online.com/Forums/openfoam-meshing-utilities/134709-autopach-usage.html#post489726]
+Ongoing: Nothing at the moment.
 
 
 TODO:
