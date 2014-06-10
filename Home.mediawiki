@@ -74,6 +74,8 @@ Mental notes regarding installation instructions for ''several stuff'':
 ** Have to compare issue with this one: [http://www.cfd-online.com/Forums/openfoam-installation/135658-openfoam-2-3-0-installation-rhel-5-a.html#post495262]
 * [http://www.cfd-online.com/Forums/openfoam-installation/130920-openfoam-1-6-ext-installation-problem.html#post478890]
 ** Write instructions for 1.6-ext on openSUSE 12.3 or 13.1?
+* [http://www.cfd-online.com/Forums/openfoam-installation/135658-openfoam-2-3-0-installation-rhel-5-a.html#post496272]
+** Need to add somewhere on the wiki the information about unsetting CMAKE_ROOT...
 
 
 ==== Wiki related TODO's ====
