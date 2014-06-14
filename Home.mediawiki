@@ -32,6 +32,7 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-paraview/133053-uniformfixedvalue-table-paraview-doesnt-show-field.html#post496465]
 
 * http://www.cfd-online.com/Forums/engrid/136120-engrid-1-4-installation-issue-fedora-20-vtk.html#post495049
+** And now there is a discussion on whether Ubuntu 14.04 will work...
 * [http://www.cfd-online.com/Forums/engrid/130530-engrid-1-4-installation-problem.html#post489750]
 ** Need to update the instructions on the enGrid wiki.
 ** There are still some issues... [http://www.cfd-online.com/Forums/engrid/130530-engrid-1-4-installation-problem.html#post489811]
