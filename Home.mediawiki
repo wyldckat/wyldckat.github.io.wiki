@@ -20,7 +20,6 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 
 Ongoing:
-* [http://www.cfd-online.com/Forums/paraview/134968-particle-tracking-providing-particle-position-csv-format.html]
 
 
 TODO:
