@@ -19,9 +19,9 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * '''I won't be able to answer all of the questions from the list below before August 2014''' :(
 
 
-Ongoing: Nothing at the moment.
-* [http://www.cfd-online.com/Forums/openfoam-paraview/133053-uniformfixedvalue-table-paraview-doesnt-show-field.html#post496465]
-* Revamping the subpages at [Installation/Linux/foam-extend-3.0]
+Ongoing:
+* [http://www.cfd-online.com/Forums/paraview/134968-particle-tracking-providing-particle-position-csv-format.html]
+
 
 TODO:
 * [http://www.cfd-online.com/Forums/openfoam/136983-binary-gives-significant-performance-advantage-mesh-solve.html#post496127]
@@ -30,6 +30,7 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam/117893-problem-running-openfoam-2-2-x-parallel-centos-5-a.html#post496491]
 ** Related: [http://www.cfd-online.com/Forums/openfoam-solving/137059-unable-run-parallel-openfoam-2-2-centos.html]
 * [http://www.cfd-online.com/Forums/openfoam-installation/136477-inconsistency-detected-ld-so-2-3-0-ubuntu-14-04-a.html#post495126]
+
 
 * http://www.cfd-online.com/Forums/engrid/136120-engrid-1-4-installation-issue-fedora-20-vtk.html#post495049
 ** And now there is a discussion on whether Ubuntu 14.04 will work...
@@ -40,12 +41,11 @@ TODO:
 *** [http://www.cfd-online.com/Forums/openfoam-meshing-open/135798-meshing-cheap-idiots-opensource-windows-os.html]
 
 
-
 * [http://www.cfd-online.com/Forums/openfoam-bugs/75110-particles-not-hitting-wall.html#post490328]
 * [http://www.cfd-online.com/Forums/openfoam-pre-processing/131044-oscillating-cylinder-dynamic-mesh-2.html#post490423]
 * [http://www.cfd-online.com/Forums/openfoam-solving/96641-floating-object-tutorial.html#post490798]
+** [http://www.cfd-online.com/Forums/openfoam-solving/59407-dynamic-mesh-141-a.html#post492237]
 * [http://www.cfd-online.com/Forums/paraview/135044-paraview-1d-plots.html]
-* [http://www.cfd-online.com/Forums/paraview/134968-particle-tracking-providing-particle-position-csv-format.html]
 * [http://www.cfd-online.com/Forums/openfoam/103304-calculate-wall-shear-stress-of210-les-simulation-2.html#post491118]
 * [http://www.cfd-online.com/Forums/openfoam-bugs/97117-aachenbomb-sprayfoam-not-working.html#post491923]
 ** [http://www.cfd-online.com/Forums/openfoam/90640-multiple-injection-points-sprayfoam.html#post490399]
