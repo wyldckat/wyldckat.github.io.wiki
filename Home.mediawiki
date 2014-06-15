@@ -20,7 +20,8 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 
 Ongoing: Nothing at the moment.
-
+* [http://www.cfd-online.com/Forums/openfoam-paraview/133053-uniformfixedvalue-table-paraview-doesnt-show-field.html#post496465]
+* Revamping the subpages at [Installation/Linux/foam-extend-3.0]
 
 TODO:
 * [http://www.cfd-online.com/Forums/openfoam/136983-binary-gives-significant-performance-advantage-mesh-solve.html#post496127]
@@ -28,7 +29,6 @@ TODO:
 
 * [http://www.cfd-online.com/Forums/openfoam/117893-problem-running-openfoam-2-2-x-parallel-centos-5-a.html#post496491]
 ** Related: [http://www.cfd-online.com/Forums/openfoam-solving/137059-unable-run-parallel-openfoam-2-2-centos.html]
-* [http://www.cfd-online.com/Forums/openfoam-paraview/133053-uniformfixedvalue-table-paraview-doesnt-show-field.html#post496465]
 * [http://www.cfd-online.com/Forums/openfoam-installation/136477-inconsistency-detected-ld-so-2-3-0-ubuntu-14-04-a.html#post495126]
 
 * http://www.cfd-online.com/Forums/engrid/136120-engrid-1-4-installation-issue-fedora-20-vtk.html#post495049
