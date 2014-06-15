@@ -45,7 +45,6 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-pre-processing/131044-oscillating-cylinder-dynamic-mesh-2.html#post490423]
 * [http://www.cfd-online.com/Forums/openfoam-solving/96641-floating-object-tutorial.html#post490798]
 ** [http://www.cfd-online.com/Forums/openfoam-solving/59407-dynamic-mesh-141-a.html#post492237]
-* [http://www.cfd-online.com/Forums/paraview/135044-paraview-1d-plots.html]
 * [http://www.cfd-online.com/Forums/openfoam/103304-calculate-wall-shear-stress-of210-les-simulation-2.html#post491118]
 * [http://www.cfd-online.com/Forums/openfoam-bugs/97117-aachenbomb-sprayfoam-not-working.html#post491923]
 ** [http://www.cfd-online.com/Forums/openfoam/90640-multiple-injection-points-sprayfoam.html#post490399]
