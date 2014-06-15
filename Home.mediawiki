@@ -9,7 +9,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 === Availability to answer questions on the CFD-Online forum ===
 
-'''15th of June: Currently trying to answer a few questions...'''
+'''Don't expect answers from me before the 21st of June... worst case scenario, don't even expect answers before the 28th of June.'''
 
 
 ==== Threads and posts I still want to answer to: ====
@@ -19,7 +19,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * '''I won't be able to answer all of the questions from the list below before August 2014''' :(
 
 
-Ongoing:
+Ongoing: Nothing at the moment.
 
 
 TODO:
@@ -58,7 +58,6 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-installation/97289-metis-openfoam-2-1-0-a.html#post494922]
 * [http://www.cfd-online.com/Forums/openfoam-meshing-other/120886-plot3dtofoam-beginner.html#post494717]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/136913-writing-boundary-information-using-u-write.html#post496099]
-* [http://www.cfd-online.com/Forums/openfoam-solving/136512-handling-bad-cells-solver-level.html]
 * [http://www.cfd-online.com/Forums/openfoam-installation/135094-complile-doxygen-source-guide-foam-extend-3-0-a.html]
 
 
