@@ -23,11 +23,6 @@ Ongoing: Nothing at the moment.
 
 
 TODO:
-* [http://www.cfd-online.com/Forums/openfoam-news-announcements-other/137520-release-foam-extend-3-1-a.html#post497503]
-** Wiki: copy-paste-adapt instructions from 3.0 to 3.1
-** Create logo for 3.1
-** Create mirrors
-
 * [http://www.cfd-online.com/Forums/openfoam/136983-binary-gives-significant-performance-advantage-mesh-solve.html#post496127]
 ** Need to test this myself as well...
 
@@ -37,7 +32,8 @@ TODO:
 
 
 * http://www.cfd-online.com/Forums/engrid/136120-engrid-1-4-installation-issue-fedora-20-vtk.html#post495049
-** And now there is a discussion on whether Ubuntu 14.04 will work...
+* [http://www.cfd-online.com/Forums/engrid/137383-engrid-1-4-installation-problem-ubuntu-14-04-a.html]
+** Need to update wiki regarding Ubuntu 14.04
 * [http://www.cfd-online.com/Forums/engrid/130530-engrid-1-4-installation-problem.html#post489750]
 ** Need to update the instructions on the enGrid wiki.
 ** There are still some issues... [http://www.cfd-online.com/Forums/engrid/130530-engrid-1-4-installation-problem.html#post489811]
