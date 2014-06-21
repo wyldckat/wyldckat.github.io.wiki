@@ -64,6 +64,7 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-meshing-other/120886-plot3dtofoam-beginner.html#post494717]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/136913-writing-boundary-information-using-u-write.html#post496099]
 * [http://www.cfd-online.com/Forums/openfoam-installation/135094-complile-doxygen-source-guide-foam-extend-3-0-a.html]
+* [http://www.cfd-online.com/Forums/openfoam/137130-try-creat-splash-patchinteractionmodel.html]
 
 
 Mental notes regarding installation instructions for ''several stuff'':
