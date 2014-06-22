@@ -9,7 +9,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 === Availability to answer questions on the CFD-Online forum ===
 
-'''Currently trying to answer a few questions. Next time I get some more time, will likely only be on the 28th of June.'''
+'''Please don't expect answers from me before the 28th of June.'''
 
 
 ==== Threads and posts I still want to answer to: ====
@@ -19,7 +19,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * '''I won't be able to answer all of the questions from the list below before August 2014''' :(
 
 
-Ongoing:
+Ongoing: Nothing at the moment.
 
 
 TODO:
@@ -41,7 +41,7 @@ TODO:
 *** [http://www.cfd-online.com/Forums/openfoam-meshing-open/135798-meshing-cheap-idiots-opensource-windows-os.html]
 
 
-
+* [http://www.cfd-online.com/Forums/openfoam-meshing-other/120886-plot3dtofoam-beginner.html#post494717]
 * [http://www.cfd-online.com/Forums/openfoam-solving/135630-unable-run-case-openfoam-1-6-ext-works-openfoam-2-3-0-a.html#post493271]
 ** [http://www.cfd-online.com/Forums/openfoam-meshing/136091-mergemeshes-extended-3-0-a.html#post493589]
 * [http://www.cfd-online.com/Forums/openfoam-solving/130167-mappedpatch-channel-flow-3.html#post493741]
@@ -52,7 +52,6 @@ TODO:
 ** Need to assess if it's still a bug in the official version
 * [http://www.cfd-online.com/Forums/openfoam-post-processing/136535-openfoam-files-into-csv-format.html]
 * [http://www.cfd-online.com/Forums/openfoam-installation/97289-metis-openfoam-2-1-0-a.html#post494922]
-* [http://www.cfd-online.com/Forums/openfoam-meshing-other/120886-plot3dtofoam-beginner.html#post494717]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/136913-writing-boundary-information-using-u-write.html#post496099]
 * [http://www.cfd-online.com/Forums/openfoam-installation/135094-complile-doxygen-source-guide-foam-extend-3-0-a.html]
 * [http://www.cfd-online.com/Forums/openfoam/137130-try-creat-splash-patchinteractionmodel.html]
