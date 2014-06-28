@@ -59,6 +59,7 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-bugs/75110-particles-not-hitting-wall.html#post499096]
 ** Requires creating a 3D case with a geometry and mesh that can lead to frozen particles...
 * [http://www.cfd-online.com/Forums/openfoam-solving/137734-unable-reproduce-critical-value-rayleigh-benard-convection.html]
+* [http://www.cfd-online.com/Forums/openfoam-solving/138064-simulating-creeping-stokes-flow-openfoam.html]
 
 
 Mental notes regarding installation instructions for ''several stuff'':
