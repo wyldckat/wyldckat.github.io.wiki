@@ -9,7 +9,8 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 === Availability to answer questions on the CFD-Online forum ===
 
-'''Don't expect answers from me before the 6th of July.'''
+'''Didn't manage to give many answers this weekend. Spent most of the time compiling this page:''' [[OF23_IOPerformance_Analysis]]
+'''Don't expect answers from me before the 12th of July.'''
 
 
 ==== Threads and posts I still want to answer to: ====
@@ -19,7 +20,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * '''I won't be able to answer all of the questions from the list below before August 2014''' :(
 
 
-Ongoing:
+Ongoing: Nothing at the moment.
 
 
 TODO:
