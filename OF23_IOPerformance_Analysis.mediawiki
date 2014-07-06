@@ -44,7 +44,7 @@ Since no writing didn't seem to affect the timing, then tried using the same bin
 * ascii precision 12
 
     Time = 200
-    
+
     smoothSolver:  Solving for Ux, Initial residual = 0.000296412331393, Final residual = 1.64278682545e-05, No Iterations 4
     smoothSolver:  Solving for Uy, Initial residual = 0.00530348268883, Final residual = 0.000290571332703, No Iterations 4
     smoothSolver:  Solving for Uz, Initial residual = 0.00585740071176, Final residual = 0.000322775363806, No Iterations 4
@@ -57,7 +57,7 @@ Since no writing didn't seem to affect the timing, then tried using the same bin
 * binary precision 6
 
     Time = 200
-    
+
     smoothSolver:  Solving for Ux, Initial residual = 0.000296412, Final residual = 1.64279e-05, No Iterations 4
     smoothSolver:  Solving for Uy, Initial residual = 0.00530348, Final residual = 0.000290571, No Iterations 4
     smoothSolver:  Solving for Uz, Initial residual = 0.0058574, Final residual = 0.000322775, No Iterations 4
@@ -96,7 +96,7 @@ Since no writing didn't seem to affect the timing, then tried using the same bin
 * ascii precision 10
 
     Time = 200
-    
+
     smoothSolver:  Solving for Ux, Initial residual = 0.0002964123314, Final residual = 1.642786825e-05, No Iterations 4
     smoothSolver:  Solving for Uy, Initial residual = 0.005303482689, Final residual = 0.0002905713327, No Iterations 4
     smoothSolver:  Solving for Uz, Initial residual = 0.005857400712, Final residual = 0.0003227753638, No Iterations 4
@@ -109,7 +109,7 @@ Since no writing didn't seem to affect the timing, then tried using the same bin
 * ascii precision 12
 
     Time = 200
-    
+
     smoothSolver:  Solving for Ux, Initial residual = 0.000296412331393, Final residual = 1.64278682545e-05, No Iterations 4
     smoothSolver:  Solving for Uy, Initial residual = 0.00530348268883, Final residual = 0.000290571332703, No Iterations 4
     smoothSolver:  Solving for Uz, Initial residual = 0.00585740071176, Final residual = 0.000322775363806, No Iterations 4
@@ -122,7 +122,7 @@ Since no writing didn't seem to affect the timing, then tried using the same bin
 * binary precision 12
 
     Time = 200
-    
+
     smoothSolver:  Solving for Ux, Initial residual = 0.000296412331393, Final residual = 1.64278682545e-05, No Iterations 4
     smoothSolver:  Solving for Uy, Initial residual = 0.00530348268883, Final residual = 0.000290571332703, No Iterations 4
     smoothSolver:  Solving for Uz, Initial residual = 0.00585740071176, Final residual = 0.000322775363806, No Iterations 4
@@ -135,7 +135,7 @@ Since no writing didn't seem to affect the timing, then tried using the same bin
 * binary precision 6    
 
     Time = 200
-    
+
     smoothSolver:  Solving for Ux, Initial residual = 0.000296412, Final residual = 1.64279e-05, No Iterations 4
     smoothSolver:  Solving for Uy, Initial residual = 0.00530348, Final residual = 0.000290571, No Iterations 4
     smoothSolver:  Solving for Uz, Initial residual = 0.0058574, Final residual = 0.000322775, No Iterations 4
@@ -148,7 +148,7 @@ Since no writing didn't seem to affect the timing, then tried using the same bin
 * ascii precision 12
 
     Time = 200
-    
+
     smoothSolver:  Solving for Ux, Initial residual = 0.000296412331393, Final residual = 1.64278682545e-05, No Iterations 4
     smoothSolver:  Solving for Uy, Initial residual = 0.00530348268883, Final residual = 0.000290571332703, No Iterations 4
     smoothSolver:  Solving for Uz, Initial residual = 0.00585740071176, Final residual = 0.000322775363806, No Iterations 4
@@ -161,7 +161,7 @@ Since no writing didn't seem to affect the timing, then tried using the same bin
 * ascii precision 16
 
     Time = 200
-    
+
     smoothSolver:  Solving for Ux, Initial residual = 0.0002964123313928318, Final residual = 1.642786825448099e-05, No Iterations 4
     smoothSolver:  Solving for Uy, Initial residual = 0.005303482688829303, Final residual = 0.0002905713327031695, No Iterations 4
     smoothSolver:  Solving for Uz, Initial residual = 0.005857400711755268, Final residual = 0.0003227753638058325, No Iterations 4
