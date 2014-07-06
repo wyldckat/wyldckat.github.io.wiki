@@ -62,6 +62,7 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-solving/138064-simulating-creeping-stokes-flow-openfoam.html]
 * [http://www.openfoam.org/mantisbt/view.php?id=1310]
 * [http://www.openfoam.org/mantisbt/view.php?id=1323]
+* [http://www.cfd-online.com/Forums/openfoam-pre-processing/137804-set-zone-impose.html#post499646]
 
 
 Mental notes regarding installation instructions for ''several stuff'':
