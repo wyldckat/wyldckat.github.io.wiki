@@ -1,6 +1,7 @@
 Reason for this wiki page: [http://www.cfd-online.com/Forums/openfoam/136983-binary-gives-significant-performance-advantage-mesh-solve.html]
 
 = First approach =
+
 Using the tutorial "incompressible/simpleFoam/motorBike" from OF 2.3.x, changed to ascii and using 12 precision.
 Commented out the "functions" entry and changed write interval to 1000, out of 500. This means that no writing is done.
 This case runs in parallel.
@@ -144,7 +145,7 @@ Since no writing didn't seem to affect the timing, then tried using the same bin
     smoothSolver:  Solving for omega, Initial residual = 8.32191e-05, Final residual = 6.09269e-06, No Iterations 3
     smoothSolver:  Solving for k, Initial residual = 0.00128525, Final residual = 0.000116052, No Iterations 3
     ExecutionTime = 472.03 s  ClockTime = 485 s
-    
+
 * ascii precision 12
 
     Time = 200
@@ -172,6 +173,13 @@ Since no writing didn't seem to affect the timing, then tried using the same bin
     ExecutionTime = 498.47 s  ClockTime = 503 s
 
 
-Note: ASCII precision 12 needs roughly 1.2 GB of disk space for the "processor*" folders, while binary needs around 650MB.
+Note: ASCII precision 12 needs roughly 1.2 GB of disk space for the "processor*" folders, while binary needs around 650MB:
+
+    du -sh processor*
 
 '''Conclusion''': Seems to be a disk/IO cache issue. Output to the log file might also be affecting the run time, even if it's only 190kB.
+
+
+= Third approach =
+
+Using the same strategy as in the second approach, but this time the write interval is set to 400, so that it never writes the solution fields to disk.
