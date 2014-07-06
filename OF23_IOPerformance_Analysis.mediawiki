@@ -248,4 +248,6 @@ Using "time" to track the time it takes to run a script, that seemed to eat up a
 Using the same strategy as in the second approach, but this time we have symbolic links that preemptively point to "/dev/null" for each time snapshot.
 
     rm -rf processor*/[1-9]* && rm log.simpleFoam
+    for a in processor*; do cd $a; cp -r 0 10; cd 10; rm -rf include; for b in *; do rm $b; ln -s /dev/null $b; done; cd ..; for b in $(seq 20 10 200); do cp -r 10 $b; done;  cd ..; done
     time ./Allrun && tail -n 20 log.simpleFoam
+
