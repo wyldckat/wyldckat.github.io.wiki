@@ -337,6 +337,19 @@ Using the same strategy as in the second approach, but this time we have symboli
     smoothSolver:  Solving for omega, Initial residual = 8.32190697675e-05, Final residual = 6.09268764894e-06, No Iterations 3
     smoothSolver:  Solving for k, Initial residual = 0.00128525083497, Final residual = 0.000116051904429, No Iterations 3
     ExecutionTime = 449.73 s  ClockTime = 452 s    
+
+* ascii precision 12 - 1st run
+    
+    Time = 200
+
+    smoothSolver:  Solving for Ux, Initial residual = 0.000296412331393, Final residual = 1.64278682545e-05, No Iterations 4
+    smoothSolver:  Solving for Uy, Initial residual = 0.00530348268883, Final residual = 0.000290571332703, No Iterations 4
+    smoothSolver:  Solving for Uz, Initial residual = 0.00585740071176, Final residual = 0.000322775363806, No Iterations 4
+    GAMG:  Solving for p, Initial residual = 0.0214551663112, Final residual = 8.91832861065e-05, No Iterations 4
+    time step continuity errors : sum local = 1.40901405073e-05, global = 4.52796849262e-08, cumulative = 0.000644909830931
+    smoothSolver:  Solving for omega, Initial residual = 8.32190697675e-05, Final residual = 6.09268764894e-06, No Iterations 3
+    smoothSolver:  Solving for k, Initial residual = 0.00128525083497, Final residual = 0.000116051904429, No Iterations 3
+    ExecutionTime = 462.81 s  ClockTime = 466 s
     
 '''Conclusion''': The limiting factor does not seem to be disk speed nor disk cache.
 But it does seem like there is something clogging up the system's performance after each run...
