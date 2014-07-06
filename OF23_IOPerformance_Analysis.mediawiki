@@ -1,6 +1,6 @@
 Reason for this wiki page: [http://www.cfd-online.com/Forums/openfoam/136983-binary-gives-significant-performance-advantage-mesh-solve.html]
 
-h1. First approach
+= First approach =
 Using the tutorial "incompressible/simpleFoam/motorBike" from OF 2.3.x, changed to ascii and using 12 precision.
 Commented out the "functions" entry and changed write interval to 1000, out of 500. This means that no writing is done.
 This case runs in parallel.
@@ -33,7 +33,7 @@ Final iteration in "log.simpleFoam":
 '''Conclusion''': Inconclusive.
 
     
-h2. Second approach
+= Second approach =
 
 Since no writing didn't seem to affect the timing, then tried using the same binary mesh, using write interval of 10 for a 200 iteration run.
 <bash>

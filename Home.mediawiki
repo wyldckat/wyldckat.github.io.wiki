@@ -25,7 +25,8 @@ Ongoing:
 TODO:
 
 * [http://www.cfd-online.com/Forums/openfoam/136983-binary-gives-significant-performance-advantage-mesh-solve.html]
-* Further testing needed.
+** Further testing needed.
+** Testing currently being logged here: [[OF23_IOPerformance_Analysis]]
 
 * [http://www.cfd-online.com/Forums/engrid/138046-engrid-damper-tutorial-error-create-prismatic-boundary-layer.html#post500032]
 ** Have to test this again: https://github.com/enGits/engrid/wiki/Complete-Mesh-for-a-damper-in-a-duct-%28starting-from-an-STL-geometry%29
