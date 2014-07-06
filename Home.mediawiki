@@ -26,6 +26,10 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam/136983-binary-gives-significant-performance-advantage-mesh-solve.html#post496127]
 ** Need to test this myself as well...
 
+* [http://www.cfd-online.com/Forums/engrid/138046-engrid-damper-tutorial-error-create-prismatic-boundary-layer.html#post500032]
+** Have to test this again: https://github.com/enGits/engrid/wiki/Complete-Mesh-for-a-damper-in-a-duct-%28starting-from-an-STL-geometry%29
+* []
+
 * [http://www.cfd-online.com/Forums/openfoam/117893-problem-running-openfoam-2-2-x-parallel-centos-5-a.html#post496491]
 ** Related: [http://www.cfd-online.com/Forums/openfoam-solving/137059-unable-run-parallel-openfoam-2-2-centos.html]
 * [http://www.cfd-online.com/Forums/openfoam-installation/136477-inconsistency-detected-ld-so-2-3-0-ubuntu-14-04-a.html#post495126]
@@ -125,6 +129,8 @@ To connect to raw.github.com insecurely, use `--no-check-certificate'.</pre>
 ** [http://openfoamwiki.net/index.php/Contrib/wallHeatFlux]
 ** [http://www.cfd-online.com/Forums/openfoam-solving/66705-wallheatflux-bc-not-constant-after-restart.html]
 ** Latest code: [http://www.cfd-online.com/Forums/openfoam-post-processing/101972-wallheatflux-utility-incompressible-case-2.html#post498177]
+* [http://www.cfd-online.com/Forums/openfoam-meshing-blockmesh/114139-blockmesh-pipe-problem.html#post499574]
+** How to create pipes in blockMesh...
 
 
 ==== Threads and posts that I want to answer sometime in the somewhat-near future: ====
