@@ -222,4 +222,13 @@ Using the same strategy as in the second approach, but this time the write inter
     smoothSolver:  Solving for k, Initial residual = 0.00128525083497, Final residual = 0.000116051904429, No Iterations 3
     ExecutionTime = 512.2 s  ClockTime = 515 s
 
-* binary precision 12 - with "solverPerformance 0" in "$WM_PROJECT_DIR/etc/controlDict", i.e. no output to log file
+* binary precision 12 - with "solverPerformance 0" in "$WM_PROJECT_DIR/etc/controlDict", i.e. minimal output to log file
+
+    real  8m40.344s
+    user  50m31.585s
+    sys 1m6.040s
+
+    Time = 200
+
+    time step continuity errors : sum local = 1.40901405073e-05, global = 4.52796849262e-08, cumulative = 0.000644909830931
+    ExecutionTime = 516.92 s  ClockTime = 519 s
