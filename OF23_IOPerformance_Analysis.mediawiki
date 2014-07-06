@@ -377,7 +377,7 @@ Using the same strategy as in the second approach, but this time we have symboli
     smoothSolver:  Solving for k, Initial residual = 0.00128525083497, Final residual = 0.000116051904429, No Iterations 3
     ExecutionTime = 456.22 s  ClockTime = 459 s
     
-* ascii precision 6 - consecutive run after the previous ascii one
+* ascii precision 6 - consecutive run after the previous binary one
 
     Time = 200
 
@@ -389,6 +389,19 @@ Using the same strategy as in the second approach, but this time we have symboli
     smoothSolver:  Solving for omega, Initial residual = 8.32191e-05, Final residual = 6.09269e-06, No Iterations 3
     smoothSolver:  Solving for k, Initial residual = 0.00128525, Final residual = 0.000116052, No Iterations 3
     ExecutionTime = 472.36 s  ClockTime = 475 s
+    
+* ascii precision 6 - consecutive run after the previous ascii one, but with write interval at 1000, i.e. no writes
+    
+    Time = 200
+
+    smoothSolver:  Solving for Ux, Initial residual = 0.000296412, Final residual = 1.64279e-05, No Iterations 4
+    smoothSolver:  Solving for Uy, Initial residual = 0.00530348, Final residual = 0.000290571, No Iterations 4
+    smoothSolver:  Solving for Uz, Initial residual = 0.0058574, Final residual = 0.000322775, No Iterations 4
+    GAMG:  Solving for p, Initial residual = 0.0214552, Final residual = 8.91833e-05, No Iterations 4
+    time step continuity errors : sum local = 1.40901e-05, global = 4.52797e-08, cumulative = 0.00064491
+    smoothSolver:  Solving for omega, Initial residual = 8.32191e-05, Final residual = 6.09269e-06, No Iterations 3
+    smoothSolver:  Solving for k, Initial residual = 0.00128525, Final residual = 0.000116052, No Iterations 3
+    ExecutionTime = 466.91 s  ClockTime = 469 s
     
 '''Conclusion''': The excess time that the ascii version takes does not seem related to the file size.
 
