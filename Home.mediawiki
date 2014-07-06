@@ -19,16 +19,15 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * '''I won't be able to answer all of the questions from the list below before August 2014''' :(
 
 
-Ongoing: Nothing at the moment.
-
-
-TODO:
+Ongoing:
 * [http://www.cfd-online.com/Forums/openfoam/136983-binary-gives-significant-performance-advantage-mesh-solve.html#post496127]
 ** Need to test this myself as well...
 
+
+TODO:
+
 * [http://www.cfd-online.com/Forums/engrid/138046-engrid-damper-tutorial-error-create-prismatic-boundary-layer.html#post500032]
 ** Have to test this again: https://github.com/enGits/engrid/wiki/Complete-Mesh-for-a-damper-in-a-duct-%28starting-from-an-STL-geometry%29
-* []
 
 * [http://www.cfd-online.com/Forums/openfoam/117893-problem-running-openfoam-2-2-x-parallel-centos-5-a.html#post496491]
 ** Related: [http://www.cfd-online.com/Forums/openfoam-solving/137059-unable-run-parallel-openfoam-2-2-centos.html]
