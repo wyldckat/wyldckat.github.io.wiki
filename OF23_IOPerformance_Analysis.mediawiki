@@ -1,5 +1,10 @@
 Reason for this wiki page: [http://www.cfd-online.com/Forums/openfoam/136983-binary-gives-significant-performance-advantage-mesh-solve.html]
 
+Machine specs:
+* AMD 1055T 6 core
+* DDR2 800MHz
+* 2TB hard-drive
+
 = First approach =
 
 Using the tutorial "incompressible/simpleFoam/motorBike" from OF 2.3.x, changed to ascii and using 12 precision.
@@ -232,3 +237,15 @@ Using the same strategy as in the second approach, but this time the write inter
 
     time step continuity errors : sum local = 1.40901405073e-05, global = 4.52796849262e-08, cumulative = 0.000644909830931
     ExecutionTime = 516.92 s  ClockTime = 519 s
+
+
+'''Conclusion''': Omiting solver output does not affect performance.
+Using "time" to track the time it takes to run a script, that seemed to eat up a bit.
+
+
+= Fourth approach =
+
+Using the same strategy as in the second approach, but this time we have symbolic links that preemptively point to "/dev/null" for each time snapshot.
+
+    rm -rf processor*/[1-9]* && rm log.simpleFoam
+    time ./Allrun && tail -n 20 log.simpleFoam
