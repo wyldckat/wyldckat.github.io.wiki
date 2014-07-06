@@ -178,8 +178,11 @@ Note: ASCII precision 12 needs roughly 1.2 GB of disk space for the "processor*"
     du -sh processor*
 
 '''Conclusion''': Seems to be a disk/IO cache issue. Output to the log file might also be affecting the run time, even if it's only 190kB.
+It's also possible that a plugin in my Firefox might have stollen some CPU/disk resources during these runs...
 
 
 = Third approach =
 
 Using the same strategy as in the second approach, but this time the write interval is set to 400, so that it never writes the solution fields to disk.
+
+* ascii precision 12
