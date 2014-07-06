@@ -390,7 +390,6 @@ Using the same strategy as in the second approach, but this time we have symboli
     smoothSolver:  Solving for k, Initial residual = 0.00128525, Final residual = 0.000116052, No Iterations 3
     ExecutionTime = 472.36 s  ClockTime = 475 s
     
-'''Conclusion''': Something seems to clog up the system's performance after each run... it's possible that the disk cache
-mechanism gets bogged down after a few thousand files come and go from the disk in a short period of time.
+'''Conclusion''': The excess time that the ascii version takes does not seem related to the file size.
 
-The excess time that the ascii version takes seems to be related to requiring 2x as much disk space.
+Something seems to clog up the system's performance after each run... it's possible that the disk cache mechanism gets bogged down after a few thousand files come and go from the disk in a short period of time. The other possibility is that the problem is when the solver processes get pushed to the DDR2 single RAM module, which halves the performance on those accesses, which would explain it going from 450~75 to 520.
