@@ -22,10 +22,10 @@ By the way, if you want to know some of the neat tricks I write about on the for
 Ongoing:
 * [http://www.cfd-online.com/Forums/openfoam/136983-binary-gives-significant-performance-advantage-mesh-solve.html#post496127]
 ** Need to test this myself as well...
-** Using the tutorial "incompressible/simpleFoam/motorBike" from OF 2.3.x, changed to ASCII and using 12 precision.
+** Using the tutorial "incompressible/simpleFoam/motorBike" from OF 2.3.x, changed to ascii and using 12 precision.
 Commented out the "functions" entry and changed write interval to 1000, out of 500.
 Final iteration in "log.simpleFoam":
-*** ASCII
+*** ascii
     Time = 500
 
     smoothSolver:  Solving for Ux, Initial residual = 0.000466251003803, Final residual = 2.5796037839e-05, No Iterations 4
@@ -49,6 +49,30 @@ Final iteration in "log.simpleFoam":
     smoothSolver:  Solving for k, Initial residual = 0.00129088, Final residual = 0.000111512, No Iterations 3
     ExecutionTime = 1025.57 s  ClockTime = 1055 s
 
+** When using write interval of 10 for a 200 iteration run, using the same binary mesh:
+*** ascii
+    Time = 200
+
+    smoothSolver:  Solving for Ux, Initial residual = 0.000296412331393, Final residual = 1.64278682545e-05, No Iterations 4
+    smoothSolver:  Solving for Uy, Initial residual = 0.00530348268883, Final residual = 0.000290571332703, No Iterations 4
+    smoothSolver:  Solving for Uz, Initial residual = 0.00585740071176, Final residual = 0.000322775363806, No Iterations 4
+    GAMG:  Solving for p, Initial residual = 0.0214551663112, Final residual = 8.91832861065e-05, No Iterations 4
+    time step continuity errors : sum local = 1.40901405073e-05, global = 4.52796849262e-08, cumulative = 0.000644909830931
+    smoothSolver:  Solving for omega, Initial residual = 8.32190697675e-05, Final residual = 6.09268764894e-06, No Iterations 3
+    smoothSolver:  Solving for k, Initial residual = 0.00128525083497, Final residual = 0.000116051904429, No Iterations 3
+    ExecutionTime = 424.63 s  ClockTime = 437 s
+
+*** binary
+    Time = 200
+
+    smoothSolver:  Solving for Ux, Initial residual = 0.000296412, Final residual = 1.64279e-05, No Iterations 4
+    smoothSolver:  Solving for Uy, Initial residual = 0.00530348, Final residual = 0.000290571, No Iterations 4
+    smoothSolver:  Solving for Uz, Initial residual = 0.0058574, Final residual = 0.000322775, No Iterations 4
+    GAMG:  Solving for p, Initial residual = 0.0214552, Final residual = 8.91833e-05, No Iterations 4
+    time step continuity errors : sum local = 1.40901e-05, global = 4.52797e-08, cumulative = 0.00064491
+    smoothSolver:  Solving for omega, Initial residual = 8.32191e-05, Final residual = 6.09269e-06, No Iterations 3
+    smoothSolver:  Solving for k, Initial residual = 0.00128525, Final residual = 0.000116052, No Iterations 3
+    ExecutionTime = 455.32 s  ClockTime = 463 s
 
 
 TODO:
