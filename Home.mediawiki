@@ -98,6 +98,20 @@ Final iteration in "log.simpleFoam":
     smoothSolver:  Solving for k, Initial residual = 0.0012852508, Final residual = 0.0001160519, No Iterations 3
     ExecutionTime = 487.92 s  ClockTime = 502 s
 
+*** ascii precision 10
+    Time = 200
+
+    smoothSolver:  Solving for Ux, Initial residual = 0.0002964123314, Final residual = 1.642786825e-05, No Iterations 4
+    smoothSolver:  Solving for Uy, Initial residual = 0.005303482689, Final residual = 0.0002905713327, No Iterations 4
+    smoothSolver:  Solving for Uz, Initial residual = 0.005857400712, Final residual = 0.0003227753638, No Iterations 4
+    GAMG:  Solving for p, Initial residual = 0.02145516631, Final residual = 8.918328611e-05, No Iterations 4
+    time step continuity errors : sum local = 1.409014051e-05, global = 4.527968493e-08, cumulative = 0.0006449098309
+    smoothSolver:  Solving for omega, Initial residual = 8.321906977e-05, Final residual = 6.092687649e-06, No Iterations 3
+    smoothSolver:  Solving for k, Initial residual = 0.001285250835, Final residual = 0.0001160519044, No Iterations 3
+    ExecutionTime = 488.25 s  ClockTime = 500 s
+
+    
+    
 TODO:
 
 * [http://www.cfd-online.com/Forums/engrid/138046-engrid-damper-tutorial-error-create-prismatic-boundary-layer.html#post500032]
