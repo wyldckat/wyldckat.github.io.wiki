@@ -8,7 +8,7 @@ This case runs in parallel.
 Final iteration in "log.simpleFoam":
 * ascii
     Time = 500
-
+    
     smoothSolver:  Solving for Ux, Initial residual = 0.000466251003803, Final residual = 2.5796037839e-05, No Iterations 4
     smoothSolver:  Solving for Uy, Initial residual = 0.00951202893766, Final residual = 0.000533443325206, No Iterations 4
     smoothSolver:  Solving for Uz, Initial residual = 0.00957570141229, Final residual = 0.000543443859518, No Iterations 4
@@ -20,7 +20,7 @@ Final iteration in "log.simpleFoam":
 
 * binary
     Time = 500
-
+    
     smoothSolver:  Solving for Ux, Initial residual = 0.000320281, Final residual = 1.75648e-05, No Iterations 4
     smoothSolver:  Solving for Uy, Initial residual = 0.00603395, Final residual = 0.000336888, No Iterations 4
     smoothSolver:  Solving for Uz, Initial residual = 0.00664659, Final residual = 0.000372021, No Iterations 4
@@ -32,19 +32,18 @@ Final iteration in "log.simpleFoam":
 
 '''Conclusion''': Inconclusive.
 
-    
+
 = Second approach =
 
 Since no writing didn't seem to affect the timing, then tried using the same binary mesh, using write interval of 10 for a 200 iteration run.
-<bash>
-rm -rf processor*/[1-9]* && rm log.simpleFoam
-./Allrun && tail -n 20 log.simpleFoam
-</bash>
+
+    rm -rf processor*/[1-9]* && rm log.simpleFoam
+    ./Allrun && tail -n 20 log.simpleFoam
 
 
 * ascii precision 12
     Time = 200
-
+    
     smoothSolver:  Solving for Ux, Initial residual = 0.000296412331393, Final residual = 1.64278682545e-05, No Iterations 4
     smoothSolver:  Solving for Uy, Initial residual = 0.00530348268883, Final residual = 0.000290571332703, No Iterations 4
     smoothSolver:  Solving for Uz, Initial residual = 0.00585740071176, Final residual = 0.000322775363806, No Iterations 4
@@ -56,7 +55,7 @@ rm -rf processor*/[1-9]* && rm log.simpleFoam
 
 * binary precision 6
     Time = 200
-
+    
     smoothSolver:  Solving for Ux, Initial residual = 0.000296412, Final residual = 1.64279e-05, No Iterations 4
     smoothSolver:  Solving for Uy, Initial residual = 0.00530348, Final residual = 0.000290571, No Iterations 4
     smoothSolver:  Solving for Uz, Initial residual = 0.0058574, Final residual = 0.000322775, No Iterations 4
@@ -92,7 +91,7 @@ rm -rf processor*/[1-9]* && rm log.simpleFoam
 
 * ascii precision 10
     Time = 200
-
+    
     smoothSolver:  Solving for Ux, Initial residual = 0.0002964123314, Final residual = 1.642786825e-05, No Iterations 4
     smoothSolver:  Solving for Uy, Initial residual = 0.005303482689, Final residual = 0.0002905713327, No Iterations 4
     smoothSolver:  Solving for Uz, Initial residual = 0.005857400712, Final residual = 0.0003227753638, No Iterations 4
@@ -104,7 +103,7 @@ rm -rf processor*/[1-9]* && rm log.simpleFoam
 
 * ascii precision 12
     Time = 200
-
+    
     smoothSolver:  Solving for Ux, Initial residual = 0.000296412331393, Final residual = 1.64278682545e-05, No Iterations 4
     smoothSolver:  Solving for Uy, Initial residual = 0.00530348268883, Final residual = 0.000290571332703, No Iterations 4
     smoothSolver:  Solving for Uz, Initial residual = 0.00585740071176, Final residual = 0.000322775363806, No Iterations 4
@@ -116,7 +115,7 @@ rm -rf processor*/[1-9]* && rm log.simpleFoam
 
 * binary precision 12
     Time = 200
-
+    
     smoothSolver:  Solving for Ux, Initial residual = 0.000296412331393, Final residual = 1.64278682545e-05, No Iterations 4
     smoothSolver:  Solving for Uy, Initial residual = 0.00530348268883, Final residual = 0.000290571332703, No Iterations 4
     smoothSolver:  Solving for Uz, Initial residual = 0.00585740071176, Final residual = 0.000322775363806, No Iterations 4
@@ -128,7 +127,7 @@ rm -rf processor*/[1-9]* && rm log.simpleFoam
 
 * binary precision 6    
     Time = 200
-
+    
     smoothSolver:  Solving for Ux, Initial residual = 0.000296412, Final residual = 1.64279e-05, No Iterations 4
     smoothSolver:  Solving for Uy, Initial residual = 0.00530348, Final residual = 0.000290571, No Iterations 4
     smoothSolver:  Solving for Uz, Initial residual = 0.0058574, Final residual = 0.000322775, No Iterations 4
@@ -140,7 +139,7 @@ rm -rf processor*/[1-9]* && rm log.simpleFoam
     
 * ascii precision 12
     Time = 200
-
+    
     smoothSolver:  Solving for Ux, Initial residual = 0.000296412331393, Final residual = 1.64278682545e-05, No Iterations 4
     smoothSolver:  Solving for Uy, Initial residual = 0.00530348268883, Final residual = 0.000290571332703, No Iterations 4
     smoothSolver:  Solving for Uz, Initial residual = 0.00585740071176, Final residual = 0.000322775363806, No Iterations 4
@@ -152,7 +151,7 @@ rm -rf processor*/[1-9]* && rm log.simpleFoam
 
 * ascii precision 16
     Time = 200
-
+    
     smoothSolver:  Solving for Ux, Initial residual = 0.0002964123313928318, Final residual = 1.642786825448099e-05, No Iterations 4
     smoothSolver:  Solving for Uy, Initial residual = 0.005303482688829303, Final residual = 0.0002905713327031695, No Iterations 4
     smoothSolver:  Solving for Uz, Initial residual = 0.005857400711755268, Final residual = 0.0003227753638058325, No Iterations 4
@@ -162,7 +161,7 @@ rm -rf processor*/[1-9]* && rm log.simpleFoam
     smoothSolver:  Solving for k, Initial residual = 0.001285250834973667, Final residual = 0.0001160519044286107, No Iterations 3
     ExecutionTime = 498.47 s  ClockTime = 503 s
 
-    
-Notes: ASCII precision 12 needs roughly 1.2 GB of disk space for the "processor*" folders, while binary needs around 650MB.
+
+Note: ASCII precision 12 needs roughly 1.2 GB of disk space for the "processor*" folders, while binary needs around 650MB.
 
 '''Conclusion''': Seems to be a disk/IO cache issue. Output to the log file might also be affecting the run time, even if it's only 190kB.
