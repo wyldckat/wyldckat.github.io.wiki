@@ -22,6 +22,33 @@ By the way, if you want to know some of the neat tricks I write about on the for
 Ongoing:
 * [http://www.cfd-online.com/Forums/openfoam/136983-binary-gives-significant-performance-advantage-mesh-solve.html#post496127]
 ** Need to test this myself as well...
+** Using the tutorial "incompressible/simpleFoam/motorBike" from OF 2.3.x, changed to ASCII and using 12 precision.
+Commented out the "functions" entry and changed write interval to 1000, out of 500.
+Final iteration in "log.simpleFoam":
+*** ASCII
+    Time = 500
+
+    smoothSolver:  Solving for Ux, Initial residual = 0.000466251003803, Final residual = 2.5796037839e-05, No Iterations 4
+    smoothSolver:  Solving for Uy, Initial residual = 0.00951202893766, Final residual = 0.000533443325206, No Iterations 4
+    smoothSolver:  Solving for Uz, Initial residual = 0.00957570141229, Final residual = 0.000543443859518, No Iterations 4
+    GAMG:  Solving for p, Initial residual = 0.0282855308665, Final residual = 0.00013751222697, No Iterations 4
+    time step continuity errors : sum local = 2.18333802209e-05, global = 4.66760310592e-07, cumulative = -0.000588122806168
+    smoothSolver:  Solving for omega, Initial residual = 0.000119597612019, Final residual = 8.96118905641e-06, No Iterations 3
+    smoothSolver:  Solving for k, Initial residual = 0.00213864598918, Final residual = 0.000189348333041, No Iterations 3
+    ExecutionTime = 1020.96 s  ClockTime = 1043 s
+
+*** binary
+    Time = 500
+
+    smoothSolver:  Solving for Ux, Initial residual = 0.000320281, Final residual = 1.75648e-05, No Iterations 4
+    smoothSolver:  Solving for Uy, Initial residual = 0.00603395, Final residual = 0.000336888, No Iterations 4
+    smoothSolver:  Solving for Uz, Initial residual = 0.00664659, Final residual = 0.000372021, No Iterations 4
+    GAMG:  Solving for p, Initial residual = 0.0228133, Final residual = 9.24127e-05, No Iterations 4
+    time step continuity errors : sum local = 1.4661e-05, global = 1.70817e-07, cumulative = 0.000631401
+    smoothSolver:  Solving for omega, Initial residual = 8.83011e-05, Final residual = 6.38391e-06, No Iterations 3
+    smoothSolver:  Solving for k, Initial residual = 0.00129088, Final residual = 0.000111512, No Iterations 3
+    ExecutionTime = 1025.57 s  ClockTime = 1055 s
+
 
 
 TODO:
