@@ -9,8 +9,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 === Availability to answer questions on the CFD-Online forum ===
 
-'''Didn't manage to give many answers this weekend. Spent most of the time compiling this page:''' [[OF23_IOPerformance_Analysis]]
-'''Don't expect answers from me before the 12th of July.'''
+'''Don't expect answers from me before the 18th of July. Will try to answer a few today (13th of July).'''
 
 
 ==== Threads and posts I still want to answer to: ====
