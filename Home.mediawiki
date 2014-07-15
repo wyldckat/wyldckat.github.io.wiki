@@ -25,7 +25,8 @@ Ongoing: Nothing at the moment.
 TODO:
 
 * swak4Foam has been updated. Need to update the installation instructions.
-** In addition, need to add information on the situation that usually occurs when module load is used in clusters.
+** In addition, need to add information on the situation that usually occurs when module load is used in clusters:
+*** [http://www.cfd-online.com/Forums/openfoam-installation/130788-how-install-swak4foam-2-3-a.html#post501625]
 
 * [http://www.cfd-online.com/Forums/openfoam/136983-binary-gives-significant-performance-advantage-mesh-solve.html]
 ** Further testing needed.
@@ -39,6 +40,7 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-installation/136477-inconsistency-detected-ld-so-2-3-0-ubuntu-14-04-a.html#post495126]
 
 
+Note: Engrid 2.0 is already in development... best to focus on that instead...
 * [http://www.cfd-online.com/Forums/engrid/136120-engrid-1-4-installation-issue-fedora-20-vtk.html#post495049]
 * [http://www.cfd-online.com/Forums/engrid/137383-engrid-1-4-installation-problem-ubuntu-14-04-a.html]
 ** Need to update wiki regarding Ubuntu 14.04
@@ -72,6 +74,13 @@ TODO:
 * [http://www.openfoam.org/mantisbt/view.php?id=1323]
 * [http://www.cfd-online.com/Forums/openfoam-pre-processing/137804-set-zone-impose.html#post499646]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/138297-robin-boundary-condition-velocity.html#post499593]
+* [http://www.cfd-online.com/Forums/openfoam-programming-development/118282-problem-creating-new-wallfunction-2-2-a.html#post501562]
+* [http://www.cfd-online.com/Forums/paraview/115711-question-about-vtk-format-time-paraview.html#post501342]
+* [http://www.cfd-online.com/Forums/openfoam-paraview/85650-mirror-data-paraview.html#post501314]
+* [http://www.cfd-online.com/Forums/paraview/105105-using-offscreen-rendering.html]
+* [http://www.cfd-online.com/Forums/openfoam-paraview/118731-python-script-export-animation-images.html#post500988]
+* [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/120570-how-define-right-point-locationinmesh.html#post500663]
+* [http://www.cfd-online.com/Forums/openfoam/126792-error-during-reconstructing-lagarangian-fields.html#post500607]
 
 
 Mental notes regarding installation instructions for ''several stuff'':
