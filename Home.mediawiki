@@ -9,7 +9,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 === Availability to answer questions on the CFD-Online forum ===
 
-'''Don't expect answers from me before the 18th of July. Will try to answer a few today (13th of July).'''
+'''Don't expect answers from me before the 18th of July.'''
 
 
 ==== Threads and posts I still want to answer to: ====
@@ -23,6 +23,9 @@ Ongoing: Nothing at the moment.
 
 
 TODO:
+
+* swak4Foam has been updated. Need to update the installation instructions.
+** In addition, need to add information on the situation that usually occurs when module load is used in clusters.
 
 * [http://www.cfd-online.com/Forums/openfoam/136983-binary-gives-significant-performance-advantage-mesh-solve.html]
 ** Further testing needed.
