@@ -99,6 +99,7 @@ Mental notes regarding installation instructions for ''several stuff'':
 ** Write instructions for 1.6-ext on openSUSE 12.3 or 13.1?
 * [http://www.cfd-online.com/Forums/openfoam-installation/135658-openfoam-2-3-0-installation-rhel-5-a.html#post496272]
 ** Need to add somewhere on the wiki the information about unsetting CMAKE_ROOT...
+* Dakota on Ubuntu: [http://www.cfd-online.com/Forums/openfoam-programming-development/72558-dakota-openfoam.html#post501765]
 
 
 ==== Wiki related TODO's ====
@@ -106,6 +107,9 @@ Mental notes regarding installation instructions for ''several stuff'':
 * Change the instructions on the wiki, regarding the building and installation of ParaView, before OpenFOAM is built.
 ** Ubuntu is already done, still have the others...
 ** Need to create a wiki page that explains how to clean up after the build is complete, so that the user can save space.
+
+* [http://www.openfoam.org/mantisbt/view.php?id=1350]
+** Needs to be added to the other addendum page...
 
 * [http://openfoamwiki.net/index.php/Tecplot]
 ** Needs updating
