@@ -83,6 +83,7 @@ Note: Engrid 2.0 is already in development... best to focus on that instead...
 * [http://www.cfd-online.com/Forums/openfoam/126792-error-during-reconstructing-lagarangian-fields.html#post500607]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/129966-regarding-modified-drag-force-formulation-application-dense-flows.html#post500517]
 * [http://www.cfd-online.com/Forums/openfoam/89644-foam-error-printstack-3.html#post500546]
+* [http://www.cfd-online.com/Forums/openfoam-paraview/78129-update-data-paraview.html#post502042]
 
 
 Mental notes regarding installation instructions for ''several stuff'':
