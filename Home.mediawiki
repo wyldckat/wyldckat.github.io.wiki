@@ -24,6 +24,9 @@ Ongoing: Nothing at the moment.
 
 TODO:
 
+* [http://www.cfd-online.com/Forums/openfoam-installation/139300-how-can-i-install-paraview-foam-extend-3-1-a.html]
+** [http://www.cfd-online.com/Forums/openfoam-solving/139287-how-run-tutorial-case-foam-extend-extend-bazaar.html#post502719]
+
 * swak4Foam has been updated. Need to update the installation instructions.
 ** In addition, need to add information on the situation that usually occurs when module load is used in clusters:
 *** [http://www.cfd-online.com/Forums/openfoam-installation/130788-how-install-swak4foam-2-3-a.html#post501625]
@@ -89,6 +92,7 @@ Note: Engrid 2.0 is already in development... best to focus on that instead...
 * [http://www.cfd-online.com/Forums/openfoam-paraview/78129-update-data-paraview.html#post502042]
 * [http://www.cfd-online.com/Forums/openfoam/122165-parallel-run-slower-than-serial-run-pimplefoam.html]
 * [http://www.cfd-online.com/Forums/openfoam/134605-particle-collision-model-mppicfoam.html]
+* [http://www.cfd-online.com/Forums/openfoam-installation/86225-openfoam-1-5-ubuntu-10-04-a.html]
 
 
 Mental notes regarding installation instructions for ''several stuff'':
