@@ -32,6 +32,9 @@ TODO:
 ** Further testing needed.
 ** Testing currently being logged here: [[OF23_IOPerformance_Analysis]]
 
+* Need to update the getGcc script to use the GNU mirror server instead:
+** [http://www.cfd-online.com/Forums/openfoam-installation/134184-openfoam-2-3-0-centos-6-5-a.html#post503249]
+
 * [http://www.cfd-online.com/Forums/engrid/138046-engrid-damper-tutorial-error-create-prismatic-boundary-layer.html#post500032]
 ** Have to test this again: https://github.com/enGits/engrid/wiki/Complete-Mesh-for-a-damper-in-a-duct-%28starting-from-an-STL-geometry%29
 
