@@ -91,6 +91,7 @@ Note: Engrid 2.0 is already in development... best to focus on that instead...
 * [http://www.cfd-online.com/Forums/openfoam/134605-particle-collision-model-mppicfoam.html]
 * [http://www.cfd-online.com/Forums/openfoam-installation/86225-openfoam-1-5-ubuntu-10-04-a.html]
 * [http://www.cfd-online.com/Forums/openfoam/139371-foam-extend_3-1-decompose-pyfoam-warning.html]
+* [http://www.cfd-online.com/Forums/openfoam-meshing-technical/136608-blockmesh-adds-wrong-defaultfaces.html#post495022]
 
 
 Mental notes regarding installation instructions for ''several stuff'':
