@@ -93,6 +93,8 @@ Note: Engrid 2.0 is already in development... best to focus on that instead...
 * [http://www.cfd-online.com/Forums/openfoam/139371-foam-extend_3-1-decompose-pyfoam-warning.html]
 * [http://www.cfd-online.com/Forums/openfoam-meshing-technical/136608-blockmesh-adds-wrong-defaultfaces.html#post495022]
 * [http://www.cfd-online.com/Forums/openfoam/139719-bug-turboperformance-2-3-x.html#post503685]
+* [http://www.cfd-online.com/Forums/openfoam-solving/139353-cyclicacmi-gives-courant-number-nan.html#post502703]
+* [http://www.cfd-online.com/Forums/openfoam/139356-acmi-patch.html#post502711]
 
 
 Mental notes regarding installation instructions for ''several stuff'':
