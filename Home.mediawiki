@@ -95,6 +95,13 @@ Note: Engrid 2.0 is already in development... best to focus on that instead...
 * [http://www.cfd-online.com/Forums/openfoam/139719-bug-turboperformance-2-3-x.html#post503685]
 * [http://www.cfd-online.com/Forums/openfoam-solving/139353-cyclicacmi-gives-courant-number-nan.html#post502703]
 * [http://www.cfd-online.com/Forums/openfoam/139356-acmi-patch.html#post502711]
+* [http://www.cfd-online.com/Forums/openfoam-paraview/139578-could-not-open-file-vtk-paraview.html]
+* [http://www.cfd-online.com/Forums/openfoam-programming-development/64545-how-can-write-field-openfoam-2.html#post503919]
+* [http://www.cfd-online.com/Forums/openfoam-post-processing/118267-pressuretools-postprocessing-function-objects-2-2-0-a.html#post503851]
+* [http://www.cfd-online.com/Forums/openfoam/104279-io-error-while-using-potentialfoam.html#post503780]
+* [http://www.cfd-online.com/Forums/openfoam-installation/86225-openfoam-1-5-ubuntu-10-04-a.html#post503726]
+* [http://www.cfd-online.com/Forums/openfoam-solving/134568-foam-fatal-io-error-cannot-find-file-2.html#post503589]
+* [http://www.cfd-online.com/Forums/openfoam/122165-parallel-run-slower-than-serial-run-pimplefoam.html#post503481]
 
 
 Mental notes regarding installation instructions for ''several stuff'':
