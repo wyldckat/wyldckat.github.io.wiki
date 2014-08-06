@@ -16,7 +16,6 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 '''Notes''':
 * Feel free to check these links and to answer to them yourself!
-* '''I won't be able to answer all of the questions from the list below before August 2014''' :(
 
 
 Ongoing: Nothing at the moment.
@@ -31,6 +30,7 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam/136983-binary-gives-significant-performance-advantage-mesh-solve.html]
 ** Further testing needed.
 ** Testing currently being logged here: [[OF23_IOPerformance_Analysis]]
+** Need a more stable machine to test this, because mine has a non-uniform RAM distribution.
 
 * Need to update the getGcc script to use the GNU mirror server instead:
 ** [http://www.cfd-online.com/Forums/openfoam-installation/134184-openfoam-2-3-0-centos-6-5-a.html#post503249]
