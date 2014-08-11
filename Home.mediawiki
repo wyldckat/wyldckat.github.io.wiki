@@ -18,15 +18,13 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * Feel free to check these links and to answer to them yourself!
 
 
-Ongoing: Began hacking and slashing away at problems at 15h15 (Western European Time), on the 11th of August 2014.
+Ongoing: Nothing at the moment.
 
-* Need to update the getGcc script to use the GNU mirror server instead:
-** [http://www.cfd-online.com/Forums/openfoam-installation/134184-openfoam-2-3-0-centos-6-5-a.html#post503249]
-
-* [http://www.cfd-online.com/Forums/openfoam-installation/86225-openfoam-1-5-ubuntu-10-04-a.html]
 
 
 TODO - Installation related threads:
+
+* [http://www.cfd-online.com/Forums/openfoam-installation/86225-openfoam-1-5-ubuntu-10-04-a.html]
 
 * Need to add to the FAQ about usual building problems, such as:
 ** The "triad" issue, which is related to a problem with older GCC versions.
