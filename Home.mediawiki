@@ -21,9 +21,11 @@ By the way, if you want to know some of the neat tricks I write about on the for
 Ongoing: Began hacking and slashing away at problems at 15h15 (Western European Time), on the 11th of August 2014.
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/137496-source-fe3-bashrc-parallel-run.html#post504520]
+** Currently building FE 3.1...
 * [http://www.cfd-online.com/Forums/openfoam/117893-problem-running-openfoam-2-2-x-parallel-centos-5-a.html#post496491]
 ** Related: [http://www.cfd-online.com/Forums/openfoam-solving/137059-unable-run-parallel-openfoam-2-2-centos.html]
 * [http://www.cfd-online.com/Forums/openfoam-installation/136477-inconsistency-detected-ld-so-2-3-0-ubuntu-14-04-a.html#post495126]
+** Still need to think what could be done here...
 
 
 TODO - Installation related threads:
