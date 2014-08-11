@@ -22,9 +22,6 @@ Ongoing: Began hacking and slashing away at problems at 15h15 (Western European 
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/135658-openfoam-2-3-0-installation-rhel-5-a-2.html#post505440]
 
-* [http://www.cfd-online.com/Forums/openfoam-installation/137496-source-fe3-bashrc-parallel-run.html#post504520]
-** Currently building FE 3.1...
-
 * Need to update the getGcc script to use the GNU mirror server instead:
 ** [http://www.cfd-online.com/Forums/openfoam-installation/134184-openfoam-2-3-0-centos-6-5-a.html#post503249]
 
