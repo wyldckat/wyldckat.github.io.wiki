@@ -39,6 +39,7 @@ TODO:
 ** Have to test this again: https://github.com/enGits/engrid/wiki/Complete-Mesh-for-a-damper-in-a-duct-%28starting-from-an-STL-geometry%29
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/135658-openfoam-2-3-0-installation-rhel-5-a-2.html#post505181]
+* [http://www.cfd-online.com/Forums/openfoam-installation/137496-source-fe3-bashrc-parallel-run.html#post504520]
 * [http://www.cfd-online.com/Forums/openfoam/117893-problem-running-openfoam-2-2-x-parallel-centos-5-a.html#post496491]
 ** Related: [http://www.cfd-online.com/Forums/openfoam-solving/137059-unable-run-parallel-openfoam-2-2-centos.html]
 * [http://www.cfd-online.com/Forums/openfoam-installation/136477-inconsistency-detected-ld-so-2-3-0-ubuntu-14-04-a.html#post495126]
@@ -100,11 +101,12 @@ Note: Engrid 2.0 is already in development... best to focus on that instead...
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/64545-how-can-write-field-openfoam-2.html#post503919]
 * [http://www.cfd-online.com/Forums/openfoam-post-processing/118267-pressuretools-postprocessing-function-objects-2-2-0-a.html#post503851]
 * [http://www.cfd-online.com/Forums/openfoam/104279-io-error-while-using-potentialfoam.html#post503780]
-* [http://www.cfd-online.com/Forums/openfoam-installation/86225-openfoam-1-5-ubuntu-10-04-a.html#post503726]
 * [http://www.cfd-online.com/Forums/openfoam-solving/134568-foam-fatal-io-error-cannot-find-file-2.html#post503589]
 * [http://www.cfd-online.com/Forums/openfoam/122165-parallel-run-slower-than-serial-run-pimplefoam.html#post503481]
 * [http://www.cfd-online.com/Forums/openfoam-solving/83322-combustion-modelling-openfoam-difficulties.html#post504884]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/117815-paraview-slice-type-cylinder-2.html#post504826]
+* [http://www.cfd-online.com/Forums/paraview/139451-error-while-reading-vtk-files-paraview.html#post504537]
+* [http://www.cfd-online.com/Forums/openfoam-programming-development/74499-wmake-compiling-new-solver.html#post504527]
 
 Mental notes regarding installation instructions for ''several stuff'':
 * [http://www.cfd-online.com/Forums/openfoam-installation/127815-foam-extend-3-0-installation.html#post483525]
