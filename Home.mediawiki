@@ -38,6 +38,8 @@ TODO - Installation related threads:
 cp: cannot stat `../bin/d[agm]*': No such file or directory
 make: [install] Error 1 (ignored)
 </bash>
+** [http://www.cfd-online.com/Forums/openfoam-installation/135658-openfoam-2-3-0-installation-rhel-5-a.html#post496272]
+*** Need to add somewhere on the wiki the information about unsetting CMAKE_ROOT...
 
 * swak4Foam has been updated. Need to update the installation instructions.
 ** In addition, need to add information on the situation that usually occurs when module load is used in clusters:
@@ -50,30 +52,6 @@ make: [install] Error 1 (ignored)
 
 
 TODO:
-
-
-* [http://www.cfd-online.com/Forums/openfoam/136983-binary-gives-significant-performance-advantage-mesh-solve.html]
-** Further testing needed.
-** Testing currently being logged here: [[OF23_IOPerformance_Analysis]]
-** Need a more stable machine to test this, because mine has a non-uniform RAM distribution.
-
-
-* [http://www.cfd-online.com/Forums/engrid/138046-engrid-damper-tutorial-error-create-prismatic-boundary-layer.html#post500032]
-** Have to test this again: https://github.com/enGits/engrid/wiki/Complete-Mesh-for-a-damper-in-a-duct-%28starting-from-an-STL-geometry%29
-
-
-
-
-Note: Engrid 2.0 is already in development... best to focus on that instead...
-* [http://www.cfd-online.com/Forums/engrid/136120-engrid-1-4-installation-issue-fedora-20-vtk.html#post495049]
-* [http://www.cfd-online.com/Forums/engrid/137383-engrid-1-4-installation-problem-ubuntu-14-04-a.html]
-** Need to update wiki regarding Ubuntu 14.04
-* [http://www.cfd-online.com/Forums/engrid/130530-engrid-1-4-installation-problem.html#post489750]
-** Need to update the instructions on the enGrid wiki.
-** There are still some issues... [http://www.cfd-online.com/Forums/engrid/130530-engrid-1-4-installation-problem.html#post489811]
-** [http://www.cfd-online.com/Forums/engrid/136120-engrid-1-4-installation-issue-fedora-20-vtk.html]
-*** [http://www.cfd-online.com/Forums/openfoam-meshing-open/135798-meshing-cheap-idiots-opensource-windows-os.html]
-
 
 * [http://www.cfd-online.com/Forums/openfoam-meshing-other/120886-plot3dtofoam-beginner.html#post494717]
 * [http://www.cfd-online.com/Forums/openfoam-solving/135630-unable-run-case-openfoam-1-6-ext-works-openfoam-2-3-0-a.html#post493271]
@@ -136,9 +114,23 @@ Mental notes regarding installation instructions for ''several stuff'':
 ** Have to compare issue with this one: [http://www.cfd-online.com/Forums/openfoam-installation/135658-openfoam-2-3-0-installation-rhel-5-a.html#post495262]
 * [http://www.cfd-online.com/Forums/openfoam-installation/130920-openfoam-1-6-ext-installation-problem.html#post478890]
 ** Write instructions for 1.6-ext on openSUSE 12.3 or 13.1?
-* [http://www.cfd-online.com/Forums/openfoam-installation/135658-openfoam-2-3-0-installation-rhel-5-a.html#post496272]
-** Need to add somewhere on the wiki the information about unsetting CMAKE_ROOT...
 * Dakota on Ubuntu: [http://www.cfd-online.com/Forums/openfoam-programming-development/72558-dakota-openfoam.html#post501765]
+
+
+enGrid:
+* [http://www.cfd-online.com/Forums/engrid/138046-engrid-damper-tutorial-error-create-prismatic-boundary-layer.html#post500032]
+** Have to test this again: https://github.com/enGits/engrid/wiki/Complete-Mesh-for-a-damper-in-a-duct-%28starting-from-an-STL-geometry%29
+
+* Note: Engrid 2.0 is already in development... best to focus on that instead...
+* [http://www.cfd-online.com/Forums/engrid/136120-engrid-1-4-installation-issue-fedora-20-vtk.html#post495049]
+* [http://www.cfd-online.com/Forums/engrid/137383-engrid-1-4-installation-problem-ubuntu-14-04-a.html]
+** Need to update wiki regarding Ubuntu 14.04
+* [http://www.cfd-online.com/Forums/engrid/130530-engrid-1-4-installation-problem.html#post489750]
+** Need to update the instructions on the enGrid wiki.
+** There are still some issues... [http://www.cfd-online.com/Forums/engrid/130530-engrid-1-4-installation-problem.html#post489811]
+** [http://www.cfd-online.com/Forums/engrid/136120-engrid-1-4-installation-issue-fedora-20-vtk.html]
+*** [http://www.cfd-online.com/Forums/openfoam-meshing-open/135798-meshing-cheap-idiots-opensource-windows-os.html]
+
 
 
 ==== Wiki related TODO's ====
@@ -193,6 +185,11 @@ To connect to raw.github.com insecurely, use `--no-check-certificate'.</pre>
 
 
 ==== Threads and posts that I want to answer sometime in the somewhat-near future: ====
+
+* [http://www.cfd-online.com/Forums/openfoam/136983-binary-gives-significant-performance-advantage-mesh-solve.html]
+** Further testing needed.
+** Testing currently being logged here: [[OF23_IOPerformance_Analysis]]
+** Need a more stable machine to test this, because mine has a non-uniform RAM distribution.
 
 # [http://www.cfd-online.com/Forums/engrid/127481-core-dump-engrid-machine-limitation.html#post467656]
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/126102-get-values-scalar-matrix.html#post468096]
