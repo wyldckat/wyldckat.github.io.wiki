@@ -18,13 +18,13 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * Feel free to check these links and to answer to them yourself!
 
 
-Ongoing: Nothing at the moment.
+Ongoing:
 
+* [http://www.cfd-online.com/Forums/openfoam-installation/86225-openfoam-1-5-ubuntu-10-04-a.html]
 
 
 TODO - Installation related threads:
 
-* [http://www.cfd-online.com/Forums/openfoam-installation/86225-openfoam-1-5-ubuntu-10-04-a.html]
 
 * Need to add to the FAQ about usual building problems, such as:
 ** The "triad" issue, which is related to a problem with older GCC versions.
