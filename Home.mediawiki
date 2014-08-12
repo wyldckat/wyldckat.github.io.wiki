@@ -97,6 +97,8 @@ TODO:
 * [http://www.cfd-online.com/Forums/paraview/139451-error-while-reading-vtk-files-paraview.html#post504537]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/74499-wmake-compiling-new-solver.html#post504527]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/140131-how-modify-momentum-eqn-way-all-du-dx-0-a.html]
+* [http://www.cfd-online.com/Forums/openfoam/92039-snappyhexmesh-refinement-ncellsbetweenlevels.html]
+
 
 Mental notes regarding installation instructions for ''several stuff'':
 * [http://www.cfd-online.com/Forums/openfoam-installation/127815-foam-extend-3-0-installation.html#post483525]
