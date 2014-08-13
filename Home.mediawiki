@@ -18,9 +18,11 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * Feel free to check these links and to answer to them yourself!
 
 
-Ongoing:
+Ongoing: Nothing at this exact moment, but the following is next on the list:
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/86225-openfoam-1-5-ubuntu-10-04-a.html]
+** [http://openfoamwiki.net/index.php/Installation/Linux/OpenFOAM-1.5/Ubuntu#Ubuntu_12.04]
+** Having problems with building a few things...
 
 
 TODO - Installation related threads:
