@@ -141,9 +141,6 @@ enGrid:
 ** Need to deprecate better these somewhat outdated pages...
 ** And to improve the instructions on the main page, as they're not very easy to follow...
 
-* To add to the FAQ page: [http://openfoamwiki.net/index.php/FAQ/Installation_and_Running]
-** About readline: <pre>$HOME/OpenFOAM/OpenFOAM-2.3.0/applications/utilities/mesh/manipulation/setSet/Allwmake NO_READLINE</pre>
-
 * Page dedicated to detail several possibilities for residual plotting
 ** http://www.cfd-online.com/Forums/openfoam-solving/64146-tutorial-how-plot-residuals-5.html#post495916
 
