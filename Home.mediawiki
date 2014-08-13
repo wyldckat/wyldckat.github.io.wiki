@@ -28,16 +28,6 @@ Ongoing:
 TODO - Installation related threads:
 
 
-* Need to add to the FAQ about usual building problems, such as:
-** The "triad" issue, which is related to a problem with older GCC versions.
-** The fake problem:
-<bash>
-cp: cannot stat `../bin/d[agm]*': No such file or directory
-make: [install] Error 1 (ignored)
-</bash>
-** [http://www.cfd-online.com/Forums/openfoam-installation/135658-openfoam-2-3-0-installation-rhel-5-a.html#post496272]
-*** Need to add somewhere on the wiki the information about unsetting CMAKE_ROOT...
-
 * swak4Foam has been updated. Need to update the installation instructions.
 ** In addition, need to add information on the situation that usually occurs when module load is used in clusters:
 *** [http://www.cfd-online.com/Forums/openfoam-installation/130788-how-install-swak4foam-2-3-a.html#post501625]
