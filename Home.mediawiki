@@ -18,9 +18,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * Please feel free to check these links and to answer to them yourself!
 
 
-Ongoing:
-
-* [http://www.cfd-online.com/Forums/openfoam/139956-applying-schaeffer-frictional-stress.html#post506029]
+Ongoing: Nothing at the moment.
 
 
 TODO - Installation related threads:
