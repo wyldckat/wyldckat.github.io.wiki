@@ -18,7 +18,9 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * Feel free to check these links and to answer to them yourself!
 
 
-Ongoing: Nothing at the moment.
+Ongoing:
+
+* [http://www.openfoam.org/mantisbt/view.php?id=1222]
 
 
 TODO - Installation related threads:
