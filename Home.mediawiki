@@ -20,7 +20,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 Ongoing:
 
-
+* [http://www.cfd-online.com/Forums/openfoam-pre-processing/140247-floatingobject-initial-angle.html#post506024]
 
 TODO - Installation related threads:
 
