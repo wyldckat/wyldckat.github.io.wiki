@@ -22,6 +22,8 @@ Ongoing:
 
 * [http://www.openfoam.org/mantisbt/view.php?id=1222]
 
+Interesting note: There is an empty file located at "applications/utilities/postProcessing/graphics/PV4Readers/PV4blockMeshReader/vtkPV4blockMesh/" named "vtkDataArrayTemplateImplicit.txx".
+
 
 TODO - Installation related threads:
 
