@@ -31,7 +31,6 @@ TODO - Installation related threads:
 
 TODO:
 
-* [http://www.openfoam.org/mantisbt/view.php?id=1323]
 * [http://www.cfd-online.com/Forums/openfoam-pre-processing/137804-set-zone-impose.html#post499646]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/138297-robin-boundary-condition-velocity.html#post499593]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/118282-problem-creating-new-wallfunction-2-2-a.html#post501562]
