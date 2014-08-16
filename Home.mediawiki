@@ -20,8 +20,6 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 Ongoing:
 
-* [http://www.cfd-online.com/Forums/openfoam-solving/135540-velocity-differences-before-after-running.html]
-** Had asked in the verification/validation forum...
 
 TODO - Installation related threads:
 
