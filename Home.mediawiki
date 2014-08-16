@@ -20,6 +20,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 Ongoing: Triaging threads from the TODO list.
 
+* [http://www.cfd-online.com/Forums/openfoam-post-processing/118267-pressuretools-postprocessing-function-objects-2-2-0-a.html#post503851]
 
 TODO - Installation related threads:
 
@@ -39,9 +40,6 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-paraview/78129-update-data-paraview.html#post502042]
 * [http://www.cfd-online.com/Forums/openfoam/134605-particle-collision-model-mppicfoam.html]
 
-* [http://www.cfd-online.com/Forums/openfoam-paraview/139578-could-not-open-file-vtk-paraview.html]
-* [http://www.cfd-online.com/Forums/openfoam-programming-development/64545-how-can-write-field-openfoam-2.html#post503919]
-* [http://www.cfd-online.com/Forums/openfoam-post-processing/118267-pressuretools-postprocessing-function-objects-2-2-0-a.html#post503851]
 * [http://www.cfd-online.com/Forums/openfoam/104279-io-error-while-using-potentialfoam.html#post503780]
 * [http://www.cfd-online.com/Forums/openfoam-solving/134568-foam-fatal-io-error-cannot-find-file-2.html#post503589]
 * [http://www.cfd-online.com/Forums/openfoam-solving/83322-combustion-modelling-openfoam-difficulties.html#post504884]
