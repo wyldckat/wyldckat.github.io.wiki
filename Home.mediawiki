@@ -18,7 +18,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * Please feel free to check these links and to answer to them yourself!
 
 
-Ongoing:
+Ongoing: Triaging threads from the TODO list.
 
 
 TODO - Installation related threads:
@@ -31,9 +31,6 @@ TODO - Installation related threads:
 
 TODO:
 
-* [http://www.cfd-online.com/Forums/openfoam-post-processing/116103-how-calculate-water-height-water-surface-elevation-interfoam.html#post499072]
-* [http://www.cfd-online.com/Forums/openfoam-bugs/75110-particles-not-hitting-wall.html#post499096]
-** Requires creating a 3D case with a geometry and mesh that can lead to frozen particles...
 * [http://www.cfd-online.com/Forums/openfoam-solving/137734-unable-reproduce-critical-value-rayleigh-benard-convection.html]
 * [http://www.cfd-online.com/Forums/openfoam-solving/138064-simulating-creeping-stokes-flow-openfoam.html]
 * [http://www.openfoam.org/mantisbt/view.php?id=1310]
@@ -169,8 +166,10 @@ enGrid:
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/121114-foamtocgns-cgnstofoam-openfoam-2-1-1-a.html#post476157]
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/125447-fieldaverage-not-averaging.html#post481319]
 #* Requires creating a test case.
-* [http://www.cfd-online.com/Forums/openfoam-paraview/131586-particle-tracking-particle-pathlines-paraview.html#post482828]
-** [http://www.cfd-online.com/Forums/openfoam-paraview/82036-do-particle-tracking-paraview-2.html#post483718]
+# [http://www.cfd-online.com/Forums/openfoam-paraview/131586-particle-tracking-particle-pathlines-paraview.html#post482828]
+#* [http://www.cfd-online.com/Forums/openfoam-paraview/82036-do-particle-tracking-paraview-2.html#post483718]
+# [http://www.cfd-online.com/Forums/openfoam-bugs/75110-particles-not-hitting-wall.html#post499096]
+#* Requires creating a 3D case with a geometry and mesh that can lead to frozen particles...
 
 
 ==== Threads and posts that I won't be able to answer any time soon: ====
