@@ -40,7 +40,6 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam/134605-particle-collision-model-mppicfoam.html]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/140504-modify-reactingfoam-order-make-steady-state-solver.html]
 
-* [http://www.cfd-online.com/Forums/openfoam-paraview/117815-paraview-slice-type-cylinder-2.html#post504826]
 * [http://www.cfd-online.com/Forums/paraview/139451-error-while-reading-vtk-files-paraview.html#post504537]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/74499-wmake-compiling-new-solver.html#post504527]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/140131-how-modify-momentum-eqn-way-all-du-dx-0-a.html]
