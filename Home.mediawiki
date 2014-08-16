@@ -39,9 +39,8 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-paraview/78129-update-data-paraview.html#post502042]
 * [http://www.cfd-online.com/Forums/openfoam/134605-particle-collision-model-mppicfoam.html]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/140504-modify-reactingfoam-order-make-steady-state-solver.html]
-
-* [http://www.cfd-online.com/Forums/paraview/139451-error-while-reading-vtk-files-paraview.html#post504537]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/74499-wmake-compiling-new-solver.html#post504527]
+
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/140131-how-modify-momentum-eqn-way-all-du-dx-0-a.html]
 * [http://www.cfd-online.com/Forums/openfoam/92039-snappyhexmesh-refinement-ncellsbetweenlevels.html]
 * [http://www.cfd-online.com/Forums/openfoam/139821-turbulent-kinetic-energy-budget-terms-openfoam.html]
