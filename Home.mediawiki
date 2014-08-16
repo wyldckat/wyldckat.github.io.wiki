@@ -31,8 +31,6 @@ TODO - Installation related threads:
 
 TODO:
 
-* [http://www.cfd-online.com/Forums/openfoam-programming-development/88937-lowerptr_-upperptr_-unallocated.html#post494951]
-** Need to assess if it's still a bug in the official version
 * [http://www.cfd-online.com/Forums/openfoam-post-processing/136535-openfoam-files-into-csv-format.html]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/136913-writing-boundary-information-using-u-write.html#post496099]
 * [http://www.cfd-online.com/Forums/openfoam/137130-try-creat-splash-patchinteractionmodel.html]
