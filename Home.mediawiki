@@ -34,13 +34,11 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-pre-processing/137804-set-zone-impose.html#post499646]
 * [http://www.cfd-online.com/Forums/paraview/105105-using-offscreen-rendering.html]
 * [http://www.cfd-online.com/Forums/openfoam/126792-error-during-reconstructing-lagarangian-fields.html#post500607]
-
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/129966-regarding-modified-drag-force-formulation-application-dense-flows.html#post500517]
-* [http://www.cfd-online.com/Forums/openfoam/89644-foam-error-printstack-3.html#post500546]
+* [http://www.cfd-online.com/Forums/openfoam-solving/138378-failed-simulate-wind-turbine-wingmotion-tutorial-pimpledymfoam.html]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/78129-update-data-paraview.html#post502042]
-* [http://www.cfd-online.com/Forums/openfoam/122165-parallel-run-slower-than-serial-run-pimplefoam.html]
 * [http://www.cfd-online.com/Forums/openfoam/134605-particle-collision-model-mppicfoam.html]
-* [http://www.cfd-online.com/Forums/openfoam/139371-foam-extend_3-1-decompose-pyfoam-warning.html]
+
 * [http://www.cfd-online.com/Forums/openfoam-meshing-technical/136608-blockmesh-adds-wrong-defaultfaces.html#post495022]
 * [http://www.cfd-online.com/Forums/openfoam/139719-bug-turboperformance-2-3-x.html#post503685]
 * [http://www.cfd-online.com/Forums/openfoam-solving/139353-cyclicacmi-gives-courant-number-nan.html#post502703]
@@ -50,7 +48,6 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-post-processing/118267-pressuretools-postprocessing-function-objects-2-2-0-a.html#post503851]
 * [http://www.cfd-online.com/Forums/openfoam/104279-io-error-while-using-potentialfoam.html#post503780]
 * [http://www.cfd-online.com/Forums/openfoam-solving/134568-foam-fatal-io-error-cannot-find-file-2.html#post503589]
-* [http://www.cfd-online.com/Forums/openfoam/122165-parallel-run-slower-than-serial-run-pimplefoam.html#post503481]
 * [http://www.cfd-online.com/Forums/openfoam-solving/83322-combustion-modelling-openfoam-difficulties.html#post504884]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/117815-paraview-slice-type-cylinder-2.html#post504826]
 * [http://www.cfd-online.com/Forums/paraview/139451-error-while-reading-vtk-files-paraview.html#post504537]
