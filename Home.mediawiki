@@ -31,8 +31,6 @@ TODO - Installation related threads:
 
 TODO:
 
-* [http://www.cfd-online.com/Forums/openfoam-solving/138064-simulating-creeping-stokes-flow-openfoam.html]
-* [http://www.openfoam.org/mantisbt/view.php?id=1310]
 * [http://www.openfoam.org/mantisbt/view.php?id=1323]
 * [http://www.cfd-online.com/Forums/openfoam-pre-processing/137804-set-zone-impose.html#post499646]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/138297-robin-boundary-condition-velocity.html#post499593]
@@ -169,6 +167,7 @@ enGrid:
 #* [http://www.cfd-online.com/Forums/openfoam-paraview/82036-do-particle-tracking-paraview-2.html#post483718]
 # [http://www.cfd-online.com/Forums/openfoam-bugs/75110-particles-not-hitting-wall.html#post499096]
 #* Requires creating a 3D case with a geometry and mesh that can lead to frozen particles...
+# [http://www.openfoam.org/mantisbt/view.php?id=1310]
 
 
 ==== Threads and posts that I won't be able to answer any time soon: ====
