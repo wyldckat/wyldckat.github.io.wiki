@@ -31,9 +31,6 @@ TODO - Installation related threads:
 
 TODO:
 
-* [http://www.cfd-online.com/Forums/openfoam-post-processing/136535-openfoam-files-into-csv-format.html]
-* [http://www.cfd-online.com/Forums/openfoam-programming-development/136913-writing-boundary-information-using-u-write.html#post496099]
-* [http://www.cfd-online.com/Forums/openfoam/137130-try-creat-splash-patchinteractionmodel.html]
 * [http://www.cfd-online.com/Forums/openfoam-post-processing/116103-how-calculate-water-height-water-surface-elevation-interfoam.html#post499072]
 * [http://www.cfd-online.com/Forums/openfoam-bugs/75110-particles-not-hitting-wall.html#post499096]
 ** Requires creating a 3D case with a geometry and mesh that can lead to frozen particles...
