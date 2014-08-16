@@ -18,8 +18,10 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * Please feel free to check these links and to answer to them yourself!
 
 
-Ongoing: Nothing at the moment.
+Ongoing:
 
+* [http://www.cfd-online.com/Forums/openfoam-solving/135540-velocity-differences-before-after-running.html]
+** Had asked in the verification/validation forum...
 
 TODO - Installation related threads:
 
@@ -31,8 +33,6 @@ TODO - Installation related threads:
 
 TODO:
 
-* [http://www.cfd-online.com/Forums/openfoam-solving/135540-velocity-differences-before-after-running.html]
-** Had asked in the verification/validation forum...
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/88937-lowerptr_-upperptr_-unallocated.html#post494951]
 ** Need to assess if it's still a bug in the official version
 * [http://www.cfd-online.com/Forums/openfoam-post-processing/136535-openfoam-files-into-csv-format.html]
