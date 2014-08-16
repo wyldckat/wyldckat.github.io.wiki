@@ -39,9 +39,6 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-paraview/78129-update-data-paraview.html#post502042]
 * [http://www.cfd-online.com/Forums/openfoam/134605-particle-collision-model-mppicfoam.html]
 
-* [http://www.cfd-online.com/Forums/openfoam-meshing-technical/136608-blockmesh-adds-wrong-defaultfaces.html#post495022]
-* [http://www.cfd-online.com/Forums/openfoam/139719-bug-turboperformance-2-3-x.html#post503685]
-* [http://www.cfd-online.com/Forums/openfoam-solving/139353-cyclicacmi-gives-courant-number-nan.html#post502703]
 * [http://www.cfd-online.com/Forums/openfoam/139356-acmi-patch.html#post502711]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/139578-could-not-open-file-vtk-paraview.html]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/64545-how-can-write-field-openfoam-2.html#post503919]
