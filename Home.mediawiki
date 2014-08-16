@@ -31,11 +31,6 @@ TODO - Installation related threads:
 
 TODO:
 
-* [http://www.cfd-online.com/Forums/openfoam-meshing-other/120886-plot3dtofoam-beginner.html#post494717]
-* [http://www.cfd-online.com/Forums/openfoam-solving/135630-unable-run-case-openfoam-1-6-ext-works-openfoam-2-3-0-a.html#post493271]
-** [http://www.cfd-online.com/Forums/openfoam-meshing/136091-mergemeshes-extended-3-0-a.html#post493589]
-* [http://www.cfd-online.com/Forums/openfoam-solving/130167-mappedpatch-channel-flow-3.html#post493741]
-** A lot of information to go through...
 * [http://www.cfd-online.com/Forums/openfoam-solving/135540-velocity-differences-before-after-running.html]
 ** Had asked in the verification/validation forum...
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/88937-lowerptr_-upperptr_-unallocated.html#post494951]
