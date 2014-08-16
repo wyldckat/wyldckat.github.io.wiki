@@ -23,10 +23,6 @@ Ongoing: Nothing at the moment.
 
 TODO - Installation related threads:
 
-* swak4Foam has been updated. Need to update the installation instructions.
-** In addition, need to add information on the situation that usually occurs when module load is used in clusters:
-*** [http://www.cfd-online.com/Forums/openfoam-installation/130788-how-install-swak4foam-2-3-a.html#post501625]
-
 * [http://www.cfd-online.com/Forums/openfoam-installation/136477-inconsistency-detected-ld-so-2-3-0-ubuntu-14-04-a.html#post495126]
 ** Still need to think what could be done here...
 
