@@ -88,6 +88,8 @@ TODO:
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/140131-how-modify-momentum-eqn-way-all-du-dx-0-a.html]
 * [http://www.cfd-online.com/Forums/openfoam/92039-snappyhexmesh-refinement-ncellsbetweenlevels.html]
 * [http://www.cfd-online.com/Forums/openfoam/139821-turbulent-kinetic-energy-budget-terms-openfoam.html]
+* [http://www.cfd-online.com/Forums/openfoam-post-processing/118267-pressuretools-postprocessing-function-objects-2-2-0-a.html#post506171]
+* [http://www.cfd-online.com/Forums/paraview/136923-python-programmable-vtkimagedata.html#post506150]
 
 
 Mental notes regarding installation instructions for ''several stuff'':
