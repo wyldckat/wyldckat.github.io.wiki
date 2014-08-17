@@ -38,7 +38,6 @@ Ongoing: Nothing at the moment.
 ** [http://www.cfd-online.com/Forums/openfoam-solving/138378-failed-simulate-wind-turbine-wingmotion-tutorial-pimpledymfoam.html]
 *** Missing thread :(
 
-* [http://www.cfd-online.com/Forums/openfoam/134605-particle-collision-model-mppicfoam.html]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/140504-modify-reactingfoam-order-make-steady-state-solver.html]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/74499-wmake-compiling-new-solver.html#post504527]
 * [http://www.cfd-online.com/Forums/openfoam/139821-turbulent-kinetic-energy-budget-terms-openfoam.html]
