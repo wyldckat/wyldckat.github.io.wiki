@@ -18,7 +18,8 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * Please feel free to check these links and to answer to them yourself!
 
 
-Ongoing: Nothing at the moment.
+Ongoing:
+* [http://www.cfd-online.com/Forums/openfoam-programming-development/74499-wmake-compiling-new-solver.html#post504527]
 
 
 ===== TO-DO - Installation related threads =====
@@ -38,8 +39,6 @@ Ongoing: Nothing at the moment.
 ** [http://www.cfd-online.com/Forums/openfoam-solving/138378-failed-simulate-wind-turbine-wingmotion-tutorial-pimpledymfoam.html]
 *** Missing thread :(
 
-* [http://www.cfd-online.com/Forums/openfoam-programming-development/140504-modify-reactingfoam-order-make-steady-state-solver.html]
-* [http://www.cfd-online.com/Forums/openfoam-programming-development/74499-wmake-compiling-new-solver.html#post504527]
 * [http://www.cfd-online.com/Forums/openfoam/139821-turbulent-kinetic-energy-budget-terms-openfoam.html]
 * [http://www.cfd-online.com/Forums/paraview/136923-python-programmable-vtkimagedata.html#post506150]
 
