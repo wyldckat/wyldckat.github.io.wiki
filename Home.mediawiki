@@ -45,7 +45,7 @@ Ongoing: Nothing at the moment.
 * [http://www.cfd-online.com/Forums/paraview/136923-python-programmable-vtkimagedata.html#post506150]
 
 
-===== Mental notes regarding installation instructions =====
+===== TO-DO - Mental notes regarding installation instructions =====
 * [http://www.cfd-online.com/Forums/openfoam-installation/127815-foam-extend-3-0-installation.html#post483525]
 ** Interpret and test the building instructions for CentOS 6.5.
 *** [http://www.cfd-online.com/Forums/openfoam-installation/137793-foam-extend-3-1-centos-6-5-a.html]
@@ -60,7 +60,7 @@ Ongoing: Nothing at the moment.
 * Dakota on Ubuntu: [http://www.cfd-online.com/Forums/openfoam-programming-development/72558-dakota-openfoam.html#post501765]
 
 
-===== enGrid =====
+===== TO-DO - enGrid =====
 * [http://www.cfd-online.com/Forums/engrid/138046-engrid-damper-tutorial-error-create-prismatic-boundary-layer.html#post500032]
 ** Have to test this again: https://github.com/enGits/engrid/wiki/Complete-Mesh-for-a-damper-in-a-duct-%28starting-from-an-STL-geometry%29
 
