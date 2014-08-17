@@ -19,7 +19,6 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 
 Ongoing:
-* [http://www.cfd-online.com/Forums/openfoam-programming-development/74499-wmake-compiling-new-solver.html#post504527]
 
 
 ===== TO-DO - Installation related threads =====
@@ -31,7 +30,7 @@ Ongoing:
 ** Takes a long time to figure this out and test it.
 
 
-===== TO-DO - Broad range questions =====
+===== TO-DO - General questions to answer =====
 
 * [http://www.cfd-online.com/Forums/openfoam/126792-error-during-reconstructing-lagarangian-fields.html#post500607]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/129966-regarding-modified-drag-force-formulation-application-dense-flows.html#post500517]
