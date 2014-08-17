@@ -32,7 +32,6 @@ Ongoing: Nothing at the moment.
 
 ===== TO-DO - Broad range questions =====
 
-* [http://www.cfd-online.com/Forums/openfoam-pre-processing/137804-set-zone-impose.html#post499646]
 * [http://www.cfd-online.com/Forums/paraview/105105-using-offscreen-rendering.html]
 * [http://www.cfd-online.com/Forums/openfoam/126792-error-during-reconstructing-lagarangian-fields.html#post500607]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/129966-regarding-modified-drag-force-formulation-application-dense-flows.html#post500517]
