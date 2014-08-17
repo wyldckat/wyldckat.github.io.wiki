@@ -35,6 +35,7 @@ Ongoing: Nothing at the moment.
 * [http://www.cfd-online.com/Forums/openfoam/126792-error-during-reconstructing-lagarangian-fields.html#post500607]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/129966-regarding-modified-drag-force-formulation-application-dense-flows.html#post500517]
 
+* [http://www.cfd-online.com/Forums/openfoam-solving/138378-failed-simulate-wind-turbine-wingmotion-tutorial-pimpledymfoam.html]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/78129-update-data-paraview.html#post502042]
 * [http://www.cfd-online.com/Forums/openfoam/134605-particle-collision-model-mppicfoam.html]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/140504-modify-reactingfoam-order-make-steady-state-solver.html]
