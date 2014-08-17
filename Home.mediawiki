@@ -9,7 +9,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 === Availability to answer questions on the CFD-Online forum ===
 
-'''Currently on vacation till the 17th of August. Will try to answer as many posts as I can.'''
+'''Final vacation day, the 17th of August. Will try to answer a few more posts and then I have no idea when I'll have the time to look at the forum :(.'''
 
 
 ==== Threads and posts I still want to answer to: ====
@@ -21,15 +21,16 @@ By the way, if you want to know some of the neat tricks I write about on the for
 Ongoing: Nothing at the moment.
 
 
-TODO - Installation related threads:
+===== TO-DO - Installation related threads =====
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/136477-inconsistency-detected-ld-so-2-3-0-ubuntu-14-04-a.html#post495126]
-** Still need to think what could be done here...
+** Still need to think what could be done here... although I don't even know how to reproduce the error :(
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/135094-complile-doxygen-source-guide-foam-extend-3-0-a.html]
+** Takes a long time to figure this out and test it.
 
 
-TODO:
+===== TO-DO - Broad range questions =====
 
 * [http://www.cfd-online.com/Forums/openfoam-pre-processing/137804-set-zone-impose.html#post499646]
 * [http://www.cfd-online.com/Forums/paraview/105105-using-offscreen-rendering.html]
@@ -44,7 +45,7 @@ TODO:
 * [http://www.cfd-online.com/Forums/paraview/136923-python-programmable-vtkimagedata.html#post506150]
 
 
-Mental notes regarding installation instructions for ''several stuff'':
+===== Mental notes regarding installation instructions =====
 * [http://www.cfd-online.com/Forums/openfoam-installation/127815-foam-extend-3-0-installation.html#post483525]
 ** Interpret and test the building instructions for CentOS 6.5.
 *** [http://www.cfd-online.com/Forums/openfoam-installation/137793-foam-extend-3-1-centos-6-5-a.html]
@@ -59,7 +60,7 @@ Mental notes regarding installation instructions for ''several stuff'':
 * Dakota on Ubuntu: [http://www.cfd-online.com/Forums/openfoam-programming-development/72558-dakota-openfoam.html#post501765]
 
 
-enGrid:
+===== enGrid =====
 * [http://www.cfd-online.com/Forums/engrid/138046-engrid-damper-tutorial-error-create-prismatic-boundary-layer.html#post500032]
 ** Have to test this again: https://github.com/enGits/engrid/wiki/Complete-Mesh-for-a-damper-in-a-duct-%28starting-from-an-STL-geometry%29
 
