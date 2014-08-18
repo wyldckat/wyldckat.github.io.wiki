@@ -39,6 +39,8 @@ Ongoing: Nothing at the moment.
 *** Missing thread :(
 * [http://www.cfd-online.com/Forums/openfoam-paraview/117815-paraview-slice-type-cylinder-2.html#post506507]
 * [http://www.cfd-online.com/Forums/openfoam-solving/140463-misterious-red-boxes.html#post506423]
+* [http://www.cfd-online.com/Forums/openfoam-solving/140463-misterious-red-boxes.html#post506517]
+** Need to check if chtMultiRegion*Foam is accounting for conduction in the fluid region.
 
 
 ===== TO-DO - Mental notes regarding installation instructions =====
