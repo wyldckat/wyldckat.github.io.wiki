@@ -23,6 +23,8 @@ Ongoing: Nothing at the moment.
 
 ===== TO-DO - Installation related threads =====
 
+* [http://www.cfd-online.com/Forums/openfoam-installation/136504-paraview-not-found-when-installing-openfoam-ubuntu-14-04-a.html#post506946]
+
 * [http://www.cfd-online.com/Forums/openfoam-installation/136477-inconsistency-detected-ld-so-2-3-0-ubuntu-14-04-a.html#post495126]
 ** Still need to think what could be done here... although I don't even know how to reproduce the error :(
 
@@ -38,9 +40,10 @@ Ongoing: Nothing at the moment.
 ** [http://www.cfd-online.com/Forums/openfoam-solving/138378-failed-simulate-wind-turbine-wingmotion-tutorial-pimpledymfoam.html]
 *** Missing thread :(
 * [http://www.cfd-online.com/Forums/openfoam-paraview/117815-paraview-slice-type-cylinder-2.html#post506507]
-* [http://www.cfd-online.com/Forums/openfoam-solving/140463-misterious-red-boxes.html#post506423]
 * [http://www.cfd-online.com/Forums/openfoam-solving/140463-misterious-red-boxes.html#post506517]
 ** Need to check if chtMultiRegion*Foam is accounting for conduction in the fluid region.
+* [http://www.cfd-online.com/Forums/openfoam-paraview/61047-native-paraview-reader-bugs-14.html#post507439]
+* [http://www.cfd-online.com/Forums/openfoam-programming-development/140504-modify-reactingfoam-order-make-steady-state-solver.html#post506999]
 
 
 ===== TO-DO - Mental notes regarding installation instructions =====
