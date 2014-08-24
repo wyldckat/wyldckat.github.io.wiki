@@ -44,6 +44,7 @@ Ongoing: Nothing at the moment.
 ** Need to check if chtMultiRegion*Foam is accounting for conduction in the fluid region.
 * [http://www.cfd-online.com/Forums/openfoam-paraview/61047-native-paraview-reader-bugs-14.html#post507439]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/140504-modify-reactingfoam-order-make-steady-state-solver.html#post506999]
+* [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/70694-snappyhexmesh-how-set-up-avoid-skewfaces.html]
 
 
 ===== TO-DO - Mental notes regarding installation instructions =====
