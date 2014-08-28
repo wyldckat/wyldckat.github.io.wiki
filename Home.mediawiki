@@ -47,6 +47,8 @@ Ongoing: Nothing at the moment.
 * [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/70694-snappyhexmesh-how-set-up-avoid-skewfaces.html]
 * [http://www.cfd-online.com/Forums/openfoam-post-processing/129831-how-output-porous-force-of221.html#post508226]
 * [http://www.cfd-online.com/Forums/hardware/141020-intel-i7-4930k-vs-amd-opteron-6344-a.html#post508169]
+* [http://www.cfd-online.com/Forums/openfoam/95146-magneticfoam-2.html#post508179]
+* [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/112637-multiple-regions-3.html#post508122]
 
 
 ===== TO-DO - Mental notes regarding installation instructions =====
