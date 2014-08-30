@@ -27,6 +27,8 @@ Ongoing: Nothing at the moment.
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/136504-paraview-not-found-when-installing-openfoam-ubuntu-14-04-a.html#post506946]
 
+* [http://www.cfd-online.com/Forums/paraview/123248-how-install-paraview-4-0-1-linux-x64-os.html#post508358]
+
 * [http://www.cfd-online.com/Forums/openfoam-installation/136477-inconsistency-detected-ld-so-2-3-0-ubuntu-14-04-a.html#post495126]
 ** Still need to think what could be done here... although I don't even know how to reproduce the error :(
 
