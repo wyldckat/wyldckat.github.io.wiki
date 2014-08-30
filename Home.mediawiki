@@ -23,6 +23,8 @@ Ongoing: Nothing at the moment.
 
 ===== TO-DO - Installation related threads =====
 
+* [http://www.cfd-online.com/Forums/openfoam-installation/134502-i-cant-find-openfoam-ubuntu-14-04-lts.html#post508070]
+
 * [http://www.cfd-online.com/Forums/openfoam-installation/136504-paraview-not-found-when-installing-openfoam-ubuntu-14-04-a.html#post506946]
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/136477-inconsistency-detected-ld-so-2-3-0-ubuntu-14-04-a.html#post495126]
@@ -49,6 +51,9 @@ Ongoing: Nothing at the moment.
 * [http://www.cfd-online.com/Forums/hardware/141020-intel-i7-4930k-vs-amd-opteron-6344-a.html#post508169]
 * [http://www.cfd-online.com/Forums/openfoam/95146-magneticfoam-2.html#post508179]
 * [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/112637-multiple-regions-3.html#post508122]
+* [http://www.cfd-online.com/Forums/openfoam-solving/137734-unable-reproduce-critical-value-rayleigh-benard-convection.html#post508072]
+* [http://www.cfd-online.com/Forums/openfoam-post-processing/116371-sampledict-controldict.html#post507901]
+* [http://www.cfd-online.com/Forums/openfoam/140435-problem-cyclicami-periodic-boundaries-inside-mrf-zone.html]
 
 
 ===== TO-DO - Mental notes regarding installation instructions =====
