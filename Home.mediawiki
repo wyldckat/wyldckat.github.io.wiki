@@ -56,6 +56,7 @@ Ongoing: Nothing at the moment.
 * [http://www.cfd-online.com/Forums/openfoam-solving/137734-unable-reproduce-critical-value-rayleigh-benard-convection.html#post508072]
 * [http://www.cfd-online.com/Forums/openfoam-post-processing/116371-sampledict-controldict.html#post507901]
 * [http://www.cfd-online.com/Forums/openfoam/140435-problem-cyclicami-periodic-boundaries-inside-mrf-zone.html]
+* [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/92039-snappyhexmesh-refinement-ncellsbetweenlevels.html#post508441]
 
 
 ===== TO-DO - Mental notes regarding installation instructions =====
