@@ -23,9 +23,6 @@ Ongoing: Nothing at the moment.
 
 ===== TO-DO - Installation related threads =====
 
-* [http://www.cfd-online.com/Forums/openfoam-installation/134502-i-cant-find-openfoam-ubuntu-14-04-lts.html#post508070]
-
-* [http://www.cfd-online.com/Forums/openfoam-installation/136504-paraview-not-found-when-installing-openfoam-ubuntu-14-04-a.html#post506946]
 
 * [http://www.cfd-online.com/Forums/paraview/123248-how-install-paraview-4-0-1-linux-x64-os.html#post508358]
 
