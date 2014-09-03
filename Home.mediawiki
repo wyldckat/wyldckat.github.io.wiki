@@ -32,6 +32,7 @@ Ongoing: Nothing at the moment.
 
 ===== TO-DO - General questions to answer =====
 
+* [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/141247-snappyhex-2-2-1-works-while-2-3-0-gets-core-dumped.html]
 * [http://www.cfd-online.com/Forums/openfoam/126792-error-during-reconstructing-lagarangian-fields.html#post500607]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/129966-regarding-modified-drag-force-formulation-application-dense-flows.html#post500517]
 * [http://www.cfd-online.com/Forums/openfoam/89644-foam-error-printstack-3.html#post500546]
@@ -50,6 +51,13 @@ Ongoing: Nothing at the moment.
 * [http://www.cfd-online.com/Forums/openfoam-post-processing/116371-sampledict-controldict.html#post507901]
 * [http://www.cfd-online.com/Forums/openfoam/140435-problem-cyclicami-periodic-boundaries-inside-mrf-zone.html]
 * [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/92039-snappyhexmesh-refinement-ncellsbetweenlevels.html#post508441]
+* [http://www.cfd-online.com/Forums/openfoam-solving/141196-mapfields-question.html]
+* [http://www.cfd-online.com/Forums/openfoam-programming-development/141236-new-flameletfoam-openfoam-2-3-0-a.html#post508904]
+* [http://www.cfd-online.com/Forums/cfd-freelancers/140422-deriving-pressure-velocity.html]
+** Wrong forum?
+* [http://www.cfd-online.com/Forums/openfoam-programming-development/132151-how-calculate-osi-wss.html]
+* [http://www.cfd-online.com/Forums/openfoam/141177-porosity-model-not-found-pisofoam-works-fine-simplefoam.html]
+* Need to check my backlog since September 1, 2014...
 
 
 ===== TO-DO - Mental notes regarding installation instructions =====
