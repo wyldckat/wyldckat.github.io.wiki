@@ -53,8 +53,6 @@ Ongoing: Nothing at the moment.
 * [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/92039-snappyhexmesh-refinement-ncellsbetweenlevels.html#post508441]
 * [http://www.cfd-online.com/Forums/openfoam-solving/141196-mapfields-question.html]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/141236-new-flameletfoam-openfoam-2-3-0-a.html#post508904]
-* [http://www.cfd-online.com/Forums/cfd-freelancers/140422-deriving-pressure-velocity.html]
-** Wrong forum?
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/132151-how-calculate-osi-wss.html]
 * [http://www.cfd-online.com/Forums/openfoam/141177-porosity-model-not-found-pisofoam-works-fine-simplefoam.html]
 * [http://www.cfd-online.com/Forums/openfoam/139956-applying-schaeffer-frictional-stress.html#post508985]
@@ -63,6 +61,7 @@ Ongoing: Nothing at the moment.
 * [http://www.cfd-online.com/Forums/openfoam-paraview/105283-error-when-trying-display-mesh.html#post508950]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/130191-plot-over-line-question.html#post508922]
 * [http://www.cfd-online.com/Forums/openfoam-meshing/140498-how-use-terrainblockmesher-meshing-complex-terrain.html#post508914]
+* [http://www.cfd-online.com/Forums/openfoam-bugs/140992-inactive-debug-switches-fvoption-semiimplicitsource.html#post508583]
 
 
 ===== TO-DO - Mental notes regarding installation instructions =====
