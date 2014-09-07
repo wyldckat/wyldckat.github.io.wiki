@@ -62,6 +62,7 @@ Ongoing: Nothing at the moment.
 * [http://www.cfd-online.com/Forums/openfoam-solving/141290-openfoam-laminarsmoke-parallelization-error.html#post509400]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/105283-error-when-trying-display-mesh.html#post508950]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/130191-plot-over-line-question.html#post508922]
+* [http://www.cfd-online.com/Forums/openfoam-meshing/140498-how-use-terrainblockmesher-meshing-complex-terrain.html#post508914]
 
 
 ===== TO-DO - Mental notes regarding installation instructions =====
