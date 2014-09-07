@@ -39,7 +39,7 @@ Ongoing: Nothing at the moment.
 *** Missing thread :(
 * [http://www.cfd-online.com/Forums/openfoam-paraview/117815-paraview-slice-type-cylinder-2.html#post506507]
 * [http://www.cfd-online.com/Forums/openfoam-solving/140463-misterious-red-boxes.html#post506517]
-** Need to check if chtMultiRegion*Foam is accounting for conduction in the fluid region.
+** Need to check if chtMultiRegion*Foam is accounting for conduction in the fluid region. Using a highly viscous fluid should give a better notion for this.
 * [http://www.cfd-online.com/Forums/openfoam-paraview/61047-native-paraview-reader-bugs-14.html#post507439]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/140504-modify-reactingfoam-order-make-steady-state-solver.html#post506999]
 * [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/70694-snappyhexmesh-how-set-up-avoid-skewfaces.html]
