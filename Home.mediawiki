@@ -58,6 +58,8 @@ Ongoing: Nothing at the moment.
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/132151-how-calculate-osi-wss.html]
 * [http://www.cfd-online.com/Forums/openfoam/141177-porosity-model-not-found-pisofoam-works-fine-simplefoam.html]
 * Need to check my backlog since September 1, 2014...
+* 
+* [http://www.cfd-online.com/Forums/openfoam-solving/141290-openfoam-laminarsmoke-parallelization-error.html#post509400]
 
 
 ===== TO-DO - Mental notes regarding installation instructions =====
