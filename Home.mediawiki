@@ -24,6 +24,7 @@ Ongoing: Nothing at the moment.
 ===== TO-DO - Installation related threads =====
 
 * [http://www.cfd-online.com/Forums/paraview/129356-building-paraview-4-1-0-mpi-python-support.html#post509868]
+** [http://www.cfd-online.com/Forums/openfoam-installation/141640-2-3-0-compiling-paraview-python-mpi.html]
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/136477-inconsistency-detected-ld-so-2-3-0-ubuntu-14-04-a.html#post495126]
 ** Still need to think what could be done here... although I don't even know how to reproduce the error :(
@@ -67,7 +68,7 @@ Ongoing: Nothing at the moment.
 * [http://www.cfd-online.com/Forums/openfoam-pre-processing/141185-2d-simulation.html#post510200]
 * [http://www.cfd-online.com/Forums/openfoam/106669-foam-fatal-io-error.html#post510143]
 * [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/133750-cant-use-snappyhexmesh.html#post510107]
-** It's asked in more than one place...
+** [http://www.cfd-online.com/Forums/openfoam-installation/139588-openfoam-2-3-0-helyx-os-ld-so-error.html]
 * [http://www.cfd-online.com/Forums/openfoam-solving/141290-openfoam-laminarsmoke-parallelization-error.html#post509995]
 * [http://www.cfd-online.com/Forums/openfoam-solving/141433-error-2-3-0-dimensions-phi-not-correct.html#post509931]
 * [http://www.cfd-online.com/Forums/openfoam/128406-immersed-boundary-overset-foam-3-0-a.html#post509135]
