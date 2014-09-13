@@ -23,6 +23,8 @@ Ongoing: Nothing at the moment.
 
 ===== TO-DO - Installation related threads =====
 
+* [http://www.cfd-online.com/Forums/paraview/129356-building-paraview-4-1-0-mpi-python-support.html#post509868]
+
 * [http://www.cfd-online.com/Forums/openfoam-installation/136477-inconsistency-detected-ld-so-2-3-0-ubuntu-14-04-a.html#post495126]
 ** Still need to think what could be done here... although I don't even know how to reproduce the error :(
 
@@ -32,6 +34,9 @@ Ongoing: Nothing at the moment.
 
 ===== TO-DO - General questions to answer =====
 
+* [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/112637-multiple-regions-3.html#post509513]
+** Moderation requested...
+* [http://www.cfd-online.com/Forums/paraview/120562-eps-files-paraview.html#post509921]
 * [http://www.cfd-online.com/Forums/openfoam/126792-error-during-reconstructing-lagarangian-fields.html#post500607]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/129966-regarding-modified-drag-force-formulation-application-dense-flows.html#post500517]
 * [http://www.cfd-online.com/Forums/openfoam/89644-foam-error-printstack-3.html#post500546]
@@ -61,6 +66,12 @@ Ongoing: Nothing at the moment.
 * [http://www.cfd-online.com/Forums/openfoam-paraview/130191-plot-over-line-question.html#post508922]
 * [http://www.cfd-online.com/Forums/openfoam-meshing/140498-how-use-terrainblockmesher-meshing-complex-terrain.html#post508914]
 * [http://www.cfd-online.com/Forums/openfoam-bugs/140992-inactive-debug-switches-fvoption-semiimplicitsource.html#post508583]
+* [http://www.cfd-online.com/Forums/openfoam-pre-processing/141185-2d-simulation.html#post510200]
+* [http://www.cfd-online.com/Forums/openfoam/106669-foam-fatal-io-error.html#post510143]
+* [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/133750-cant-use-snappyhexmesh.html#post510107]
+** It's asked in more than one place...
+* [http://www.cfd-online.com/Forums/openfoam-solving/141290-openfoam-laminarsmoke-parallelization-error.html#post509995]
+* [http://www.cfd-online.com/Forums/openfoam-solving/141433-error-2-3-0-dimensions-phi-not-correct.html#post509931]
 
 
 ===== TO-DO - Mental notes regarding installation instructions =====
