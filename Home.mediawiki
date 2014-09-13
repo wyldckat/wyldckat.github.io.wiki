@@ -48,7 +48,6 @@ Ongoing: Nothing at the moment.
 ** [http://www.cfd-online.com/Forums/openfoam-solving/138378-failed-simulate-wind-turbine-wingmotion-tutorial-pimpledymfoam.html]
 *** Missing thread :(
 
-* [http://www.cfd-online.com/Forums/openfoam-post-processing/129831-how-output-porous-force-of221.html#post508226]
 * [http://www.cfd-online.com/Forums/openfoam/95146-magneticfoam-2.html#post508179]
 * [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/112637-multiple-regions-3.html#post508122]
 * [http://www.cfd-online.com/Forums/openfoam-solving/137734-unable-reproduce-critical-value-rayleigh-benard-convection.html#post508072]
