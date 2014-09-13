@@ -72,6 +72,8 @@ Ongoing: Nothing at the moment.
 ** It's asked in more than one place...
 * [http://www.cfd-online.com/Forums/openfoam-solving/141290-openfoam-laminarsmoke-parallelization-error.html#post509995]
 * [http://www.cfd-online.com/Forums/openfoam-solving/141433-error-2-3-0-dimensions-phi-not-correct.html#post509931]
+* [http://www.cfd-online.com/Forums/openfoam/128406-immersed-boundary-overset-foam-3-0-a.html#post509135]
+** [http://www.cfd-online.com/Forums/openfoam/124472-immersed-boundary-method-already-available-2-1-x-2-2-x.html#post509006]
 
 
 ===== TO-DO - Mental notes regarding installation instructions =====
