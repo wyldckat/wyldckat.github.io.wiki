@@ -34,8 +34,6 @@ Ongoing: Nothing at the moment.
 
 ===== TO-DO - General questions to answer =====
 
-* [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/112637-multiple-regions-3.html#post509513]
-** Moderation requested...
 * [http://www.cfd-online.com/Forums/paraview/120562-eps-files-paraview.html#post509921]
 * [http://www.cfd-online.com/Forums/openfoam/126792-error-during-reconstructing-lagarangian-fields.html#post500607]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/129966-regarding-modified-drag-force-formulation-application-dense-flows.html#post500517]
