@@ -50,13 +50,12 @@ Ongoing: Nothing at the moment.
 * [http://www.cfd-online.com/Forums/openfoam-solving/141196-mapfields-question.html]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/141236-new-flameletfoam-openfoam-2-3-0-a.html#post508904]
 ** Add a reference to this on the wiki page: http://openfoamwiki.net/index.php/Extend-bazaar/solvers/combustion/flameletFoam
+* [http://www.cfd-online.com/Forums/openfoam-programming-development/132151-how-calculate-osi-wss.html]
 
 * [http://www.cfd-online.com/Forums/openfoam/89644-foam-error-printstack-3.html#post500546]
 ** [http://www.cfd-online.com/Forums/openfoam-solving/138378-failed-simulate-wind-turbine-wingmotion-tutorial-pimpledymfoam.html]
 *** Missing thread :(
 
-* [http://www.cfd-online.com/Forums/openfoam-programming-development/132151-how-calculate-osi-wss.html]
-* [http://www.cfd-online.com/Forums/openfoam/141177-porosity-model-not-found-pisofoam-works-fine-simplefoam.html]
 * [http://www.cfd-online.com/Forums/openfoam/139956-applying-schaeffer-frictional-stress.html#post508985]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/86960-high-aspect-ratio-cells-paraview.html#post508963]
 * [http://www.cfd-online.com/Forums/openfoam-solving/141290-openfoam-laminarsmoke-parallelization-error.html#post509400]
