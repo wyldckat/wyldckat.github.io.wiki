@@ -37,25 +37,24 @@ Ongoing: Nothing at the moment.
 
 ===== TO-DO - General questions to answer =====
 
+* [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/92039-snappyhexmesh-refinement-ncellsbetweenlevels.html#post508441]
+* [http://www.cfd-online.com/Forums/openfoam/140435-problem-cyclicami-periodic-boundaries-inside-mrf-zone.html]
+* [http://www.cfd-online.com/Forums/openfoam-solving/137734-unable-reproduce-critical-value-rayleigh-benard-convection.html#post508072]
 * [http://www.cfd-online.com/Forums/openfoam/126792-error-during-reconstructing-lagarangian-fields.html#post500607]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/117815-paraview-slice-type-cylinder-2.html#post506507]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/140504-modify-reactingfoam-order-make-steady-state-solver.html#post506999]
 * [http://www.cfd-online.com/Forums/openfoam-solving/140463-misterious-red-boxes.html#post506517]
 ** Need to check if chtMultiRegion*Foam is accounting for conduction in the fluid region. Using a highly viscous fluid should give a better notion for this.
 * [http://www.cfd-online.com/Forums/openfoam-paraview/61047-native-paraview-reader-bugs-14.html#post507439]
+* [http://www.cfd-online.com/Forums/openfoam-post-processing/116371-sampledict-controldict.html#post507901]
+* [http://www.cfd-online.com/Forums/openfoam-solving/141196-mapfields-question.html]
+* [http://www.cfd-online.com/Forums/openfoam-programming-development/141236-new-flameletfoam-openfoam-2-3-0-a.html#post508904]
+** Add a reference to this on the wiki page: http://openfoamwiki.net/index.php/Extend-bazaar/solvers/combustion/flameletFoam
 
 * [http://www.cfd-online.com/Forums/openfoam/89644-foam-error-printstack-3.html#post500546]
 ** [http://www.cfd-online.com/Forums/openfoam-solving/138378-failed-simulate-wind-turbine-wingmotion-tutorial-pimpledymfoam.html]
 *** Missing thread :(
 
-* [http://www.cfd-online.com/Forums/openfoam/95146-magneticfoam-2.html#post508179]
-* [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/112637-multiple-regions-3.html#post508122]
-* [http://www.cfd-online.com/Forums/openfoam-solving/137734-unable-reproduce-critical-value-rayleigh-benard-convection.html#post508072]
-* [http://www.cfd-online.com/Forums/openfoam-post-processing/116371-sampledict-controldict.html#post507901]
-* [http://www.cfd-online.com/Forums/openfoam/140435-problem-cyclicami-periodic-boundaries-inside-mrf-zone.html]
-* [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/92039-snappyhexmesh-refinement-ncellsbetweenlevels.html#post508441]
-* [http://www.cfd-online.com/Forums/openfoam-solving/141196-mapfields-question.html]
-* [http://www.cfd-online.com/Forums/openfoam-programming-development/141236-new-flameletfoam-openfoam-2-3-0-a.html#post508904]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/132151-how-calculate-osi-wss.html]
 * [http://www.cfd-online.com/Forums/openfoam/141177-porosity-model-not-found-pisofoam-works-fine-simplefoam.html]
 * [http://www.cfd-online.com/Forums/openfoam/139956-applying-schaeffer-frictional-stress.html#post508985]
@@ -150,6 +149,9 @@ Ongoing: Nothing at the moment.
 ** Latest code: [http://www.cfd-online.com/Forums/openfoam-post-processing/101972-wallheatflux-utility-incompressible-case-2.html#post498177]
 * [http://www.cfd-online.com/Forums/openfoam-meshing-blockmesh/114139-blockmesh-pipe-problem.html#post499574]
 ** How to create pipes in blockMesh...
+
+* [http://www.cfd-online.com/Forums/openfoam/95146-magneticfoam-2.html#post508179]
+** Need to update the wiki page: http://openfoamwiki.net/index.php/MagneticFoam
 
 
 ==== Threads and posts that I want to answer sometime in the somewhat-near future: ====
