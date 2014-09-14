@@ -18,8 +18,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * Please feel free to check these links and to answer to them yourself!
 
 
-Ongoing:
-* [http://www.cfd-online.com/Forums/openfoam-pre-processing/141527-how-define-velocity-circular-inlet-file.html#post510272]
+Ongoing: Nothing at the moment.
 
 
 ===== TO-DO - Installation related threads =====
