@@ -18,7 +18,8 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * Please feel free to check these links and to answer to them yourself!
 
 
-Ongoing: Nothing at the moment.
+Ongoing:
+* [http://www.cfd-online.com/Forums/openfoam-programming-development/141687-turbulence-models-run-time-selection-tables.html#post510227]
 
 
 ===== TO-DO - Installation related threads =====
@@ -40,7 +41,6 @@ Ongoing: Nothing at the moment.
 
 ===== TO-DO - General questions to answer =====
 
-* [http://www.cfd-online.com/Forums/openfoam-programming-development/141687-turbulence-models-run-time-selection-tables.html#post510227]
 * [http://www.cfd-online.com/Forums/openfoam-solving/141433-error-2-3-0-dimensions-phi-not-correct.html#post509931]
 * [http://www.cfd-online.com/Forums/openfoam/128406-immersed-boundary-overset-foam-3-0-a.html#post509135]
 ** [http://www.cfd-online.com/Forums/openfoam/124472-immersed-boundary-method-already-available-2-1-x-2-2-x.html#post509006]
@@ -66,6 +66,7 @@ Ongoing: Nothing at the moment.
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/132151-how-calculate-osi-wss.html]
 * [http://www.cfd-online.com/Forums/openfoam-solving/141290-openfoam-laminarsmoke-parallelization-error.html#post509400]
 * [http://www.cfd-online.com/Forums/openfoam-bugs/140992-inactive-debug-switches-fvoption-semiimplicitsource.html#post508583]
+* [http://www.cfd-online.com/Forums/openfoam-pre-processing/141091-groovybc-openfoam-230-a.html#post510249]
 
 * [http://www.cfd-online.com/Forums/openfoam/89644-foam-error-printstack-3.html#post500546]
 ** [http://www.cfd-online.com/Forums/openfoam-solving/138378-failed-simulate-wind-turbine-wingmotion-tutorial-pimpledymfoam.html]
