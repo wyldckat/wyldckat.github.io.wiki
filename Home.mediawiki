@@ -23,6 +23,9 @@ Ongoing: Nothing at the moment.
 
 ===== TO-DO - Installation related threads =====
 
+* [http://www.cfd-online.com/Forums/openfoam-solving/141321-immersed-boundary-method-openfoam-3-1-ext.html]
+** [http://openfoamwiki.net/index.php/Extend-bazaar/Toolkits/ImmersedBoundary]
+
 * [http://www.cfd-online.com/Forums/paraview/129356-building-paraview-4-1-0-mpi-python-support.html#post509868]
 ** [http://www.cfd-online.com/Forums/openfoam-installation/141640-2-3-0-compiling-paraview-python-mpi.html]
 
