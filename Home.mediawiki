@@ -19,7 +19,6 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 
 Ongoing:
-* [http://www.cfd-online.com/Forums/openfoam-programming-development/129966-regarding-modified-drag-force-formulation-application-dense-flows.html#post510254]
 
 
 ===== TO-DO - Installation related threads =====
