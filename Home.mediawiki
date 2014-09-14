@@ -19,12 +19,12 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 
 Ongoing:
+* [http://www.cfd-online.com/Forums/openfoam-programming-development/141321-immersed-boundary-method-openfoam-3-1-ext.html#post510034]
+** [http://openfoamwiki.net/index.php/Extend-bazaar/Toolkits/ImmersedBoundary]
 
 
 ===== TO-DO - Installation related threads =====
 
-* [http://www.cfd-online.com/Forums/openfoam-solving/141321-immersed-boundary-method-openfoam-3-1-ext.html]
-** [http://openfoamwiki.net/index.php/Extend-bazaar/Toolkits/ImmersedBoundary]
 
 * [http://www.cfd-online.com/Forums/paraview/129356-building-paraview-4-1-0-mpi-python-support.html#post509868]
 ** [http://www.cfd-online.com/Forums/openfoam-installation/141640-2-3-0-compiling-paraview-python-mpi.html]
@@ -40,8 +40,6 @@ Ongoing:
 
 ===== TO-DO - General questions to answer =====
 
-* [http://www.cfd-online.com/Forums/openfoam/128406-immersed-boundary-overset-foam-3-0-a.html#post509135]
-** [http://www.cfd-online.com/Forums/openfoam/124472-immersed-boundary-method-already-available-2-1-x-2-2-x.html#post509006]
 * [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/133750-cant-use-snappyhexmesh.html#post510107]
 ** [http://www.cfd-online.com/Forums/openfoam-installation/139588-openfoam-2-3-0-helyx-os-ld-so-error.html]
 * [http://www.cfd-online.com/Forums/openfoam-meshing/140498-how-use-terrainblockmesher-meshing-complex-terrain.html#post508914]
