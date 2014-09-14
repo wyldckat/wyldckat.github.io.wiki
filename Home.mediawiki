@@ -19,7 +19,6 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 
 Ongoing:
-* [http://www.cfd-online.com/Forums/openfoam-solving/141433-error-2-3-0-dimensions-phi-not-correct.html#post509931]
 
 
 ===== TO-DO - Installation related threads =====
