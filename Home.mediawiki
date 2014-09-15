@@ -9,7 +9,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 === Availability to answer questions on the CFD-Online forum ===
 
-'''I have no idea when I'll have the time to look at the forum :( at least until the end of September.'''
+'''Will try to answer as many questions as I can on the 19th of September.'''
 
 
 ==== Threads and posts I still want to answer to: ====
@@ -40,6 +40,8 @@ Ongoing: Nothing at the moment.
 
 ===== TO-DO - General questions to answer =====
 
+* [http://www.cfd-online.com/Forums/openfoam-meshing/140498-how-use-terrainblockmesher-meshing-complex-terrain.html#post510379]
+* [http://www.cfd-online.com/Forums/openfoam-pre-processing/131044-oscillating-cylinder-dynamic-mesh-3.html#post510401]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/105283-error-when-trying-display-mesh.html#post510283]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/130191-plot-over-line-question.html#post508922]
 * [http://www.cfd-online.com/Forums/openfoam/139956-applying-schaeffer-frictional-stress.html#post508985]
