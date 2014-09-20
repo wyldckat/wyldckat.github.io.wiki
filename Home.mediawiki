@@ -43,6 +43,9 @@ Ongoing: Nothing at the moment.
 
 ===== TO-DO - General questions to answer =====
 
+* [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/140922-how-iddentify-get-rid-cells-too-small-volume.html]
+** [http://www.cfd-online.com/Forums/openfoam-post-processing/118116-how-calculate-volume-specified-selection.html#post431107]
+** New thread about how to select cells of a particular refinement level.
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/141687-turbulence-models-run-time-selection-tables.html#post510856]
 ** Have a look into the document therein, to see if it's all OK.
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/141433-error-2-3-0-dimensions-phi-not-correct.html#post510771]
