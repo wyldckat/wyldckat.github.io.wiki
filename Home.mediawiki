@@ -9,7 +9,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 === Availability to answer questions on the CFD-Online forum ===
 
-'''Will try to answer as many questions as I can on the 19th of September.'''
+'''Will try to answer questions on the 4th of October... possibly sooner, but not sure.'''
 
 
 ==== Threads and posts I still want to answer to: ====
@@ -18,9 +18,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * Please feel free to check these links and to answer to them yourself!
 
 
-Ongoing:
-* [http://www.cfd-online.com/Forums/openfoam-installation/141640-2-3-0-compiling-paraview-python-mpi.html#post511051]
-
+Ongoing: Nothing at the moment.
 
 
 ===== TO-DO - Installation related threads =====
@@ -39,7 +37,6 @@ Ongoing:
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/141687-turbulence-models-run-time-selection-tables.html#post510856]
 ** Have a look into the document therein, to see if it's all OK.
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/141433-error-2-3-0-dimensions-phi-not-correct.html#post510771]
-* [http://www.cfd-online.com/Forums/openfoam-solving/133107-channeloodles-openfoam-2-2-2-a.html#post510449]
 * [http://www.cfd-online.com/Forums/openfoam-meshing/140498-how-use-terrainblockmesher-meshing-complex-terrain.html#post510379]
 * [http://www.cfd-online.com/Forums/openfoam-pre-processing/131044-oscillating-cylinder-dynamic-mesh-3.html#post510401]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/105283-error-when-trying-display-mesh.html#post510283]
