@@ -18,16 +18,11 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * Please feel free to check these links and to answer to them yourself!
 
 
-Ongoing: Nothing at the moment.
+Ongoing:
+* [http://www.cfd-online.com/Forums/openfoam-installation/141640-2-3-0-compiling-paraview-python-mpi.html#post511051]
 
 
 ===== TO-DO - Installation related threads =====
-
-* [http://www.cfd-online.com/Forums/openfoam-installation/141640-2-3-0-compiling-paraview-python-mpi.html#post511051]
-
-* [http://www.cfd-online.com/Forums/openfoam-installation/141706-problem-installing-openfoam-1-6-ext-ubuntu-14-04-a.html#post510444]
-** Need to test and write instructions for installing 1.6-ext on Ubuntu 14.04.
-** Then again, maybe not...
 
 * [http://www.cfd-online.com/Forums/paraview/129356-building-paraview-4-1-0-mpi-python-support.html#post509868]
 ** [http://www.cfd-online.com/Forums/openfoam-installation/141640-2-3-0-compiling-paraview-python-mpi.html]
