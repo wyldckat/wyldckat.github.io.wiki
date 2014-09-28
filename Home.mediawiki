@@ -27,6 +27,7 @@ Ongoing: Nothing at the moment.
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/136477-inconsistency-detected-ld-so-2-3-0-ubuntu-14-04-a.html#post495126]
 ** Still need to think what could be done here... although I don't even know how to reproduce the error :(
+** Seems to be related to a problem for when we want to run in parallel, because FOAM_SETTINGS is not propagating to foamExec
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/135094-complile-doxygen-source-guide-foam-extend-3-0-a.html]
 ** Takes a long time to figure this out and test it.
