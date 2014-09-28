@@ -48,16 +48,16 @@ Ongoing: Nothing at the moment.
 * [http://www.cfd-online.com/Forums/openfoam-solving/140463-misterious-red-boxes.html#post506517]
 ** Need to check if chtMultiRegion*Foam is accounting for conduction in the fluid region. Using a highly viscous fluid should give a better notion for this.
 * [http://www.cfd-online.com/Forums/openfoam-paraview/61047-native-paraview-reader-bugs-14.html#post507439]
-
 * [http://www.cfd-online.com/Forums/openfoam-post-processing/116371-sampledict-controldict.html#post507901]
 * [http://www.cfd-online.com/Forums/openfoam-solving/141196-mapfields-question.html]
+** Need to check how to use mapFields in 2.3.x...
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/141236-new-flameletfoam-openfoam-2-3-0-a.html#post508904]
 ** Add a reference to this on the wiki page: http://openfoamwiki.net/index.php/Extend-bazaar/solvers/combustion/flameletFoam
-* [http://www.cfd-online.com/Forums/openfoam-programming-development/132151-how-calculate-osi-wss.html]
 * [http://www.cfd-online.com/Forums/openfoam-solving/141290-openfoam-laminarsmoke-parallelization-error.html#post509400]
 * [http://www.cfd-online.com/Forums/openfoam-bugs/140992-inactive-debug-switches-fvoption-semiimplicitsource.html#post508583]
 * [http://www.cfd-online.com/Forums/openfoam-pre-processing/141091-groovybc-openfoam-230-a.html#post510249]
 * [http://www.cfd-online.com/Forums/openfoam-solving/141449-influence-mesh-structure.html#post511269]
+
 * [http://www.cfd-online.com/Forums/openfoam-post-processing/121843-foamtotecplot-360-openfoam-v221.html#post511530]
 * [http://www.cfd-online.com/Forums/openfoam-post-processing/118267-pressuretools-postprocessing-function-objects-2-2-0-a-2.html#post511441]
 * [http://www.cfd-online.com/Forums/openfoam-solving/139356-acmi-patch.html#post511377]
