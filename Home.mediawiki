@@ -35,9 +35,6 @@ Ongoing: Nothing at the moment.
 
 ===== TO-DO - General questions to answer =====
 
-* [http://www.cfd-online.com/Forums/openfoam-programming-development/141687-turbulence-models-run-time-selection-tables.html#post510856]
-** Have a look into the document therein, to see if it's all OK.
-* [http://www.cfd-online.com/Forums/openfoam-programming-development/141433-error-2-3-0-dimensions-phi-not-correct.html#post510771]
 * [http://www.cfd-online.com/Forums/openfoam-meshing/140498-how-use-terrainblockmesher-meshing-complex-terrain.html#post510379]
 * [http://www.cfd-online.com/Forums/openfoam-pre-processing/131044-oscillating-cylinder-dynamic-mesh-3.html#post510401]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/105283-error-when-trying-display-mesh.html#post510283]
