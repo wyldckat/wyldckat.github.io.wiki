@@ -35,7 +35,6 @@ Ongoing: Nothing at the moment.
 
 ===== TO-DO - General questions to answer =====
 
-* [http://www.cfd-online.com/Forums/openfoam-programming-development/142339-conjugate-heat-transfer-two-phase-flow.html#post512234]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/141687-turbulence-models-run-time-selection-tables.html#post510856]
 ** Have a look into the document therein, to see if it's all OK.
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/141433-error-2-3-0-dimensions-phi-not-correct.html#post510771]
