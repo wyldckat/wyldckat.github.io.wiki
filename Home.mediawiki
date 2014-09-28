@@ -39,9 +39,9 @@ Ongoing: Nothing at the moment.
 * [http://www.cfd-online.com/Forums/openfoam-paraview/105283-error-when-trying-display-mesh.html#post510283]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/130191-plot-over-line-question.html#post508922]
 * [http://www.cfd-online.com/Forums/openfoam/139956-applying-schaeffer-frictional-stress.html#post508985]
-
 * [http://www.cfd-online.com/Forums/openfoam-solving/133107-channeloodles-openfoam-2-2-2-a.html#post510449]
 * [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/92039-snappyhexmesh-refinement-ncellsbetweenlevels.html#post508441]
+
 * [http://www.cfd-online.com/Forums/openfoam/140435-problem-cyclicami-periodic-boundaries-inside-mrf-zone.html]
 * [http://www.cfd-online.com/Forums/openfoam-solving/137734-unable-reproduce-critical-value-rayleigh-benard-convection.html#post508072]
 * [http://www.cfd-online.com/Forums/openfoam/126792-error-during-reconstructing-lagarangian-fields.html#post500607]
