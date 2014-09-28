@@ -62,6 +62,9 @@ Ongoing: Nothing at the moment.
 * [http://www.cfd-online.com/Forums/openfoam-bugs/140992-inactive-debug-switches-fvoption-semiimplicitsource.html#post508583]
 * [http://www.cfd-online.com/Forums/openfoam-pre-processing/141091-groovybc-openfoam-230-a.html#post510249]
 * [http://www.cfd-online.com/Forums/openfoam-solving/141449-influence-mesh-structure.html#post511269]
+* [http://www.cfd-online.com/Forums/openfoam-post-processing/121843-foamtotecplot-360-openfoam-v221.html#post511530]
+* [http://www.cfd-online.com/Forums/openfoam-post-processing/118267-pressuretools-postprocessing-function-objects-2-2-0-a-2.html#post511441]
+* [http://www.cfd-online.com/Forums/openfoam-solving/139356-acmi-patch.html#post511377]
 
 * [http://www.cfd-online.com/Forums/openfoam/89644-foam-error-printstack-3.html#post500546]
 ** [http://www.cfd-online.com/Forums/openfoam-solving/138378-failed-simulate-wind-turbine-wingmotion-tutorial-pimpledymfoam.html]
