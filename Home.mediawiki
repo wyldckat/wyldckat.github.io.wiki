@@ -38,6 +38,8 @@ Ongoing: Nothing at the moment.
 
 ===== TO-DO - General questions to answer =====
 
+* [http://www.cfd-online.com/Forums/openfoam-pre-processing/131044-oscillating-cylinder-dynamic-mesh-3.html#post497251]
+** [http://www.cfd-online.com/Forums/openfoam-pre-processing/131044-oscillating-cylinder-dynamic-mesh-3.html#post512573]
 * [http://www.cfd-online.com/Forums/openfoam-meshing/140498-how-use-terrainblockmesher-meshing-complex-terrain.html#post510379]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/105283-error-when-trying-display-mesh.html#post510283]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/130191-plot-over-line-question.html#post508922]
