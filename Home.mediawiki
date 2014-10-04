@@ -23,6 +23,9 @@ Ongoing: Nothing at the moment.
 
 ===== TO-DO - Installation related threads =====
 
+* [http://www.cfd-online.com/Forums/openfoam-installation/135658-openfoam-2-3-0-installation-rhel-5-a-2.html#post512852]
+* [http://www.cfd-online.com/Forums/openfoam-installation/103279-contrib-swak4foam-3.html#post512634]
+
 * [http://www.cfd-online.com/Forums/openfoam-installation/141505-python-not-enabled-parafoam-foamextend3-1-a.html]
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/136477-inconsistency-detected-ld-so-2-3-0-ubuntu-14-04-a.html#post495126]
