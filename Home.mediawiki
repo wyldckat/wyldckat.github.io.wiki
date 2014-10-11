@@ -9,7 +9,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 === Availability to answer questions on the CFD-Online forum ===
 
-'''Currently attempting to answer as many questions till 17h00 (UTC) on the 11th of October.'''
+'''Currently attempting to answer as many questions till 18h30 (UTC) on the 11th of October.'''
 
 
 ==== Threads and posts I still want to answer to: ====
@@ -38,6 +38,7 @@ Ongoing: Nothing at the moment.
 
 ===== TO-DO - General questions to answer =====
 
+* [http://www.cfd-online.com/Forums/openfoam-pre-processing/121366-time-varying-boundary-condition.html#post513034]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/105283-error-when-trying-display-mesh.html#post510283]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/130191-plot-over-line-question.html#post508922]
 * [http://www.cfd-online.com/Forums/openfoam/139956-applying-schaeffer-frictional-stress.html#post508985]
