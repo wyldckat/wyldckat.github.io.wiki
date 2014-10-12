@@ -19,6 +19,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 
 Ongoing:
+* [http://www.cfd-online.com/Forums/openfoam-solving/133107-channeloodles-openfoam-2-2-2-a.html#post510449]
 
 
 ===== TO-DO - Installation related threads =====
@@ -37,8 +38,8 @@ Ongoing:
 
 ===== TO-DO - General questions to answer =====
 
-* [http://www.cfd-online.com/Forums/openfoam/139956-applying-schaeffer-frictional-stress.html#post508985]
-* [http://www.cfd-online.com/Forums/openfoam-solving/133107-channeloodles-openfoam-2-2-2-a.html#post510449]
+* [http://www.cfd-online.com/Forums/openfoam-programming-development/139956-applying-schaeffer-frictional-stress.html]
+* [http://www.cfd-online.com/Forums/openfoam-programming-development/142003-how-make-dictionary-run-time-modifiable.html#post513965]
 * [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/92039-snappyhexmesh-refinement-ncellsbetweenlevels.html#post508441]
 * [http://www.cfd-online.com/Forums/openfoam-solving/137734-unable-reproduce-critical-value-rayleigh-benard-convection.html#post508072]
 * [http://www.cfd-online.com/Forums/openfoam/126792-error-during-reconstructing-lagarangian-fields.html#post500607]
