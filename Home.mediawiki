@@ -40,6 +40,10 @@ Ongoing: 18th of October: Waiting for my work machine to come back online. Will 
 
 ===== TO-DO - General questions to answer =====
 
+* [http://www.cfd-online.com/Forums/openfoam-programming-development/141834-gravity-rotating-screw.html#post514395]
+* [http://www.cfd-online.com/Forums/openfoam-programming-development/142863-icostructfoam-1-6ext.html#post514350]
+* [http://www.cfd-online.com/Forums/openfoam-programming-development/141321-immersed-boundary-method-openfoam-3-1-ext.html#post514331]
+** [http://www.cfd-online.com/Forums/openfoam/131488-immersed-boundary-cylinder-tutorial-using-icoibfoam-application.html#post514322]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/139956-applying-schaeffer-frictional-stress.html]
 * [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/92039-snappyhexmesh-refinement-ncellsbetweenlevels.html#post508441]
 * [http://www.cfd-online.com/Forums/openfoam-solving/137734-unable-reproduce-critical-value-rayleigh-benard-convection.html#post508072]
