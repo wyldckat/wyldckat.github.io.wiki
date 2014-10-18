@@ -58,10 +58,11 @@ Ongoing: 18th of October: Waiting for my work machine to come back online. Will 
 * [http://www.cfd-online.com/Forums/openfoam-solving/141449-influence-mesh-structure.html#post511269]
 * [http://www.cfd-online.com/Forums/openfoam-post-processing/118267-pressuretools-postprocessing-function-objects-2-2-0-a-2.html#post511441]
 * [http://www.cfd-online.com/Forums/openfoam-solving/139356-acmi-patch.html#post511377]
+* [http://www.cfd-online.com/Forums/openfoam-solving/111926-questions-dynamictopofvmesh-3.html#post514642]
 
 * [http://www.cfd-online.com/Forums/openfoam/89644-foam-error-printstack-3.html#post500546]
 ** [http://www.cfd-online.com/Forums/openfoam-solving/138378-failed-simulate-wind-turbine-wingmotion-tutorial-pimpledymfoam.html]
-*** Missing thread :(
+*** Missing thread :( possibly will try to do a partial recovery
 
 
 
