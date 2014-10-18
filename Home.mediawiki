@@ -24,6 +24,9 @@ Ongoing: 18th of October: Waiting for my work machine to come back online. Will 
 ===== TO-DO - Installation related threads =====
 
 * Running in parallel with the alias "of*" will not work properly, at least not if foamJob is used. Need to rely on the "prefs.sh" file instead, possibly for the local user.
+* 
+* [http://www.cfd-online.com/Forums/openfoam-installation/142846-i-think-i-made-mistake-bashrc-file.html#post514685]
+** HelyxOS not working on Ubuntu 14.04?
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/141505-python-not-enabled-parafoam-foamextend3-1-a.html]
 
