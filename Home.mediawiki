@@ -19,8 +19,6 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 
 Ongoing: 19th of October: trying to figure out some posts...
-* [http://www.cfd-online.com/Forums/openfoam-programming-development/141321-immersed-boundary-method-openfoam-3-1-ext.html#post514331]
-** [http://www.cfd-online.com/Forums/openfoam/131488-immersed-boundary-cylinder-tutorial-using-icoibfoam-application.html#post514322]
 
 
 ===== TO-DO - Installation related threads =====
@@ -61,10 +59,6 @@ Ongoing: 19th of October: trying to figure out some posts...
 * [http://www.cfd-online.com/Forums/openfoam-post-processing/118267-pressuretools-postprocessing-function-objects-2-2-0-a-2.html#post511441]
 * [http://www.cfd-online.com/Forums/openfoam-solving/139356-acmi-patch.html#post511377]
 * [http://www.cfd-online.com/Forums/openfoam-solving/111926-questions-dynamictopofvmesh-3.html#post514642]
-
-* [http://www.cfd-online.com/Forums/openfoam/89644-foam-error-printstack-3.html#post500546]
-** [http://www.cfd-online.com/Forums/openfoam-solving/138378-failed-simulate-wind-turbine-wingmotion-tutorial-pimpledymfoam.html]
-*** Missing thread :( possibly will try to do a partial recovery
 
 
 
