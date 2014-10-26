@@ -43,6 +43,9 @@ Ongoing: Nothing at the moment.
 * [http://www.cfd-online.com/Forums/openfoam-solving/142456-running-les-dynamic-mesh.html#post515619]
 * [http://www.cfd-online.com/Forums/openfoam-solving/143343-interfoam-micro-channel.html]
 * [http://www.cfd-online.com/Forums/openfoam-pre-processing/121366-time-varying-boundary-condition.html#post515434]
+* [http://www.cfd-online.com/Forums/openfoam-programming-development/142851-patchi-vs-patchi.html#post515162]
+* [http://www.cfd-online.com/Forums/openfoam-programming-development/141834-gravity-rotating-screw.html#post515089]
+* [http://www.cfd-online.com/Forums/openfoam-post-processing/103304-calculate-wall-shear-stress-of210-les-simulation-2.html#post515027]
 * [http://www.cfd-online.com/Forums/openfoam-meshing-utilities/109885-contribution-new-utility-refine-wall-layer-mesh-based-yplus-field-3.html#post515541]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/139956-applying-schaeffer-frictional-stress.html]
 * [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/92039-snappyhexmesh-refinement-ncellsbetweenlevels.html#post508441]
@@ -63,6 +66,7 @@ Ongoing: Nothing at the moment.
 * [http://www.cfd-online.com/Forums/openfoam-post-processing/118267-pressuretools-postprocessing-function-objects-2-2-0-a-2.html#post511441]
 * [http://www.cfd-online.com/Forums/openfoam-solving/139356-acmi-patch.html#post511377]
 * [http://www.cfd-online.com/Forums/openfoam-solving/111926-questions-dynamictopofvmesh-3.html#post514642]
+** [http://www.cfd-online.com/Forums/openfoam-solving/111926-questions-dynamictopofvmesh-4.html#post515088]
 
 
 
