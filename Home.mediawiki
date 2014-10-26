@@ -67,6 +67,7 @@ Ongoing: Nothing at the moment.
 * [http://www.cfd-online.com/Forums/openfoam-solving/139356-acmi-patch.html#post511377]
 * [http://www.cfd-online.com/Forums/openfoam-solving/111926-questions-dynamictopofvmesh-3.html#post514642]
 ** [http://www.cfd-online.com/Forums/openfoam-solving/111926-questions-dynamictopofvmesh-4.html#post515088]
+* [http://www.cfd-online.com/Forums/openfoam/143455-allrun-not-working-failed-cant-open-bin-tools-runfunctions.html#post515966]
 
 
 
