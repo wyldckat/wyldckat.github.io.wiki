@@ -40,7 +40,6 @@ Ongoing: Nothing at the moment.
 
 * [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/113692-snappyhexmesh-running-out-memory-without-reason.html#post516226]
 * [http://www.cfd-online.com/Forums/openfoam-pre-processing/131044-oscillating-cylinder-dynamic-mesh-4.html#post515976]
-* [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/131185-error-snappyhexmesh-multiple-outside-loops.html#post516274]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/131813-question-mesh-update-fsi-2.html#post516621]
 * [http://www.cfd-online.com/Forums/openfoam-post-processing/142346-clarification-about-constant-heat-flux-boundary-condition-wall-fluid-region.html#post516305]
 * [http://www.cfd-online.com/Forums/openfoam-solving/143319-porousinterfoam-vs-interfoam.html#post516152]
