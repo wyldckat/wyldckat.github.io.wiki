@@ -52,6 +52,7 @@ Ongoing: Nothing at the moment.
 * [http://www.cfd-online.com/Forums/openfoam-solving/142538-after-3-timesteps-i-always-get-floating-point-exception.html#post515918]
 * [http://www.cfd-online.com/Forums/openfoam-solving/142456-running-les-dynamic-mesh.html#post515619]
 * [http://www.cfd-online.com/Forums/openfoam-solving/143343-interfoam-micro-channel.html]
+* [http://www.cfd-online.com/Forums/openfoam-solving/143507-cyclic-cyclicggi-foam-extend-3-0-a.html]
 * [http://www.cfd-online.com/Forums/openfoam-pre-processing/121366-time-varying-boundary-condition.html#post515434]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/142851-patchi-vs-patchi.html#post515162]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/141834-gravity-rotating-screw.html#post515089]
