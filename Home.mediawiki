@@ -23,6 +23,8 @@ Ongoing: Nothing at the moment.
 
 ===== TO-DO - Installation related threads =====
 
+* [http://www.cfd-online.com/Forums/openfoam-installation/92293-paraview-compilation-error-openfoam-1-6-ext.html#post517639]
+
 * [http://www.cfd-online.com/Forums/openfoam-installation/142846-i-think-i-made-mistake-bashrc-file.html#post514685]
 ** HelyxOS not working on Ubuntu 14.04?
 
@@ -38,9 +40,11 @@ Ongoing: Nothing at the moment.
 
 ===== TO-DO - General questions to answer =====
 
+
 * [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/113692-snappyhexmesh-running-out-memory-without-reason.html#post516226]
 * [http://www.cfd-online.com/Forums/openfoam-pre-processing/131044-oscillating-cylinder-dynamic-mesh-4.html#post515976]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/131813-question-mesh-update-fsi-2.html#post516621]
+* [http://www.cfd-online.com/Forums/openfoam-programming-development/121366-time-varying-boundary-condition.html]
 * [http://www.cfd-online.com/Forums/openfoam-post-processing/142346-clarification-about-constant-heat-flux-boundary-condition-wall-fluid-region.html#post516305]
 * [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/117824-snappyhexmesh-airfoil-2d-case-high-computational-effort-low-quality-mesh-2.html#post516849]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/141940-combine-2-codes.html#post516120]
@@ -75,7 +79,7 @@ Ongoing: Nothing at the moment.
 * [http://www.cfd-online.com/Forums/openfoam-solving/111926-questions-dynamictopofvmesh-3.html#post514642]
 ** [http://www.cfd-online.com/Forums/openfoam-solving/111926-questions-dynamictopofvmesh-4.html#post515088]
 * [http://www.cfd-online.com/Forums/openfoam/143455-allrun-not-working-failed-cant-open-bin-tools-runfunctions.html#post515966]
-
+* [http://www.cfd-online.com/Forums/openfoam/126652-conjugate-heat-transfer-openfoam-3.html#post517129]
 
 
 ===== TO-DO - Mental notes regarding installation instructions =====
