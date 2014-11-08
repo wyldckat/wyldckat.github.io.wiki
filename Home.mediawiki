@@ -178,6 +178,7 @@ Ongoing: Nothing at the moment.
 #* [http://www.cfd-online.com/Forums/openfoam-paraview/82036-do-particle-tracking-paraview-2.html#post483718]
 # [http://www.cfd-online.com/Forums/openfoam-bugs/75110-particles-not-hitting-wall.html#post499096]
 #* Requires creating a 3D case with a geometry and mesh that can lead to frozen particles...
+#** Now available here: [http://www.cfd-online.com/Forums/openfoam-bugs/75110-particles-not-hitting-wall-2.html#post517949]
 # [http://www.openfoam.org/mantisbt/view.php?id=1310]
 
 
