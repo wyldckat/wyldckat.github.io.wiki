@@ -93,7 +93,13 @@ Installation instructions to be written:
 * [http://www.cfd-online.com/Forums/openfoam/143455-allrun-not-working-failed-cant-open-bin-tools-runfunctions.html#post515966]
 * [http://www.cfd-online.com/Forums/openfoam/126652-conjugate-heat-transfer-openfoam-3.html#post517129]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/130191-plot-over-line-question.html#post517137]
-* 
+* [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/142789-crash-shm.html#post518372]
+* [http://www.cfd-online.com/Forums/openfoam-solving/140435-problem-cyclicami-periodic-boundaries-inside-mrf-zone.html#post518277]
+* [http://www.cfd-online.com/Forums/openfoam-solving/121077-continuity-error-volume-flow-split-boundary-condition.html#post519374]
+* [http://www.cfd-online.com/Forums/openfoam-programming-development/143957-error-implementing-polynomial-properties-thermophysicalproperties.html#post518440]
+* [http://www.cfd-online.com/Forums/openfoam-meshing/124152-dynamic-mesh-2-dimension.html#post518442]
+* [http://www.cfd-online.com/Forums/openfoam-solving/143930-sixdofrigidbody-more-than-one-body.html#post518503]
+
 
 ===== TO-DO - Mental notes regarding installation instructions =====
 * [http://www.cfd-online.com/Forums/openfoam-installation/127815-foam-extend-3-0-installation.html#post483525]
