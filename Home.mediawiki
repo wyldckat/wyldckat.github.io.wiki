@@ -49,7 +49,6 @@ Installation instructions to be written:
 ===== TO-DO - General questions to answer =====
 
 * [http://www.cfd-online.com/Forums/openfoam-solving/105533-nutkroughwallfunction-turbinesiting.html#post519510]
-* [http://www.cfd-online.com/Forums/openfoam-solving/97629-dispersion-model-lagragian-particle-tracking-model-incompressible-flows-3.html#post517070]
 * [http://www.cfd-online.com/Forums/openfoam-meshing/142997-how-separate-zone-using-toposet-other-option-chtmultiregionfoam.html#post517063]
 * [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/113692-snappyhexmesh-running-out-memory-without-reason.html#post516226]
 * [http://www.cfd-online.com/Forums/openfoam-pre-processing/131044-oscillating-cylinder-dynamic-mesh-4.html#post515976]
