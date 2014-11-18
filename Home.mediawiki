@@ -48,6 +48,8 @@ Installation instructions to be written:
 
 ===== TO-DO - General questions to answer =====
 
+* [http://www.cfd-online.com/Forums/openfoam-programming-development/78541-surfacescalarfield-into-volumescalarfield.html#post519685]
+* [http://www.cfd-online.com/Forums/openfoam-solving/140435-problem-cyclicami-periodic-boundaries-inside-mrf-zone.html#post519743]
 * [http://www.cfd-online.com/Forums/openfoam-solving/105533-nutkroughwallfunction-turbinesiting.html#post519510]
 * [http://www.cfd-online.com/Forums/openfoam-meshing/142997-how-separate-zone-using-toposet-other-option-chtmultiregionfoam.html#post517063]
 * [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/113692-snappyhexmesh-running-out-memory-without-reason.html#post516226]
