@@ -98,6 +98,9 @@ Installation instructions to be written:
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/143957-error-implementing-polynomial-properties-thermophysicalproperties.html#post518440]
 * [http://www.cfd-online.com/Forums/openfoam-meshing/124152-dynamic-mesh-2-dimension.html#post518442]
 * [http://www.cfd-online.com/Forums/openfoam-solving/143930-sixdofrigidbody-more-than-one-body.html#post518503]
+* [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/132762-trying-mesh-turbinesiting-case-without-terrain-snappy-crashing.html#post520240]
+* [http://www.cfd-online.com/Forums/openfoam-paraview/130494-problem-cell-area-calculation-slice.html#post520427]
+* [http://www.cfd-online.com/Forums/openfoam/126792-error-during-reconstructing-lagarangian-fields.html#post519560]
 
 
 ===== TO-DO - Mental notes regarding installation instructions =====
