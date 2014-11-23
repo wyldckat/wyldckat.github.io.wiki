@@ -176,6 +176,7 @@ Installation instructions to be written:
 ** How to create pipes in blockMesh...
 * [http://www.cfd-online.com/Forums/openfoam/141821-tabulated-thermophysicalproperties-library.html]
 * [http://www.cfd-online.com/Forums/openfoam-solving/141818-how-prepare-case-openfoam-beginners.html#post510618]
+* [http://www.cfd-online.com/Forums/openfoam-programming-development/143006-richardsfoam-solver-water-flow-unsaturated-porous-media.html#post520441]
 
 * [http://www.cfd-online.com/Forums/openfoam/95146-magneticfoam-2.html#post508179]
 ** Need to update the wiki page: http://openfoamwiki.net/index.php/MagneticFoam
