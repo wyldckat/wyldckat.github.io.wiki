@@ -9,7 +9,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 === Availability to answer questions on the CFD-Online forum ===
 
-'''Currently attempting to answer posts on the 30th of November.'''
+'''Will try to answer posts on the 6th and 7th of December.'''
 
 
 ==== Threads and posts I still want to answer to: ====
@@ -18,12 +18,10 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * Please feel free to check these links and to answer to them yourself!
 
 
-Ongoing:
-* [http://www.cfd-online.com/Forums/openfoam-programming-development/121366-time-varying-boundary-condition.html]
+Ongoing: Nothing at the moment.
 
 
 Installation instructions to be written:
-* OpenFOAM 2.3.0 on Ubuntu 14.10 with Python
 * OpenFOAM 2.3.0 on CentOS 6.6
 * OpenFOAM 2.3.0 on openSUSE 13.2
 * OpenFOAM 2.3.0 on Fedora 21
@@ -55,6 +53,7 @@ Installation instructions to be written:
 ===== TO-DO - General questions to answer =====
 
 * [http://www.cfd-online.com/Forums/openfoam-pre-processing/131044-oscillating-cylinder-dynamic-mesh-4.html#post515976]
+
 * [http://www.cfd-online.com/Forums/hardware/144936-single-i7-much-faster-than-dual-xeon-e5-2650-v3.html#post521455]
 ** [http://www.cfd-online.com/Forums/hardware/144941-windows-operating-system-multi-core-system.html#post521283]
 * [http://www.cfd-online.com/Forums/openfoam-post-processing/116371-sampledict-controldict-2.html#post520710]
