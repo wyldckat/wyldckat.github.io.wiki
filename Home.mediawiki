@@ -22,8 +22,9 @@ Ongoing: Nothing at the moment.
 
 
 Installation instructions to be written:
-* OpenFOAM 2.3.0 on openSUSE 13.2
+* OpenFOAM 2.3.0 on Ubuntu 14.10 with Python
 * OpenFOAM 2.3.0 on CentOS 6.6
+* OpenFOAM 2.3.0 on openSUSE 13.2
 * OpenFOAM 2.3.0 on Fedora 21
 
 
