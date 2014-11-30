@@ -54,6 +54,7 @@ Installation instructions to be written:
 ===== TO-DO - General questions to answer =====
 
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/121366-time-varying-boundary-condition.html]
+* [http://www.cfd-online.com/Forums/openfoam-pre-processing/131044-oscillating-cylinder-dynamic-mesh-4.html#post515976]
 * [http://www.cfd-online.com/Forums/hardware/144936-single-i7-much-faster-than-dual-xeon-e5-2650-v3.html#post521455]
 ** [http://www.cfd-online.com/Forums/hardware/144941-windows-operating-system-multi-core-system.html#post521283]
 * [http://www.cfd-online.com/Forums/openfoam-post-processing/116371-sampledict-controldict-2.html#post520710]
@@ -62,14 +63,11 @@ Installation instructions to be written:
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/144714-problem-implementing-non-linear-sgs-model.html#post520703]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/144853-calculate-flow-rate-artery-geometry.html#post520698]
 
-* [http://www.cfd-online.com/Forums/openfoam-programming-development/78541-surfacescalarfield-into-volumescalarfield.html#post519685]
 * [http://www.cfd-online.com/Forums/openfoam-solving/140435-problem-cyclicami-periodic-boundaries-inside-mrf-zone.html#post519743]
 * [http://www.cfd-online.com/Forums/openfoam-solving/105533-nutkroughwallfunction-turbinesiting.html#post519510]
 * [http://www.cfd-online.com/Forums/openfoam-meshing/142997-how-separate-zone-using-toposet-other-option-chtmultiregionfoam.html#post517063]
 * [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/113692-snappyhexmesh-running-out-memory-without-reason.html#post516226]
-* [http://www.cfd-online.com/Forums/openfoam-pre-processing/131044-oscillating-cylinder-dynamic-mesh-4.html#post515976]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/131813-question-mesh-update-fsi-2.html#post516621]
-* [http://www.cfd-online.com/Forums/openfoam-programming-development/121366-time-varying-boundary-condition.html]
 * [http://www.cfd-online.com/Forums/openfoam-post-processing/142346-clarification-about-constant-heat-flux-boundary-condition-wall-fluid-region.html#post516305]
 * [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/117824-snappyhexmesh-airfoil-2d-case-high-computational-effort-low-quality-mesh-2.html#post516849]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/141940-combine-2-codes.html#post516120]
@@ -78,7 +76,6 @@ Installation instructions to be written:
 * [http://www.cfd-online.com/Forums/openfoam-solving/142456-running-les-dynamic-mesh.html#post515619]
 * [http://www.cfd-online.com/Forums/openfoam-solving/143343-interfoam-micro-channel.html]
 * [http://www.cfd-online.com/Forums/openfoam-solving/143507-cyclic-cyclicggi-foam-extend-3-0-a.html]
-* [http://www.cfd-online.com/Forums/openfoam-pre-processing/121366-time-varying-boundary-condition.html#post515434]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/142851-patchi-vs-patchi.html#post515162]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/141834-gravity-rotating-screw.html#post515089]
 * [http://www.cfd-online.com/Forums/openfoam-post-processing/103304-calculate-wall-shear-stress-of210-les-simulation-2.html#post515027]
