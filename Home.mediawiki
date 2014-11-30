@@ -18,7 +18,8 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * Please feel free to check these links and to answer to them yourself!
 
 
-Ongoing: Nothing at the moment.
+Ongoing:
+* [http://www.cfd-online.com/Forums/openfoam-programming-development/121366-time-varying-boundary-condition.html]
 
 
 Installation instructions to be written:
@@ -53,7 +54,6 @@ Installation instructions to be written:
 
 ===== TO-DO - General questions to answer =====
 
-* [http://www.cfd-online.com/Forums/openfoam-programming-development/121366-time-varying-boundary-condition.html]
 * [http://www.cfd-online.com/Forums/openfoam-pre-processing/131044-oscillating-cylinder-dynamic-mesh-4.html#post515976]
 * [http://www.cfd-online.com/Forums/hardware/144936-single-i7-much-faster-than-dual-xeon-e5-2650-v3.html#post521455]
 ** [http://www.cfd-online.com/Forums/hardware/144941-windows-operating-system-multi-core-system.html#post521283]
