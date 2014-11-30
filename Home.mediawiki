@@ -9,7 +9,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 === Availability to answer questions on the CFD-Online forum ===
 
-'''Will attempt to answer posts on the 23rd of November.'''
+'''Currently attempting to answer posts on the 30th of November.'''
 
 
 ==== Threads and posts I still want to answer to: ====
@@ -102,6 +102,7 @@ Installation instructions to be written:
 * [http://www.cfd-online.com/Forums/openfoam-paraview/130494-problem-cell-area-calculation-slice.html#post520427]
 * [http://www.cfd-online.com/Forums/openfoam/126792-error-during-reconstructing-lagarangian-fields.html#post519560]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/143655-laminarnusselt-utility.html]
+* [https://github.com/wyldckat/solidMechanics/issues/1]
 
 
 ===== TO-DO - Mental notes regarding installation instructions =====
