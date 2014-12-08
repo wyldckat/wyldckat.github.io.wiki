@@ -78,7 +78,6 @@ Installation instructions to be written:
 * [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/113692-snappyhexmesh-running-out-memory-without-reason.html#post516226]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/131813-question-mesh-update-fsi-2.html#post516621]
 * [http://www.cfd-online.com/Forums/openfoam-post-processing/142346-clarification-about-constant-heat-flux-boundary-condition-wall-fluid-region.html#post516305]
-* [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/117824-snappyhexmesh-airfoil-2d-case-high-computational-effort-low-quality-mesh-2.html#post516849]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/141940-combine-2-codes.html#post516120]
 * [http://www.cfd-online.com/Forums/paraview/129356-building-paraview-4-1-0-mpi-python-support.html#post516552]
 * [http://www.cfd-online.com/Forums/openfoam-solving/142538-after-3-timesteps-i-always-get-floating-point-exception.html#post515918]
