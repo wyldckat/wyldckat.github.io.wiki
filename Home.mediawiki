@@ -62,6 +62,7 @@ Installation instructions to be written:
 ===== TO-DO - General questions to answer =====
 
 * [http://www.openfoam.org/mantisbt/view.php?id=1454]
+** Suspect this is a compiler bug, because it's GCC 4.8.2, although it's the default GCC for Fedora 20...
 
 * [http://www.cfd-online.com/Forums/hardware/144936-single-i7-much-faster-than-dual-xeon-e5-2650-v3.html#post521455]
 ** [http://www.cfd-online.com/Forums/hardware/144941-windows-operating-system-multi-core-system.html#post521283]
@@ -70,6 +71,8 @@ Installation instructions to be written:
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/142863-icostructfoam-1-6ext.html#post520725]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/144714-problem-implementing-non-linear-sgs-model.html#post520703]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/144853-calculate-flow-rate-artery-geometry.html#post520698]
+* [http://www.cfd-online.com/Forums/engrid/128987-exporting-mesh-openfoam-chtmultiregion-case.html#post523013]
+** Only requires a quick look at the mesh,once the gmsh mesh is provided.
 
 * [http://www.cfd-online.com/Forums/openfoam-solving/140435-problem-cyclicami-periodic-boundaries-inside-mrf-zone.html#post519743]
 * [http://www.cfd-online.com/Forums/openfoam-solving/105533-nutkroughwallfunction-turbinesiting.html#post519510]
