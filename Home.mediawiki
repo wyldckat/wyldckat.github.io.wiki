@@ -30,6 +30,8 @@ Installation instructions to be written:
 
 ===== TO-DO - Installation related threads =====
 
+* [http://www.cfd-online.com/Forums/openfoam-installation/131366-problems-installing-pv-4-1-mpi-2-3-a.html#post521840]
+
 * [http://www.cfd-online.com/Forums/openfoam-installation/144877-problems-compiling-openfoam-2-3-x-linux-mint-16-a.html#post520903]
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/136504-paraview-not-found-when-installing-openfoam-ubuntu-14-04-a-3.html#post521615]
@@ -114,6 +116,8 @@ Installation instructions to be written:
 * [http://www.cfd-online.com/Forums/openfoam/126792-error-during-reconstructing-lagarangian-fields.html#post519560]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/143655-laminarnusselt-utility.html]
 * [https://github.com/wyldckat/solidMechanics/issues/1]
+* [http://www.cfd-online.com/Forums/openfoam-solving/94305-move-wall-refine-mesh-fluid-interface.html#post522508]
+* [http://www.cfd-online.com/Forums/openfoam/96543-mirror-results.html#post522505]
 
 
 ===== TO-DO - Mental notes regarding installation instructions =====
