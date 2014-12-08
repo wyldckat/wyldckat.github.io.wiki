@@ -9,7 +9,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 === Availability to answer questions on the CFD-Online forum ===
 
-'''Trying to answer as many questions as possible today, 8th of December, which is a holiday in Portugal.'''
+'''Don't expect answers from me before the 13th of December 2014.'''
 
 
 ==== Threads and posts I still want to answer to: ====
@@ -18,12 +18,11 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * Please feel free to check these links and to answer to them yourself!
 
 
-Ongoing:
+Ongoing: Nothing at the moment.
 
 
 
 Installation instructions to be written:
-* OpenFOAM 2.3.0 on CentOS 6.6
 * OpenFOAM 2.3.0 on openSUSE 13.2
 * OpenFOAM 2.3.0 on Fedora 21
 
