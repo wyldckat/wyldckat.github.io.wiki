@@ -30,6 +30,8 @@ Installation instructions to be written:
 
 ===== TO-DO - Installation related threads =====
 
+* [http://www.cfd-online.com/Forums/openfoam-installation/141640-2-3-0-compiling-paraview-python-mpi.html#post521829]
+
 * [http://www.cfd-online.com/Forums/openfoam-installation/131366-problems-installing-pv-4-1-mpi-2-3-a.html#post521840]
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/136504-paraview-not-found-when-installing-openfoam-ubuntu-14-04-a-3.html#post522660]
@@ -121,6 +123,7 @@ Installation instructions to be written:
 * [https://github.com/wyldckat/solidMechanics/issues/1]
 * [http://www.cfd-online.com/Forums/openfoam-solving/94305-move-wall-refine-mesh-fluid-interface.html#post522508]
 * [http://www.cfd-online.com/Forums/openfoam/96543-mirror-results.html#post522505]
+* [http://www.cfd-online.com/Forums/openfoam-meshing/140498-how-use-terrainblockmesher-meshing-complex-terrain.html#post521967]
 
 
 ===== TO-DO - Mental notes regarding installation instructions =====
