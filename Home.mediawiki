@@ -18,7 +18,8 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * Please feel free to check these links and to answer to them yourself!
 
 
-Ongoing: Nothing at the moment.
+Ongoing:
+* [http://www.cfd-online.com/Forums/openfoam/126652-conjugate-heat-transfer-openfoam-3.html#post522427]
 
 
 
@@ -70,7 +71,6 @@ Installation instructions to be written:
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/142863-icostructfoam-1-6ext.html#post520725]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/144714-problem-implementing-non-linear-sgs-model.html#post520703]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/144853-calculate-flow-rate-artery-geometry.html#post520698]
-* [http://www.cfd-online.com/Forums/openfoam/126652-conjugate-heat-transfer-openfoam-3.html#post522427]
 
 * [http://www.cfd-online.com/Forums/openfoam-solving/140435-problem-cyclicami-periodic-boundaries-inside-mrf-zone.html#post519743]
 * [http://www.cfd-online.com/Forums/openfoam-solving/105533-nutkroughwallfunction-turbinesiting.html#post519510]
@@ -109,7 +109,6 @@ Installation instructions to be written:
 * [http://www.cfd-online.com/Forums/openfoam-solving/111926-questions-dynamictopofvmesh-3.html#post514642]
 ** [http://www.cfd-online.com/Forums/openfoam-solving/111926-questions-dynamictopofvmesh-4.html#post515088]
 * [http://www.cfd-online.com/Forums/openfoam/143455-allrun-not-working-failed-cant-open-bin-tools-runfunctions.html#post515966]
-* [http://www.cfd-online.com/Forums/openfoam/126652-conjugate-heat-transfer-openfoam-3.html#post517129]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/130191-plot-over-line-question.html#post517137]
 * [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/142789-crash-shm.html#post518372]
 * [http://www.cfd-online.com/Forums/openfoam-solving/140435-problem-cyclicami-periodic-boundaries-inside-mrf-zone.html#post518277]
