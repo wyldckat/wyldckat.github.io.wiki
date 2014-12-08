@@ -54,6 +54,8 @@ Installation instructions to be written:
 
 ===== TO-DO - General questions to answer =====
 
+* [http://www.openfoam.org/mantisbt/view.php?id=1454]
+
 * [http://www.cfd-online.com/Forums/hardware/144936-single-i7-much-faster-than-dual-xeon-e5-2650-v3.html#post521455]
 ** [http://www.cfd-online.com/Forums/hardware/144941-windows-operating-system-multi-core-system.html#post521283]
 * [http://www.cfd-online.com/Forums/openfoam-post-processing/116371-sampledict-controldict-2.html#post520710]
