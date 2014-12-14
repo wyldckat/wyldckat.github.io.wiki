@@ -62,7 +62,6 @@ Installation instructions to be written:
 ===== TO-DO - General questions to answer =====
 
 
-* [http://www.cfd-online.com/Forums/hardware/144941-windows-operating-system-multi-core-system.html#post521283]
 * [http://www.cfd-online.com/Forums/openfoam-post-processing/116371-sampledict-controldict-2.html#post520710]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/78541-surfacescalarfield-into-volumescalarfield.html#post520738]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/142863-icostructfoam-1-6ext.html#post520725]
@@ -129,6 +128,7 @@ Installation instructions to be written:
 * [http://www.cfd-online.com/Forums/openfoam-pre-processing/142063-toposetdict-mesh-another-software.html#post523625]
 * [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/85322-controlling-y-values-snappyhexmesh-3.html#post523737]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/145815-different-mesh-fields-error.html]
+* [http://www.cfd-online.com/Forums/openfoam-programming-development/143825-how-exploit-sgs-kinetic-energy-smagorinsky-model-les.html#post523857]
 
 * [http://www.cfd-online.com/Forums/openfoam-bugs/144797-blockmesh-no-spellcheck-converttometers.html]
 ** Report to the bug tracker...
