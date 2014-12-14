@@ -30,9 +30,6 @@ Installation instructions to be written:
 
 ===== TO-DO - Installation related threads =====
 
-* [http://www.cfd-online.com/Forums/openfoam-installation/145325-openfoam-installation-centos-6-4-a.html#post522205]
-
-* [http://www.cfd-online.com/Forums/openfoam-installation/141640-2-3-0-compiling-paraview-python-mpi.html#post521829]
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/131366-problems-installing-pv-4-1-mpi-2-3-a.html#post521840]
 
