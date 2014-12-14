@@ -61,12 +61,6 @@ Installation instructions to be written:
 
 ===== TO-DO - General questions to answer =====
 
-* [http://www.cfd-online.com/Forums/openfoam-solving/140435-problem-cyclicami-periodic-boundaries-inside-mrf-zone.html#post523314]
-* [http://www.cfd-online.com/Forums/openfoam/126652-conjugate-heat-transfer-openfoam-3.html#post523093]
-* [http://www.cfd-online.com/Forums/openfoam-pre-processing/131044-oscillating-cylinder-dynamic-mesh-4.html#post523351]
-
-* [http://www.openfoam.org/mantisbt/view.php?id=1454]
-** Suspect this is a compiler bug, because it's GCC 4.8.2, although it's the default GCC for Fedora 20...
 
 * [http://www.cfd-online.com/Forums/hardware/144936-single-i7-much-faster-than-dual-xeon-e5-2650-v3.html#post521455]
 ** [http://www.cfd-online.com/Forums/hardware/144941-windows-operating-system-multi-core-system.html#post521283]
@@ -75,8 +69,11 @@ Installation instructions to be written:
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/142863-icostructfoam-1-6ext.html#post520725]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/144714-problem-implementing-non-linear-sgs-model.html#post520703]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/144853-calculate-flow-rate-artery-geometry.html#post520698]
-* [http://www.cfd-online.com/Forums/engrid/128987-exporting-mesh-openfoam-chtmultiregion-case.html#post523013]
-** Only requires a quick look at the 2 meshes
+
+* [http://www.cfd-online.com/Forums/openfoam/126652-conjugate-heat-transfer-openfoam-3.html#post523093]
+** Need to do a deeper analysis of y+ and infinite wall example and fluid flow with and without boundary layer.
+* [http://www.cfd-online.com/Forums/openfoam-pre-processing/131044-oscillating-cylinder-dynamic-mesh-4.html#post523351]
+** Still need to check why the scenario 2 failed.
 
 * [http://www.cfd-online.com/Forums/openfoam-solving/140435-problem-cyclicami-periodic-boundaries-inside-mrf-zone.html#post519743]
 * [http://www.cfd-online.com/Forums/openfoam-solving/105533-nutkroughwallfunction-turbinesiting.html#post519510]
