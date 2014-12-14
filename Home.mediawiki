@@ -35,6 +35,7 @@ Installation instructions to be written:
 
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/113806-incomplete-installation-openfoam-2-1-1-ubuntu-12-10-a.html#post519346]
+** Needs offline instructions for Ubuntu packages...
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/92293-paraview-compilation-error-openfoam-1-6-ext.html#post517639]
 
