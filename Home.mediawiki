@@ -129,6 +129,9 @@ Installation instructions to be written:
 * [http://www.cfd-online.com/Forums/openfoam-meshing/140498-how-use-terrainblockmesher-meshing-complex-terrain.html#post521967]
 * [http://www.cfd-online.com/Forums/openfoam-pre-processing/142063-toposetdict-mesh-another-software.html#post523625]
 
+* [http://www.cfd-online.com/Forums/openfoam-bugs/144797-blockmesh-no-spellcheck-converttometers.html]
+** Report to the bug tracker...
+
 
 ===== TO-DO - Mental notes regarding installation instructions =====
 * [http://www.cfd-online.com/Forums/openfoam-installation/127815-foam-extend-3-0-installation.html#post483525]
