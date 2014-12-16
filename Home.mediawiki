@@ -23,7 +23,6 @@ Ongoing: Nothing at the moment.
 
 
 Installation instructions to be written:
-* OpenFOAM 2.3.0 on openSUSE 13.2
 * OpenFOAM 2.3.0 on Fedora 21
 * OpenFOAM 2.3.1: copy-paste-rename 2.3.0 to 2.3.1
 
