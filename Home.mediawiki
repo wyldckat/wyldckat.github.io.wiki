@@ -23,7 +23,8 @@ Ongoing: Nothing at the moment.
 
 
 Installation instructions to be written:
-* OpenFOAM 2.3.1: copy-paste-rename 2.3.0 to 2.3.1
+* http://openfoamwiki.net/index.php/Installation/Linux/OpenFOAM-2.3.1/CentOS_SL_RHEL
+** Adapt to use GCC 4.8.3, instead of 4.8.1
 
 
 ===== TO-DO - Installation related threads =====
