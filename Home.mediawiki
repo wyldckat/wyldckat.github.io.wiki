@@ -121,7 +121,6 @@ Installation instructions to be written:
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/145815-different-mesh-fields-error.html]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/143825-how-exploit-sgs-kinetic-energy-smagorinsky-model-les.html#post523857]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/145761-flameletfoam.html#post524908]
-* [http://www.cfd-online.com/Forums/openfoam-meshing-open/143932-openfoam-too-fussy-about-non-orthoganal-meshes.html]
 
 * [http://www.cfd-online.com/Forums/openfoam-bugs/144797-blockmesh-no-spellcheck-converttometers.html]
 ** Report to the bug tracker...
