@@ -25,6 +25,12 @@ Ongoing:
 
 ===== TO-DO - Installation related threads =====
 
+* [http://www.cfd-online.com/Forums/openfoam-installation/135658-openfoam-2-3-0-installation-rhel-5-a-2.html#post525074]
+
+* [http://www.cfd-online.com/Forums/openfoam-installation/145406-installation-openfoam-2-3-0-2-3-x-rhel-5-8-without-root-permissions.html#post525055]
+
+* [http://www.cfd-online.com/Forums/openfoam-installation/145938-problem-openfoam-vmwarefusio-osx-maverick-vmware-workstation-win-8-1-a.html#post524329]
+** Need to reproduce the idiot error that Ubuntu 14.10 has got... going to be difficult...
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/136504-paraview-not-found-when-installing-openfoam-ubuntu-14-04-a-3.html#post522660]
 
@@ -119,6 +125,19 @@ Ongoing:
 
 * [http://www.cfd-online.com/Forums/openfoam-bugs/144797-blockmesh-no-spellcheck-converttometers.html]
 ** Report to the bug tracker...
+
+* [http://www.cfd-online.com/Forums/openfoam-installation/130711-reinstalled-openfoam-getting-wmake-error-2.html#post525416]
+* [http://www.cfd-online.com/Forums/openfoam-programming-development/113915-glibc-detected-free-invalid-pointer.html#post525372]
+* [http://www.cfd-online.com/Forums/openfoam-installation/143559-install-openfoam-2-3-0-centos-7-a.html#post525371]
+* [http://www.cfd-online.com/Forums/openfoam-pre-processing/131044-oscillating-cylinder-dynamic-mesh-4.html#post525322]
+* [http://www.cfd-online.com/Forums/engrid/128987-exporting-mesh-openfoam-chtmultiregion-case.html#post524948]
+* [http://www.cfd-online.com/Forums/openfoam-solving/140435-problem-cyclicami-periodic-boundaries-inside-mrf-zone.html#post524878]
+* [http://www.cfd-online.com/Forums/openfoam/103931-open-mpi-fork-error.html#post524573]
+* [http://www.cfd-online.com/Forums/openfoam-programming-development/145864-how-locate-bug.html#post524469]
+* [http://www.cfd-online.com/Forums/openfoam-meshing/140498-how-use-terrainblockmesher-meshing-complex-terrain.html#post524301]
+* [http://www.cfd-online.com/Forums/openfoam-installation/144877-problems-compiling-openfoam-2-3-x-linux-mint-16-a.html#post523932]
+** See the post after that as well.
+
 
 
 ===== TO-DO - Mental notes regarding installation instructions =====
