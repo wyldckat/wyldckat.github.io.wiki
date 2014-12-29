@@ -9,7 +9,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 === Availability to answer questions on the CFD-Online forum ===
 
-'''Don't expect answers from me before the 27th of December 2014.'''
+'''Don't expect answers from me before the 30th of December 2014.'''
 
 
 ==== Threads and posts I still want to answer to: ====
@@ -18,8 +18,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * Please feel free to check these links and to answer to them yourself!
 
 
-Ongoing:
-* [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/113692-snappyhexmesh-running-out-memory-without-reason.html#post516226]
+Ongoing: Nothing at the moment.
 
 
 
