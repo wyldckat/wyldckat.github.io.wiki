@@ -18,10 +18,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * Please feel free to check these links and to answer to them yourself!
 
 
-Ongoing:
-* [http://www.cfd-online.com/Forums/openfoam-installation/136504-paraview-not-found-when-installing-openfoam-ubuntu-14-04-a-3.html#post525538]
-** Currently testing the instructions on Linux Mint 17, trying to ascertain what's going on.
-** This one is related: [http://www.cfd-online.com/Forums/openfoam-installation/144877-problems-compiling-openfoam-2-3-x-linux-mint-16-a.html#post524093]
+Ongoing: Nothing at the moment.
 
 
 ===== TO-DO - Installation related threads =====
