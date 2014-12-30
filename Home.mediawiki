@@ -24,14 +24,14 @@ Ongoing: Nothing at the moment.
 
 ===== TO-DO - Installation related threads =====
 
-* [http://www.cfd-online.com/Forums/openfoam-installation/135658-openfoam-2-3-0-installation-rhel-5-a-2.html#post525074]
 
-* [http://www.cfd-online.com/Forums/openfoam-installation/145406-installation-openfoam-2-3-0-2-3-x-rhel-5-8-without-root-permissions.html#post525055]
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/145938-problem-openfoam-vmwarefusio-osx-maverick-vmware-workstation-win-8-1-a.html#post524329]
 ** Need to reproduce the idiot error that Ubuntu 14.10 has got... going to be difficult...
 
-* [http://www.cfd-online.com/Forums/openfoam-installation/136504-paraview-not-found-when-installing-openfoam-ubuntu-14-04-a-3.html#post522660]
+
+* [http://www.cfd-online.com/Forums/openfoam-installation/136504-paraview-not-found-when-installing-openfoam-ubuntu-14-04-a-3.html#post521615]
+** Need to install Linux Mint 
 
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/113806-incomplete-installation-openfoam-2-1-1-ubuntu-12-10-a.html#post519346]
