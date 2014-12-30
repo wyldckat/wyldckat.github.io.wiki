@@ -185,6 +185,9 @@ Ongoing:
 * This should be added somewhere on the wiki:
 ** http://www.cfd-online.com/Forums/openfoam-bugs/144722-error-dsmccloud-collisions-dsmcfoam.html#post520807
 
+* [http://www.cfd-online.com/Forums/openfoam-installation/136748-uninstall-openfoam.html]
+** Aka, page describing how to uninstall OpenFOAM.
+
 * To add to the wiki:
 ** [https://github.com/nicolasedh/salomeToOpenFOAM]
 ** [https://github.com/nicolasedh/hexBlocker]
