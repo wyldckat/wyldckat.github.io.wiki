@@ -264,42 +264,33 @@ Using the same strategy as in the second approach, but this time we have symboli
     for a in processor*; do cd $a; cp -r 0 10; cd 10; rm -rf include; for b in *; do rm $b; ln -s /dev/null $b; done; cd ..; for b in $(seq 20 10 200); do cp -r 10 $b; done;  cd ..; done
     time ./Allrun && tail -n 20 log.simpleFoam
 
+Note: Don't forget to change the <tt>startFrom</tt> to <tt>startTime</tt>.
+
 * binary precision 12
-    TODO
+    Time = 200
 
-* binary precision 12 - without the symbolic links
-    TODO
+    smoothSolver:  Solving for Ux, Initial residual = 0.301514418323, Final residual = 0.0210799430004, No Iterations 3
+    smoothSolver:  Solving for Uy, Initial residual = 0.329065010371, Final residual = 0.0244799333127, No Iterations 3
+    smoothSolver:  Solving for Uz, Initial residual = 0.35676210527, Final residual = 0.0148040637249, No Iterations 3
+    GAMG:  Solving for p, Initial residual = 0.000187081561751, Final residual = 1.7519807297e-06, No Iterations 4
+    time step continuity errors : sum local = 0.745840066284, global = 0.158677017052, cumulative = 0.41773991948
+    smoothSolver:  Solving for omega, Initial residual = 0.0380601952796, Final residual = 0.00327295883791, No Iterations 2
+    smoothSolver:  Solving for k, Initial residual = 0.125940724555, Final residual = 0.0047414959129, No Iterations 3
+    ExecutionTime = 165.84 s  ClockTime = 166 s
 
-* binary precision 12 - without the symbolic links and the use "time"
-    TODO
-    
-* binary precision 12 - without the symbolic links and the use "time" and after a reboot
-    TODO
+* ascii precision 12
+    Time = 200
 
-* binary precision 12 - without the symbolic links and the use "time" and launched a bit after the previous one ended
-    TODO
+    smoothSolver:  Solving for Ux, Initial residual = 0.301514418323, Final residual = 0.0210799430004, No Iterations 3
+    smoothSolver:  Solving for Uy, Initial residual = 0.329065010371, Final residual = 0.0244799333127, No Iterations 3
+    smoothSolver:  Solving for Uz, Initial residual = 0.35676210527, Final residual = 0.0148040637249, No Iterations 3
+    GAMG:  Solving for p, Initial residual = 0.000187081561751, Final residual = 1.7519807297e-06, No Iterations 4
+    time step continuity errors : sum local = 0.745840066284, global = 0.158677017052, cumulative = 0.41773991948
+    smoothSolver:  Solving for omega, Initial residual = 0.0380601952796, Final residual = 0.00327295883791, No Iterations 2
+    smoothSolver:  Solving for k, Initial residual = 0.125940724555, Final residual = 0.0047414959129, No Iterations 3
+    ExecutionTime = 182.43 s  ClockTime = 183 s
 
-* binary precision 12 - 3rd consecutive run
-    TODO
-
-* ascii precision 12 - 1st run
-    TODO
-
-* ascii precision 12 - 2nd run
-    TODO
-
-* binary precision 12 - consecutive run after the previous ascii one
-    TODO
-
-* ascii precision 6 - consecutive run after the previous binary one
-    TODO
-
-* ascii precision 6 - consecutive run after the previous ascii one, but with write interval at 1000, i.e. no writes
-    TODO
-
-* binary precision 6 - consecutive run after the previous ascii one, but with write interval at 1000, i.e. no writes
-    TODO
 
 '''Conclusion''':
-* TODO...
-
+* The delay seems to be related to how the data is coded to ascii.
+* It's necessary to do some basic C++ tests to assess if this is generic or OpenFOAM related only.
