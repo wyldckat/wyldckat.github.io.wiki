@@ -21,7 +21,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 Ongoing:
 * [http://www.cfd-online.com/Forums/openfoam-installation/136504-paraview-not-found-when-installing-openfoam-ubuntu-14-04-a-3.html#post525538]
 ** Currently testing the instructions on Linux Mint 17, trying to ascertain what's going on.
-
+** This one is related: [http://www.cfd-online.com/Forums/openfoam-installation/144877-problems-compiling-openfoam-2-3-x-linux-mint-16-a.html#post524093]
 
 
 ===== TO-DO - Installation related threads =====
@@ -45,15 +45,18 @@ Ongoing:
 * [http://www.cfd-online.com/Forums/openfoam-installation/135094-complile-doxygen-source-guide-foam-extend-3-0-a.html]
 ** Takes a long time to figure this out and test it.
 
+* [http://www.cfd-online.com/Forums/openfoam-installation/144476-foamyhexmeshtools-openfoam-2-3-0-a.html]
+** I'm curious about this one...
+
 
 ===== TO-DO - General questions to answer =====
 
 
+* [http://www.cfd-online.com/Forums/openfoam-pre-processing/131044-oscillating-cylinder-dynamic-mesh-4.html#post523351]
+** Still need to check why the scenario 2 failed.
 
 * [http://www.cfd-online.com/Forums/openfoam/126652-conjugate-heat-transfer-openfoam-3.html#post523093]
 ** Need to do a deeper analysis of y+ and infinite wall example and fluid flow with and without boundary layer.
-* [http://www.cfd-online.com/Forums/openfoam-pre-processing/131044-oscillating-cylinder-dynamic-mesh-4.html#post523351]
-** Still need to check why the scenario 2 failed.
 
 * [http://www.cfd-online.com/Forums/openfoam-paraview/144853-calculate-flow-rate-artery-geometry.html#post520698]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/144714-problem-implementing-non-linear-sgs-model.html#post520703]
