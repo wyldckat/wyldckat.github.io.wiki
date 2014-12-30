@@ -294,3 +294,49 @@ Note: Don't forget to change the <tt>startFrom</tt> to <tt>startTime</tt>.
 '''Conclusion''':
 * The delay seems to be related to how the data is coded to ascii.
 * It's necessary to do some basic C++ tests to assess if this is generic or OpenFOAM related only.
+
+
+= Fifth approach =
+
+Using the same strategy as in the second approach, but written every iteration and to stop at 50 iterations, since it will use up a lot of disk space.
+
+    rm -rf processor*/[1-9]* && rm log.simpleFoam
+    time ./Allrun && tail -n 20 log.simpleFoam
+
+Note: Don't forget to change the <tt>startFrom</tt> to <tt>startTime</tt>.
+
+* ascii precision 12
+    Time = 50
+
+    smoothSolver:  Solving for Ux, Initial residual = 0.00460969055496, Final residual = 0.000265880736179, No Iterations 4
+    smoothSolver:  Solving for Uy, Initial residual = 0.0625085845313, Final residual = 0.00338121875257, No Iterations 4
+    smoothSolver:  Solving for Uz, Initial residual = 0.0709078537671, Final residual = 0.00674492777744, No Iterations 3
+    GAMG:  Solving for p, Initial residual = 0.201599409438, Final residual = 0.00191658365529, No Iterations 4
+    time step continuity errors : sum local = 0.000384682643061, global = 5.11082646854e-05, cumulative = 0.00279829505137
+    smoothSolver:  Solving for omega, Initial residual = 0.00127385565228, Final residual = 9.34182147613e-05, No Iterations 2
+    smoothSolver:  Solving for k, Initial residual = 0.0231239390257, Final residual = 0.00208249296403, No Iterations 2
+    ExecutionTime = 86.62 s  ClockTime = 88 s
+
+* binary precision 12
+    Time = 50
+
+    smoothSolver:  Solving for Ux, Initial residual = 0.00460969055496, Final residual = 0.000265880736179, No Iterations 4
+    smoothSolver:  Solving for Uy, Initial residual = 0.0625085845313, Final residual = 0.00338121875257, No Iterations 4
+    smoothSolver:  Solving for Uz, Initial residual = 0.0709078537671, Final residual = 0.00674492777744, No Iterations 3
+    GAMG:  Solving for p, Initial residual = 0.201599409438, Final residual = 0.00191658365529, No Iterations 4
+    time step continuity errors : sum local = 0.000384682643061, global = 5.11082646854e-05, cumulative = 0.00279829505137
+    smoothSolver:  Solving for omega, Initial residual = 0.00127385565228, Final residual = 9.34182147613e-05, No Iterations 2
+    smoothSolver:  Solving for k, Initial residual = 0.0231239390257, Final residual = 0.00208249296403, No Iterations 2
+    ExecutionTime = 42.7 s  ClockTime = 44 s
+
+
+As for disk space taken up by each mode:
+
+   du -csh processor*
+
+* ascii 12 used 3.1 GB
+* binary used 1.6 GB
+* Keep in mind that both have the mesh in ascii format.
+
+'''Conclusion''':
+* ascii took roughly twice as long to run than binary... Definitely need to test raw C++ file storage.
