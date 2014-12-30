@@ -505,3 +505,9 @@ Bonus test - what about compression? Here's a quick test:
     real    0m2.689s
     user    0m2.650s
     sys     0m0.037s
+
+    ll test.*
+    -rw-rw-r--. 1 ofuser ofuser  2452385 Dec 30 19:14 test.ascii.gz
+    -rw-rw-r--. 1 ofuser ofuser 29881711 Dec 30 19:14 test.ascii_sprintf_f.gz
+    -rw-rw-r--. 1 ofuser ofuser  2452395 Dec 30 19:14 test.ascii_sprintf_g.gz
+    -rw-rw-r--. 1 ofuser ofuser 27629527 Dec 30 19:14 test.binary.gz
