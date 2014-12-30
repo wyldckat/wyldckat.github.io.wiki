@@ -376,9 +376,9 @@ Using the same strategy as in the second approach, but this time we have symboli
     smoothSolver:  Solving for omega, Initial residual = 8.32190697675e-05, Final residual = 6.09268764894e-06, No Iterations 3
     smoothSolver:  Solving for k, Initial residual = 0.00128525083497, Final residual = 0.000116051904429, No Iterations 3
     ExecutionTime = 456.22 s  ClockTime = 459 s
-    
-* ascii precision 6 - consecutive run after the previous binary one
 
+* ascii precision 6 - consecutive run after the previous binary one
+    
     Time = 200
 
     smoothSolver:  Solving for Ux, Initial residual = 0.000296412, Final residual = 1.64279e-05, No Iterations 4
@@ -389,7 +389,7 @@ Using the same strategy as in the second approach, but this time we have symboli
     smoothSolver:  Solving for omega, Initial residual = 8.32191e-05, Final residual = 6.09269e-06, No Iterations 3
     smoothSolver:  Solving for k, Initial residual = 0.00128525, Final residual = 0.000116052, No Iterations 3
     ExecutionTime = 472.36 s  ClockTime = 475 s
-    
+
 * ascii precision 6 - consecutive run after the previous ascii one, but with write interval at 1000, i.e. no writes
     
     Time = 200
@@ -402,7 +402,7 @@ Using the same strategy as in the second approach, but this time we have symboli
     smoothSolver:  Solving for omega, Initial residual = 8.32191e-05, Final residual = 6.09269e-06, No Iterations 3
     smoothSolver:  Solving for k, Initial residual = 0.00128525, Final residual = 0.000116052, No Iterations 3
     ExecutionTime = 466.91 s  ClockTime = 469 s
-    
+
 * binary precision 6 - consecutive run after the previous ascii one, but with write interval at 1000, i.e. no writes
     
     Time = 200
