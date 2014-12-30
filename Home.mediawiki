@@ -33,11 +33,6 @@ Ongoing:
 
 
 
-
-* [http://www.cfd-online.com/Forums/openfoam-installation/113806-incomplete-installation-openfoam-2-1-1-ubuntu-12-10-a.html#post519346]
-** Needs offline instructions for Ubuntu packages...
-
-
 * [http://www.cfd-online.com/Forums/openfoam-installation/142846-i-think-i-made-mistake-bashrc-file.html#post514685]
 ** HelyxOS not working on Ubuntu 14.04?
 
