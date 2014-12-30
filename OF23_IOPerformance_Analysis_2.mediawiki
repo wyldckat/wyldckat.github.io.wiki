@@ -340,3 +340,168 @@ As for disk space taken up by each mode:
 
 '''Conclusion''':
 * ascii took roughly twice as long to run than binary... Definitely need to test raw C++ file storage.
+
+
+= Sixth approach =
+
+Testing performance of raw C++ code. Reference: http://www.cplusplus.com/doc/tutorial/files/
+
+Source code files:
+* <tt>ascii.c</tt>
+    // writing on a text file
+    #include <iostream>
+    #include <fstream>
+    using namespace std;
+
+    int main () {
+      ofstream myfile ("test.ascii");
+      const int maxi=5000000;
+
+      if (myfile.is_open())
+      {
+        for(int i=0; i<maxi; i++)
+        {
+            double test = double(i)*2.12348521325;
+            myfile << test;
+        }
+        myfile.close();
+      }
+      else cout << "Unable to open file";
+      return 0;
+    }
+
+* <tt>ascii_sprintf_f.c</tt>
+    // writing on a text file
+    #include <iostream>
+    #include <fstream>
+    using namespace std;
+
+    int main () {
+      ofstream myfile ("test.ascii_sprintf_f");
+      const int maxi=5000000;
+      char buffer[200];
+
+      if (myfile.is_open())
+      {
+        for(int i=0; i<maxi; i++)
+        {
+            double test = double(i)*2.12348521325;
+            int sz = sprintf(buffer, "%f", test);
+            myfile.write(buffer,sz);
+        }
+        myfile.close();
+      }
+      else cout << "Unable to open file";
+      return 0;
+    }
+
+* <tt>ascii_sprintf_g.c</tt>
+    // writing on a text file
+    #include <iostream>
+    #include <fstream>
+    using namespace std;
+
+    int main () {
+      ofstream myfile ("test.ascii_sprintf_g");
+      const int maxi=5000000;
+      char buffer[200];
+
+      if (myfile.is_open())
+      {
+        for(int i=0; i<maxi; i++)
+        {
+            double test = double(i)*2.12348521325;
+            int sz = sprintf(buffer, "%g", test);
+            myfile.write(buffer,sz);
+        }
+        myfile.close();
+      }
+      else cout << "Unable to open file";
+      return 0;
+    }
+
+* <tt>binary.c</tt>
+    // writing on a text file
+    #include <iostream>
+    #include <fstream>
+    using namespace std;
+
+    int main () {
+      ofstream myfile ("test.binary", ios::binary);
+      const int maxi=5000000;
+
+      if (myfile.is_open())
+      {
+        for(int i=0; i<maxi; i++)
+        {
+            double test = double(i)*2.12348521325;
+            myfile.write((char *)&test,sizeof(double));
+        }
+        myfile.close();
+      }
+      else cout << "Unable to open file";
+      return 0;
+    }
+
+Commands to use these two:
+    g++ ascii.c -o ascii
+    g++ ascii_sprintf_f.c -o ascii_sprintf_f
+    g++ ascii_sprintf_g.c -o ascii_sprintf_g
+    g++ binary.c -o binary
+    time ./ascii
+    time ./ascii_sprintf_f
+    time ./ascii_sprintf_g
+    time ./binary
+
+Resulting timings:
+    time ./ascii
+    real    0m3.102s
+    user    0m3.047s
+    sys     0m0.054s
+
+    time ./ascii_sprintf_f
+    real    0m3.911s
+    user    0m3.839s
+    sys     0m0.070s
+
+    time ./ascii_sprintf_g
+    real    0m2.609s
+    user    0m2.558s
+    sys     0m0.051s
+
+    time ./binary
+    real    0m0.142s
+    user    0m0.098s
+    sys     0m0.043s
+
+File sizes:
+    ll test.*
+    -rw-rw-r--. 1 ofuser ofuser 52180111 Dec 30 19:14 test.ascii
+    -rw-rw-r--. 1 ofuser ofuser 69767509 Dec 30 19:14 test.ascii_sprintf_f
+    -rw-rw-r--. 1 ofuser ofuser 52180111 Dec 30 19:14 test.ascii_sprintf_g
+    -rw-rw-r--. 1 ofuser ofuser 40000000 Dec 30 19:14 test.binary
+
+'''Conclusion''': Should have done this test first. Clearly writing in binary format is the most efficient way to do this.
+
+Bonus test - what about compression? Here's a quick test:
+    $ for a in test.*; do echo $a; time gzip $a; done
+
+    test.ascii
+    real    0m1.062s
+    user    0m1.041s
+    sys     0m0.020s
+
+    test.ascii_sprintf_f
+    real    0m6.208s
+    user    0m6.169s
+    sys     0m0.037s
+
+    test.ascii_sprintf_g
+    real    0m1.061s
+    user    0m1.044s
+    sys     0m0.016s
+
+    test.binary
+    real    0m2.689s
+    user    0m2.650s
+    sys     0m0.037s
