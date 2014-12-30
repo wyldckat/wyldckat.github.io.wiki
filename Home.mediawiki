@@ -221,11 +221,6 @@ Ongoing: Nothing at the moment.
 
 ==== Threads and posts that I want to answer sometime in the somewhat-near future: ====
 
-* [http://www.cfd-online.com/Forums/openfoam/136983-binary-gives-significant-performance-advantage-mesh-solve.html]
-** Further testing needed.
-** Testing currently being logged here: [[OF23_IOPerformance_Analysis]]
-** Need a more stable machine to test this, because mine has a non-uniform RAM distribution.
-
 # [http://www.cfd-online.com/Forums/engrid/127481-core-dump-engrid-machine-limitation.html#post467656]
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/126102-get-values-scalar-matrix.html#post468096]
 #* Need to figure out how to add to the sampling library, the ability to sample cellSet, faceSet and pointSet data.
