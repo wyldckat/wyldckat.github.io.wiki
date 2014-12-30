@@ -1,0 +1,131 @@
+Reason for this wiki page: Continuing investigation that was started in [[OF23_IOPerformance_Analysis]].
+
+Machine specs:
+* Intel i7 950
+* 24GB, 6 memory modules, DDR3 1333MHz
+* 2TB hard-drive
+
+= First approach =
+
+Using the tutorial "incompressible/simpleFoam/motorBike" from OF 2.3.1, changed to ascii and using 12 precision.
+Commented out the "functions" entry and changed write interval to 400, out of 200. This means that no writing is done.
+This case runs in parallel.
+
+Final iteration in "log.simpleFoam":
+* ascii
+    TODO
+
+* binary
+    TODO
+
+'''Conclusion''': Inconclusive.
+
+
+= Second approach =
+
+Since no writing didn't seem to affect the timing, then tried using the same binary mesh, using write interval of 10 for a 200 iteration run.
+
+    rm -rf processor*/[1-9]* && rm log.simpleFoam
+    ./Allrun && tail -n 20 log.simpleFoam
+
+
+* ascii precision 12
+    TODO
+
+* binary precision 6
+    TODO
+
+* ascii precision 6
+    TODO
+
+* ascii precision 8
+    TODO
+
+* ascii precision 10
+    TODO
+
+* ascii precision 12
+    TODO
+
+* binary precision 12
+    TODO
+
+* binary precision 6    
+    TODO
+
+* ascii precision 12
+    TODO
+
+* ascii precision 16
+    TODO
+
+'''Conclusion''': TODO
+
+
+= Third approach =
+
+Using the same strategy as in the second approach, but this time the write interval is set to 400, so that it never writes the solution fields to disk.
+
+    rm -rf processor*/[1-9]* && rm log.simpleFoam
+    time ./Allrun && tail -n 20 log.simpleFoam
+
+* ascii precision 12
+    TODO
+
+* binary precision 12
+    TODO
+
+* binary precision 12 - with "solverPerformance 0" in "$WM_PROJECT_DIR/etc/controlDict", i.e. minimal output to log file
+    TODO
+
+
+'''Conclusion''': TODO
+
+
+= Fourth approach =
+
+Using the same strategy as in the second approach, but this time we have symbolic links that preemptively point to "/dev/null" for each time snapshot.
+
+    rm -rf processor*/[1-9]* && rm log.simpleFoam
+    for a in processor*; do cd $a; cp -r 0 10; cd 10; rm -rf include; for b in *; do rm $b; ln -s /dev/null $b; done; cd ..; for b in $(seq 20 10 200); do cp -r 10 $b; done;  cd ..; done
+    time ./Allrun && tail -n 20 log.simpleFoam
+
+* binary precision 12
+    TODO
+
+* binary precision 12 - without the symbolic links
+    TODO
+
+* binary precision 12 - without the symbolic links and the use "time"
+    TODO
+    
+* binary precision 12 - without the symbolic links and the use "time" and after a reboot
+    TODO
+
+* binary precision 12 - without the symbolic links and the use "time" and launched a bit after the previous one ended
+    TODO
+
+* binary precision 12 - 3rd consecutive run
+    TODO
+
+* ascii precision 12 - 1st run
+    TODO
+
+* ascii precision 12 - 2nd run
+    TODO
+
+* binary precision 12 - consecutive run after the previous ascii one
+    TODO
+
+* ascii precision 6 - consecutive run after the previous binary one
+    TODO
+
+* ascii precision 6 - consecutive run after the previous ascii one, but with write interval at 1000, i.e. no writes
+    TODO
+
+* binary precision 6 - consecutive run after the previous ascii one, but with write interval at 1000, i.e. no writes
+    TODO
+
+'''Conclusion''':
+* TODO...
+
