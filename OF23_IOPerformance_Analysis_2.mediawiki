@@ -249,7 +249,11 @@ Using the same strategy as in the second approach, but this time the write inter
     ExecutionTime = 164.8 s  ClockTime = 165 s
 
 
-'''Conclusion''': TODO
+'''Conclusion''':
+
+* <tt>runTimeModifiable</tt> seems to have a very small effect on performance.
+* Showing and storing the solver performance does not see to affect performance.
+* So far, the problem does seem to have to do with ascii vs binary storage in files.
 
 
 = Fourth approach =
