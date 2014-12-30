@@ -184,7 +184,18 @@ Since no writing didn't seem to affect the timing, then tried using the same asc
     ExecutionTime = 186.19 s  ClockTime = 186 s
 
 
-'''Conclusion''': TODO
+'''Conclusion''':
+
+* Results are more consistent, when compared to [[OF23_IOPerformance_Analysis]]. Clearly the other machine has stability issues, as reported at the end of that page.
+* Clearly there is a large gap between ~166s in binary vs ~184s in ascii. This will be analysed in more detail in the following steps.
+
+As for disk space taken up by each mode:
+
+   du -csh processor*
+
+* ascii 16 used 1.6GB
+* binary used 692MB
+* Keep in mind that both have the mesh in ascii format.
 
 
 = Third approach =
