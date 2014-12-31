@@ -9,7 +9,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 === Availability to answer questions on the CFD-Online forum ===
 
-'''Don't expect answers from me before the 30th of December 2014.'''
+'''Currently trying to sort out all of the threads I have on my TO-DO list... and I only have till the 2nd of January to do it.'''
 
 
 ==== Threads and posts I still want to answer to: ====
@@ -18,12 +18,12 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * Please feel free to check these links and to answer to them yourself!
 
 
-Ongoing: Nothing at the moment.
+Ongoing:
+* [http://www.cfd-online.com/Forums/openfoam-pre-processing/131044-oscillating-cylinder-dynamic-mesh-4.html#post523351]
+** Still need to check why the scenario 2 failed.
 
 
 ===== TO-DO - Installation related threads =====
-
-* [http://www.cfd-online.com/Forums/openfoam-installation/146513-of2-3-1-os13-2-trying-use-dummy-pstream-library.html#post525606]
 
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/145938-problem-openfoam-vmwarefusio-osx-maverick-vmware-workstation-win-8-1-a.html#post524329]
@@ -50,8 +50,6 @@ Ongoing: Nothing at the moment.
 ===== TO-DO - General questions to answer =====
 
 
-* [http://www.cfd-online.com/Forums/openfoam-pre-processing/131044-oscillating-cylinder-dynamic-mesh-4.html#post523351]
-** Still need to check why the scenario 2 failed.
 
 * [http://www.cfd-online.com/Forums/openfoam/126652-conjugate-heat-transfer-openfoam-3.html#post523093]
 ** Need to do a deeper analysis of y+ and infinite wall example and fluid flow with and without boundary layer.
