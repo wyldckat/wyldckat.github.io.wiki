@@ -131,6 +131,7 @@ Ongoing:
 * [http://www.cfd-online.com/Forums/openfoam-installation/144877-problems-compiling-openfoam-2-3-x-linux-mint-16-a.html#post523932]
 ** See the post after that as well.
 
+* [http://www.cfd-online.com/Forums/openfoam-solving/117172-what-does-message-mean-duration-pickling-0-0856988430023-too-long.html#post525708]
 
 
 ===== TO-DO - Mental notes regarding installation instructions =====
