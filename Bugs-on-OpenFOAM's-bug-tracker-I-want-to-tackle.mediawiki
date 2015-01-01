@@ -1,66 +1,69 @@
 The following is a list of interesting bugs I want to try and have a look into them.
 
-# [http://www.openfoam.org/mantisbt/view.php?id=1450]
-# [http://www.openfoam.org/mantisbt/view.php?id=1443]
-# [http://www.openfoam.org/mantisbt/view.php?id=1428]
-# [http://www.openfoam.org/mantisbt/view.php?id=1427]
-# [http://www.openfoam.org/mantisbt/view.php?id=1438]
-# [http://www.openfoam.org/mantisbt/view.php?id=1432]
-# [http://www.openfoam.org/mantisbt/view.php?id=1416]
-# [http://www.openfoam.org/mantisbt/view.php?id=1406]
-# [http://www.openfoam.org/mantisbt/view.php?id=1403]
-# [http://www.openfoam.org/mantisbt/view.php?id=1402]
-# [http://www.openfoam.org/mantisbt/view.php?id=1400]
-# [http://www.openfoam.org/mantisbt/view.php?id=1349]
-# [http://www.openfoam.org/mantisbt/view.php?id=1392]
-# [http://www.openfoam.org/mantisbt/view.php?id=1387]
-# [http://www.openfoam.org/mantisbt/view.php?id=1379]
-# [http://www.openfoam.org/mantisbt/view.php?id=1372]
-# [http://www.openfoam.org/mantisbt/view.php?id=1377]
-#* Same goes from some other applications that were reported as working to be able to do so.
+= Wiki =
+
 # [http://www.openfoam.org/mantisbt/view.php?id=1350]
 #* [http://openfoamwiki.net/index.php/OpenFOAM_guide/Programmer%27s_Guide_Errata]
-# [http://www.openfoam.org/mantisbt/view.php?id=1348]
-# [http://www.openfoam.org/mantisbt/view.php?id=1339]
-# [http://www.openfoam.org/mantisbt/view.php?id=1337]
-# [http://www.openfoam.org/mantisbt/view.php?id=1301]
-# [http://www.openfoam.org/mantisbt/view.php?id=1336]
-# [http://www.openfoam.org/mantisbt/view.php?id=1331]
-# [http://www.openfoam.org/mantisbt/view.php?id=1324]
-# [http://www.openfoam.org/mantisbt/view.php?id=1147]
-# [http://www.openfoam.org/mantisbt/view.php?id=1270]
-#* Related: [http://www.openfoam.org/mantisbt/view.php?id=688]
-# [http://www.openfoam.org/mantisbt/view.php?id=1245]
-# [http://www.openfoam.org/mantisbt/view.php?id=1227]
+
+
+= Need to review some details =
+These issues need some more details confirmed on what they're about, which can be done fairly quickly.
+
+# [http://www.openfoam.org/mantisbt/view.php?id=1432]
+# [http://www.openfoam.org/mantisbt/view.php?id=1406]
+# [http://www.openfoam.org/mantisbt/view.php?id=1402]
+# [http://www.openfoam.org/mantisbt/view.php?id=1392]
+# [http://www.openfoam.org/mantisbt/view.php?id=1372]
 # [http://www.openfoam.org/mantisbt/view.php?id=1215]
 # [http://www.openfoam.org/mantisbt/view.php?id=1205]
 # [http://www.openfoam.org/mantisbt/view.php?id=1207]
 # [http://www.openfoam.org/mantisbt/view.php?id=1201]
 # [http://www.openfoam.org/mantisbt/view.php?id=1187]
 #* Possibly already solved in -dev?
-# [http://www.openfoam.org/mantisbt/view.php?id=1140]
-# [http://www.openfoam.org/mantisbt/view.php?id=1167]
-# [http://www.openfoam.org/mantisbt/view.php?id=1158]
 # [http://www.openfoam.org/mantisbt/view.php?id=924]
+#* This one is about Lagrangian particles getting lost... possibly due to binary vs ascii issue?
+# [http://www.openfoam.org/mantisbt/view.php?id=1148]
+# [http://www.openfoam.org/mantisbt/view.php?id=949]
+# [http://www.openfoam.org/mantisbt/view.php?id=774]
+#* Need to assess if this is still a problem or not...
+# [http://www.openfoam.org/mantisbt/view.php?id=777]
+#* Need to check if this is already fixed...
+# [http://www.openfoam.org/mantisbt/view.php?id=764]
+# [http://www.openfoam.org/mantisbt/view.php?id=758]
+#* Seems familiar...
+# [http://www.openfoam.org/mantisbt/view.php?id=452]
+
+
+= Bugs that need preliminary diagnosis =
+
+These will take some considerable time to do.
+
+# [http://www.openfoam.org/mantisbt/view.php?id=1450]
+# [http://www.openfoam.org/mantisbt/view.php?id=1443]
+# [http://www.openfoam.org/mantisbt/view.php?id=1427]
+# [http://www.openfoam.org/mantisbt/view.php?id=1438]
+# [http://www.openfoam.org/mantisbt/view.php?id=1416]
+# [http://www.openfoam.org/mantisbt/view.php?id=1403]
+# [http://www.openfoam.org/mantisbt/view.php?id=1400]
+# [http://www.openfoam.org/mantisbt/view.php?id=1379]
+# [http://www.openfoam.org/mantisbt/view.php?id=1348]
+# [http://www.openfoam.org/mantisbt/view.php?id=1339]
+# [http://www.openfoam.org/mantisbt/view.php?id=1324]
+# [http://www.openfoam.org/mantisbt/view.php?id=1147]
+# [http://www.openfoam.org/mantisbt/view.php?id=1245]
+# [http://www.openfoam.org/mantisbt/view.php?id=1140]
+# [http://www.openfoam.org/mantisbt/view.php?id=1158]
 # [http://www.openfoam.org/mantisbt/view.php?id=895]
 # [http://www.openfoam.org/mantisbt/view.php?id=1023]
-# [http://www.openfoam.org/mantisbt/view.php?id=1139]
-# [http://www.openfoam.org/mantisbt/view.php?id=1148]
-# [http://www.openfoam.org/mantisbt/view.php?id=802]
-# [http://www.openfoam.org/mantisbt/view.php?id=1145]
 # [http://www.openfoam.org/mantisbt/view.php?id=1143]
 # [http://www.openfoam.org/mantisbt/view.php?id=1112]
-# [http://www.openfoam.org/mantisbt/view.php?id=793]
 # [http://www.openfoam.org/mantisbt/view.php?id=1089]
 # [http://www.openfoam.org/mantisbt/view.php?id=1085]
 # [http://www.openfoam.org/mantisbt/view.php?id=619]
-# [http://www.openfoam.org/mantisbt/view.php?id=347]
 # [http://www.openfoam.org/mantisbt/view.php?id=1026]
 # [http://www.openfoam.org/mantisbt/view.php?id=979]
 # [http://www.openfoam.org/mantisbt/view.php?id=972]
 # [http://www.openfoam.org/mantisbt/view.php?id=970]
-# [http://www.openfoam.org/mantisbt/view.php?id=949]
-# [http://www.openfoam.org/mantisbt/view.php?id=968]
 # [http://www.openfoam.org/mantisbt/view.php?id=915]
 # [http://www.openfoam.org/mantisbt/view.php?id=815]
 #* Orphan... although I vaguely remember someone complaining about this recently on the forum...
@@ -71,24 +74,42 @@ The following is a list of interesting bugs I want to try and have a look into t
 #* Related: [http://www.openfoam.org/mantisbt/view.php?id=788]
 # [http://www.openfoam.org/mantisbt/view.php?id=885]
 #* There was one such issue related to cylindrical transformation...
-# [http://www.openfoam.org/mantisbt/view.php?id=774]
-#* Need to assess if this is still a problem or not...
-# [http://www.openfoam.org/mantisbt/view.php?id=777]
-#* Need to check if this is already fixed...
-# [http://www.openfoam.org/mantisbt/view.php?id=764]
-# [http://www.openfoam.org/mantisbt/view.php?id=758]
-#* Seems familiar...
-# [http://www.openfoam.org/mantisbt/view.php?id=746]
-#* Suggest an actual patch for this?
 # [http://www.openfoam.org/mantisbt/view.php?id=741]
 # [http://www.openfoam.org/mantisbt/view.php?id=725]
 # [http://www.openfoam.org/mantisbt/view.php?id=690]
 # [http://www.openfoam.org/mantisbt/view.php?id=685]
 #* Need to test this with the latest distros...
 # [http://www.openfoam.org/mantisbt/view.php?id=677]
-#* Seems familiar...
+#* Seems familiar... Lagrangian dynamic meshing
 # [http://www.openfoam.org/mantisbt/view.php?id=526]
-# [http://www.openfoam.org/mantisbt/view.php?id=416]
-# [http://www.openfoam.org/mantisbt/view.php?id=452]
 # [http://www.openfoam.org/mantisbt/view.php?id=252]
 # [http://www.openfoam.org/mantisbt/view.php?id=109]
+
+
+
+= Feature requests =
+
+# [http://www.openfoam.org/mantisbt/view.php?id=1428]
+# [http://www.openfoam.org/mantisbt/view.php?id=1349]
+# [http://www.openfoam.org/mantisbt/view.php?id=1387]
+# [http://www.openfoam.org/mantisbt/view.php?id=1377]
+#* Same goes from some other applications that were reported as working to be able to do so.
+# [http://www.openfoam.org/mantisbt/view.php?id=1301]
+# [http://www.openfoam.org/mantisbt/view.php?id=1336]
+# [http://www.openfoam.org/mantisbt/view.php?id=1331]
+# [http://www.openfoam.org/mantisbt/view.php?id=1270]
+#* Related: [http://www.openfoam.org/mantisbt/view.php?id=688]
+# [http://www.openfoam.org/mantisbt/view.php?id=1227]
+# [http://www.openfoam.org/mantisbt/view.php?id=1167]
+# [http://www.openfoam.org/mantisbt/view.php?id=1139]
+#* Related: [http://www.openfoam.org/mantisbt/view.php?id=802]
+# [http://www.openfoam.org/mantisbt/view.php?id=1145]
+# [http://www.openfoam.org/mantisbt/view.php?id=793]
+# [http://www.openfoam.org/mantisbt/view.php?id=347]
+#* Actually, this is just needs some code clean up and making a pull request for the contribution request.
+# [http://www.openfoam.org/mantisbt/view.php?id=968]
+# [http://www.openfoam.org/mantisbt/view.php?id=746]
+#* Suggest an actual patch for this?
+# [http://www.openfoam.org/mantisbt/view.php?id=416]
+
+
