@@ -18,7 +18,9 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * Please feel free to check these links and to answer to them yourself!
 
 
-Ongoing: Nothing at the moment.
+Ongoing:
+* [http://www.cfd-online.com/Forums/openfoam/126652-conjugate-heat-transfer-openfoam-3.html#post523093]
+** Need to do a deeper analysis of y+ and infinite wall example and fluid flow with and without boundary layer.
 
 
 ===== TO-DO - Installation related threads =====
@@ -49,8 +51,6 @@ Ongoing: Nothing at the moment.
 
 
 
-* [http://www.cfd-online.com/Forums/openfoam/126652-conjugate-heat-transfer-openfoam-3.html#post523093]
-** Need to do a deeper analysis of y+ and infinite wall example and fluid flow with and without boundary layer.
 
 * [http://www.cfd-online.com/Forums/openfoam-paraview/144853-calculate-flow-rate-artery-geometry.html#post520698]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/144714-problem-implementing-non-linear-sgs-model.html#post520703]
@@ -130,6 +130,8 @@ Ongoing: Nothing at the moment.
 ** See the post after that as well.
 
 * [http://www.cfd-online.com/Forums/openfoam-solving/117172-what-does-message-mean-duration-pickling-0-0856988430023-too-long.html#post525708]
+
+* [http://www.cfd-online.com/Forums/openfoam-programming-development/146503-understanding-about-updatecoeffs-soliddisplacementfoam.html#post525792]
 
 
 ===== TO-DO - Mental notes regarding installation instructions =====
