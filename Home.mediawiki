@@ -18,9 +18,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * Please feel free to check these links and to answer to them yourself!
 
 
-Ongoing:
-* [http://www.cfd-online.com/Forums/openfoam/126652-conjugate-heat-transfer-openfoam-3.html#post523093]
-** Need to do a deeper analysis of y+ and infinite wall example and fluid flow with and without boundary layer.
+Ongoing: Nothing at the moment.
 
 
 ===== TO-DO - Installation related threads =====
