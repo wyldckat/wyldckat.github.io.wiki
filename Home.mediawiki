@@ -24,10 +24,11 @@ Ongoing: Nothing at the moment.
 ===== TO-DO - Installation related threads =====
 
 
+
+
+The ones below require some considerable time put into them:
 * [http://www.cfd-online.com/Forums/openfoam-installation/145938-problem-openfoam-vmwarefusio-osx-maverick-vmware-workstation-win-8-1-a.html#post524329]
 ** Need to reproduce the idiot error that Ubuntu 14.10 has got... going to be difficult...
-
-
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/142846-i-think-i-made-mistake-bashrc-file.html#post514685]
 ** HelyxOS not working on Ubuntu 14.04?
@@ -43,6 +44,7 @@ Ongoing: Nothing at the moment.
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/144476-foamyhexmeshtools-openfoam-2-3-0-a.html]
 ** I'm curious about this one...
+
 
 
 ===== TO-DO - General questions to answer =====
@@ -131,6 +133,7 @@ Ongoing: Nothing at the moment.
 
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/146503-understanding-about-updatecoeffs-soliddisplacementfoam.html#post525792]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/126687-problems-adding-temperature-icofoam.html#post525804]
+
 
 
 ===== TO-DO - Mental notes regarding installation instructions =====

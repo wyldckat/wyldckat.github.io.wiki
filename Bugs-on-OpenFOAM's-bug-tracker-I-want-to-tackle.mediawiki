@@ -1,10 +1,5 @@
 The following is a list of interesting bugs I want to try and have a look into them.
 
-= Wiki =
-
-# [http://www.openfoam.org/mantisbt/view.php?id=1350]
-#* [http://openfoamwiki.net/index.php/OpenFOAM_guide/Programmer%27s_Guide_Errata]
-
 
 = Need to review some details =
 These issues need some more details confirmed on what they're about, which can be done fairly quickly.
@@ -13,7 +8,6 @@ These issues need some more details confirmed on what they're about, which can b
 # [http://www.openfoam.org/mantisbt/view.php?id=1406]
 # [http://www.openfoam.org/mantisbt/view.php?id=1402]
 # [http://www.openfoam.org/mantisbt/view.php?id=1392]
-# [http://www.openfoam.org/mantisbt/view.php?id=1372]
 # [http://www.openfoam.org/mantisbt/view.php?id=1215]
 # [http://www.openfoam.org/mantisbt/view.php?id=1205]
 # [http://www.openfoam.org/mantisbt/view.php?id=1207]
@@ -23,7 +17,6 @@ These issues need some more details confirmed on what they're about, which can b
 # [http://www.openfoam.org/mantisbt/view.php?id=924]
 #* This one is about Lagrangian particles getting lost... possibly due to binary vs ascii issue?
 # [http://www.openfoam.org/mantisbt/view.php?id=1148]
-# [http://www.openfoam.org/mantisbt/view.php?id=949]
 # [http://www.openfoam.org/mantisbt/view.php?id=774]
 #* Need to assess if this is still a problem or not...
 # [http://www.openfoam.org/mantisbt/view.php?id=777]
@@ -96,7 +89,6 @@ These will take some considerable time to do.
 #* Same goes from some other applications that were reported as working to be able to do so.
 # [http://www.openfoam.org/mantisbt/view.php?id=1301]
 # [http://www.openfoam.org/mantisbt/view.php?id=1336]
-# [http://www.openfoam.org/mantisbt/view.php?id=1331]
 # [http://www.openfoam.org/mantisbt/view.php?id=1270]
 #* Related: [http://www.openfoam.org/mantisbt/view.php?id=688]
 # [http://www.openfoam.org/mantisbt/view.php?id=1227]
