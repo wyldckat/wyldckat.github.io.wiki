@@ -51,9 +51,6 @@ The ones below require some considerable time put into them:
 
 
 
-
-* [http://www.cfd-online.com/Forums/openfoam-paraview/144853-calculate-flow-rate-artery-geometry.html#post520698]
-
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/144714-problem-implementing-non-linear-sgs-model.html#post520703]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/142863-icostructfoam-1-6ext.html#post520725]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/78541-surfacescalarfield-into-volumescalarfield.html#post520738]
