@@ -19,11 +19,14 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 
 Ongoing:
-# [http://www.cfd-online.com/Forums/openfoam-post-processing/116371-sampledict-controldict-2.html#post520710]
-#* I know this is related to a bug report... not sure which one...
 
 * openSUSE 13.1: Need to double check what packages are missing from the official page: http://www.openfoam.org/download/source.php
 ** Reference: http://www.cfd-online.com/Forums/openfoam-installation/146641-openfoam-2-3-1-compile-opensuse-12-3-needs-mpfr.html
+
+OpenFOAM-dev/src/OpenFOAM/lnInclude/uLabel.H:62:1: error: ‘UINT32_MAX’ was not declared in this scope
+make[5]: *** [CMakeFiles/PV4blockMeshReader_SM.dir/vtkPV4blockMeshReader.cxx.o] Error 1
+make[4]: *** [CMakeFiles/PV4blockMeshReader_SM.dir/all] Error 2
+make[3]: *** [all] Error 2
 
 
 
@@ -53,6 +56,8 @@ The ones below require some considerable time put into them:
 ===== TO-DO - General questions to answer =====
 
 
+# [http://www.cfd-online.com/Forums/openfoam-post-processing/116371-sampledict-controldict-2.html#post520710]
+#* I know this is related to a bug report... not sure which one...
 # [http://www.cfd-online.com/Forums/openfoam-solving/140435-problem-cyclicami-periodic-boundaries-inside-mrf-zone.html#post519743]
 # [http://www.cfd-online.com/Forums/openfoam-solving/105533-nutkroughwallfunction-turbinesiting.html#post519510]
 # [http://www.cfd-online.com/Forums/openfoam-meshing/142997-how-separate-zone-using-toposet-other-option-chtmultiregionfoam.html#post517063]
