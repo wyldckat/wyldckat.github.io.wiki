@@ -120,6 +120,7 @@ The ones below require some considerable time put into them:
 # [http://www.cfd-online.com/Forums/openfoam-solving/117172-what-does-message-mean-duration-pickling-0-0856988430023-too-long.html#post525708]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/146503-understanding-about-updatecoeffs-soliddisplacementfoam.html#post525792]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/126687-problems-adding-temperature-icofoam.html#post525804]
+# [http://www.cfd-online.com/Forums/openfoam-solving/146639-weird-results-mrf-simulation-stirred-tank-steady-state-k-w-sst-model.html#post525996]
 
 
 
