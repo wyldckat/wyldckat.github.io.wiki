@@ -20,6 +20,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 Ongoing:
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/116371-sampledict-controldict-2.html#post520710]
+#* I know this is related to a bug report... not sure which one...
 
 
 
