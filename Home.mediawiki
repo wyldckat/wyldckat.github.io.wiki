@@ -28,8 +28,9 @@ make[5]: *** [CMakeFiles/PV4blockMeshReader_SM.dir/vtkPV4blockMeshReader.cxx.o] 
 make[4]: *** [CMakeFiles/PV4blockMeshReader_SM.dir/all] Error 2
 make[3]: *** [all] Error 2
 
-* Ubuntu 12.04 GCC 4.6.3
-* Ubuntu 13.04 GCC 4.7.3
+* Ubuntu 12.04 GCC 4.6.3 - problems
+* Ubuntu 13.04 GCC 4.7.3 - problems
+* Ubuntu 14.04 GCC 4.8.2 - OK
 
 
 
