@@ -9,7 +9,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 === Availability to answer questions on the CFD-Online forum ===
 
-'''Currently trying to sort out all of the threads I have on my TO-DO list... and I only have till the 2nd of January to do it.'''
+'''Don't expect answers from me before the 10th of January.'''
 
 
 ==== Threads and posts I still want to answer to: ====
@@ -18,23 +18,14 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * Please feel free to check these links and to answer to them yourself!
 
 
-Ongoing:
+Ongoing: Nothing at the moment.
+
+
+===== TO-DO - Installation related threads =====
 
 * openSUSE 13.1: Need to double check what packages are missing from the official page: http://www.openfoam.org/download/source.php
 ** Reference: http://www.cfd-online.com/Forums/openfoam-installation/146641-openfoam-2-3-1-compile-opensuse-12-3-needs-mpfr.html
 
-OpenFOAM-dev/src/OpenFOAM/lnInclude/uLabel.H:62:1: error: ‘UINT32_MAX’ was not declared in this scope
-make[5]: *** [CMakeFiles/PV4blockMeshReader_SM.dir/vtkPV4blockMeshReader.cxx.o] Error 1
-make[4]: *** [CMakeFiles/PV4blockMeshReader_SM.dir/all] Error 2
-make[3]: *** [all] Error 2
-
-* Ubuntu 12.04 GCC 4.6.3 - problems
-* Ubuntu 13.04 GCC 4.7.3 - problems
-* Ubuntu 14.04 GCC 4.8.2 - OK
-
-
-
-===== TO-DO - Installation related threads =====
 
 The ones below require some considerable time put into them:
 * [http://www.cfd-online.com/Forums/openfoam-installation/145938-problem-openfoam-vmwarefusio-osx-maverick-vmware-workstation-win-8-1-a.html#post524329]
