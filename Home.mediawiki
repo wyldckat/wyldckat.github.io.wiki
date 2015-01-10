@@ -23,6 +23,8 @@ Ongoing: Nothing at the moment.
 
 ===== TO-DO - Installation related threads =====
 
+* Fedora 20 and foam-extend 3.1: http://www.cfd-online.com/Forums/openfoam-installation/146895-building-source-foam-extended-3-1-a.html
+
 * openSUSE 13.1: Need to double check what packages are missing from the official page: http://www.openfoam.org/download/source.php
 ** Reference: http://www.cfd-online.com/Forums/openfoam-installation/146641-openfoam-2-3-1-compile-opensuse-12-3-needs-mpfr.html
 
