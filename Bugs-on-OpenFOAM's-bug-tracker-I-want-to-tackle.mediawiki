@@ -12,9 +12,6 @@ These issues need some more details confirmed on what they're about, which can b
 # [http://www.openfoam.org/mantisbt/view.php?id=1205]
 # [http://www.openfoam.org/mantisbt/view.php?id=1207]
 # [http://www.openfoam.org/mantisbt/view.php?id=1201]
-# [http://www.openfoam.org/mantisbt/view.php?id=1187]
-#* Possibly already solved in -dev?
-#* It's the "Allwmake doc"
 # [http://www.openfoam.org/mantisbt/view.php?id=924]
 #* This one is about Lagrangian particles getting lost... possibly due to binary vs ascii issue?
 # [http://www.openfoam.org/mantisbt/view.php?id=1148]
