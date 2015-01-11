@@ -19,7 +19,6 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 
 Ongoing: Nothing at the moment.
-# [http://www.cfd-online.com/Forums/openfoam-programming-development/113915-glibc-detected-free-invalid-pointer.html#post525372]
 
 
 ===== TO-DO - Installation related threads =====
