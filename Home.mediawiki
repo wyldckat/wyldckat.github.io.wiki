@@ -109,14 +109,8 @@ The ones below require some considerable time put into them:
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/145815-different-mesh-fields-error.html]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/143825-how-exploit-sgs-kinetic-energy-smagorinsky-model-les.html#post523857]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/145761-flameletfoam.html#post524908]
-# [http://www.cfd-online.com/Forums/openfoam-installation/130711-reinstalled-openfoam-getting-wmake-error-2.html#post525416]
-# [http://www.cfd-online.com/Forums/openfoam-installation/143559-install-openfoam-2-3-0-centos-7-a.html#post525371]
-# [http://www.cfd-online.com/Forums/engrid/128987-exporting-mesh-openfoam-chtmultiregion-case.html#post524948]
 # [http://www.cfd-online.com/Forums/openfoam/103931-open-mpi-fork-error.html#post524573]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/145864-how-locate-bug.html#post524469]
-# [http://www.cfd-online.com/Forums/openfoam-solving/117172-what-does-message-mean-duration-pickling-0-0856988430023-too-long.html#post525708]
-# [http://www.cfd-online.com/Forums/openfoam-programming-development/146503-understanding-about-updatecoeffs-soliddisplacementfoam.html#post525792]
-# [http://www.cfd-online.com/Forums/openfoam-programming-development/126687-problems-adding-temperature-icofoam.html#post525804]
 # [http://www.cfd-online.com/Forums/openfoam-solving/146639-weird-results-mrf-simulation-stirred-tank-steady-state-k-w-sst-model.html#post525996]
 
 
