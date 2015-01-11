@@ -52,8 +52,6 @@ The ones below require some considerable time put into them:
 
 ===== TO-DO - General questions to answer =====
 
-# [http://www.cfd-online.com/Forums/openfoam-programming-development/146061-adding-strainrate-solver.html#post526658]
-#* Need to add this to the FAQ.
 # [http://www.cfd-online.com/Forums/openfoam-solving/117050-problems-iddes-openfoam2-1-1-a.html#post526489]
 # [http://www.cfd-online.com/Forums/openfoam-installation/145406-installation-openfoam-2-3-0-2-3-x-rhel-5-8-without-root-permissions.html#post526475]
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/101972-wallheatflux-utility-incompressible-case-2.html#post526355]
