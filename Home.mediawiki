@@ -52,8 +52,6 @@ The ones below require some considerable time put into them:
 
 ===== TO-DO - General questions to answer =====
 
-# [http://www.cfd-online.com/Forums/openfoam-installation/145406-installation-openfoam-2-3-0-2-3-x-rhel-5-8-without-root-permissions.html#post526475]
-# [http://www.cfd-online.com/Forums/openfoam-post-processing/101972-wallheatflux-utility-incompressible-case-2.html#post526355]
 # [http://www.cfd-online.com/Forums/openfoam/126666-time-temperature-dependent-viscosity.html#post526250]
 
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/116371-sampledict-controldict-2.html#post520710]
