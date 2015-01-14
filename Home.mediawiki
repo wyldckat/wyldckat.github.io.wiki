@@ -23,6 +23,9 @@ Ongoing: Nothing at the moment.
 
 ===== TO-DO - Installation related threads =====
 
+* [http://www.cfd-online.com/Forums/openfoam-installation/103805-swak4foam-4.html#post527499]
+** Need to update the pages regarding swak4Foam for the latest one.
+
 * openSUSE 13.1: Need to double check what packages are missing from the official page: http://www.openfoam.org/download/source.php
 ** Reference: http://www.cfd-online.com/Forums/openfoam-installation/146641-openfoam-2-3-1-compile-opensuse-12-3-needs-mpfr.html
 
