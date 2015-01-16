@@ -23,6 +23,9 @@ Ongoing: Nothing at the moment.
 
 ===== TO-DO - Installation related threads =====
 
+* [http://www.cfd-online.com/Forums/openfoam-installation/103805-swak4foam-4.html#post527499]
+** Need to update the pages regarding swak4Foam for the latest one.
+
 * openSUSE 13.1: Need to double check what packages are missing from the official page: http://www.openfoam.org/download/source.php
 ** Reference: http://www.cfd-online.com/Forums/openfoam-installation/146641-openfoam-2-3-1-compile-opensuse-12-3-needs-mpfr.html
 
@@ -49,6 +52,13 @@ The ones below require some considerable time put into them:
 
 
 ===== TO-DO - General questions to answer =====
+
+# [http://www.cfd-online.com/Forums/openfoam-solving/142765-viv-cylinder-using-pimpledymfoam.html#post527165]
+# [http://www.cfd-online.com/Forums/openfoam-programming-development/147007-parallel-issue-solid-particle.html#post527020]
+# [http://www.cfd-online.com/Forums/openfoam-installation/146895-building-source-foam-extended-3-1-a.html#post527066]
+# [http://www.cfd-online.com/Forums/openfoam-installation/146923-problem-openfoam-2-3-1-installation-ubuntu-14-04lts.html#post527046]
+# [http://www.cfd-online.com/Forums/openfoam-programming-development/144714-problem-implementing-non-linear-sgs-model.html#post527029]
+# [http://www.cfd-online.com/Forums/openfoam-meshing-utilities/109885-contribution-new-utility-refine-wall-layer-mesh-based-yplus-field-3.html#post527314]
 
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/116371-sampledict-controldict-2.html#post520710]
 #* I know this is related to a bug report... not sure which one...
