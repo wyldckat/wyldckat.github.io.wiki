@@ -81,6 +81,8 @@ plot sin(20*gamma), gamma = [0, 10]
 |}
 </center>
 
+As you can see from figure 8, you can almost clearly see what the ''beta'' signal is like, since the ''gamma'' signal is working a higher frequency. This is *not* what is being achieved with the experiments mentioned in the video, which is why the measurements are so probabilistic in their nature.
+
 
 = Deductions ensue =
 It then all became clearer and clearer as deductions continued one after the other:
