@@ -21,7 +21,6 @@ These issues need some more details confirmed on what they're about, which can b
 # [http://www.openfoam.org/mantisbt/view.php?id=1487]
 #* Need to report a similar bug first.
 # [http://www.openfoam.org/mantisbt/view.php?id=1432]
-# [http://www.openfoam.org/mantisbt/view.php?id=1402]
 # [http://www.openfoam.org/mantisbt/view.php?id=1392]
 # [http://www.openfoam.org/mantisbt/view.php?id=1215]
 # [http://www.openfoam.org/mantisbt/view.php?id=1205]
