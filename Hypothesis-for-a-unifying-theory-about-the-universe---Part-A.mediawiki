@@ -87,7 +87,7 @@ As you can see from figure 8, you can almost clearly see what the ''beta'' signa
 = Deductions ensue =
 It then all became clearer and clearer as deductions continued one after the other:
 # The reason why Quantum Physics is studied as it is, is precisely because there isn't technology available yet to measure this kind of information with sufficient accuracy!
-# The reasons why the electrons are currently represented by the accepted theory as density wave functions. For example, see [http://en.wikipedia.org/wiki/File:Hydrogen_Density_Plots.png Hydrogen Density Plots.png] at Wikipedia's article [http://en.wikipedia.org/wiki/Wave_function Wave function, section "Definitions (other cases)"].
+# The reasons why the electrons are currently represented as density wave functions. For example, see [http://en.wikipedia.org/wiki/File:Hydrogen_Density_Plots.png Hydrogen Density Plots.png] at Wikipedia's article [http://en.wikipedia.org/wiki/Wave_function Wave function, section "Definitions (other cases)"].
 # This means that all particles (electrons, protons, neutrons, ''etc'') have movements so fast that are only seen as density shapes of their 3D/4D very high frequency wave forms.
 # Furthermore, the harmonic waves of each particle will interact with each other in such a way that there are several levels of interaction. Inferred examples:
 ## How electrons stay within an atom and orbit around a group of protons, while staying in sync.
@@ -100,4 +100,51 @@ It then all became clearer and clearer as deductions continued one after the oth
 #* Essentially because at a lower temperature, it means that there are less added harmonic frequencies, therefore allowing for easier syncing between the low temperature materials.
 # This essentially explains what is at the core of entropy: the more entropy a system has, the more multiple harmonic groups it has got!
 # A nice explanation of what a ''harmonic group'' I'm referring to is: [https://www.youtube.com/watch?v=eC36AqL5mw8 #59: Basics of a Square Wave signal's harmonic content]
-# The 3D/4D waves I'm referring to is the fact that a 3D particle is pulsating over time, generating a frequency over time, hence the 4th dimension.
+# The 3D/4D waves I'm referring to is the fact that a 3D particle is pulsating over time, generating a frequency over time, hence the 4th dimension. Here's a nice example of a simulation of the electron density waves for a water molecule: [https://www.youtube.com/watch?v=qn9BHf9pCj8 Electron density of a water molecule]
+
+And I could go on and on, but I prefer to go onto the next topic.
+
+
+= Stretching these deductions into a theory =
+Electromagnetism, gravity, electromagnetic waves, photons and so on are apparently the results of how certain levels of how harmonic groups interact with each other, which is why some are stronger than others, depending on the distances. And that when we change the temperature of the medium through which a wave is going through, it can affect the wave itself, as well as vice-versa. For example, a mercury based thermometer might work because the fluid outside the thermometer is inducing a group of harmonics onto the mercury inside the thermometer, which leads to the electrons to pulse at more interactive harmonics, leading to the expansion of the mercury fluid and subsequently it having a higher temperature!
+
+This could mean that from a perspective of a Fourier transform, all what we see and take for granted is actually the result of tremendous additions of harmonic groups! This could mean that all we know, may it be atoms, molecules, planets, galaxies and so on, are all the results of harmonic frequencies adding on top of each other.
+
+This lead me to the ''Hypothesis for a unifying theory about the universe - Part A'': the Big bang theory might actually be looking at it from the wrong perspective. What if the universe was ''initially'' all at a single harmonic group, or even only working at a specific frequency, where all ''matter'' was somehow evenly distributed and everything was exactly the same and totally in-sync? What if the "big bang" was actually the single event that triggered the instabilities into an harmonic group somewhere, as if someone had touched a guitar string? What if that is what in fact triggered it all, namely the universe as we know it now?
+
+But this leaves open several other questions, whose answers will likely make up the other parts for the ''unifying theory about the universe'', namely:
+# Then where did all the uniform "matter" come from?
+# What is in fact "matter"? Namely, what is mass itself?
+# What made the ''initial string'' get pulled?
+
+
+= Good Consequences of this theory =
+If this theory is correct, then a lot can be inferred and better explained! This alone could pretty much help prove that the following is possible and occurs:
+# The reason why horoscopes and astrology seems to work sometimes. Aside from the fact that astrology is one of the oldest intelligent classification exercises (''aka'' [http://en.wikipedia.org/wiki/Fuzzy_classification fuzzy classification]) done by the human race, it might be the result of analysing the relation between interactions of major groups of frequencies.
+# The reason why couples and twins can finish each others sentences, and think alike, namely because they are at the same or very similar harmonic groups.
+# The reason why life/evolution works the way it does. And namely why it's possible that at the beginning of a new genealogical branch there could be some inbreeding for a limited time, but cannot be continued for too long. Namely because:
+#* At the beginning of the species, the variety of harmonics is still being created;
+#* But after several generations, brothers and sisters might have too similar harmonic groups and a very small shift could be enough to have the waves cancel each other out, or the addition of certain harmonics could lead to the destructions of the cells.
+# The reason why some people can simply connect at a "higher level" and almost seamlessly, while at the opposite spectrum there are people that simply hate each other for no apparent reason.
+# Why relationships between biological couples can work and why so many divorces are happening among the human race: because couples can be in-sync for prolonged periods of time, but if there are interferences into their harmonics, and if no re-syncing points in time are performed, then the sync is broken.
+# The reason why there is the ''pseudo-myth'' of telepathy, telekinesis and other metaphysical human capabilities. Because if someone is able to read and generate the specific frequencies necessary for these capabilities, then they are in fact possible. Problem is that they might actually not be as powerful we see in science fiction, precisely because it's very difficult to sustain the needed harmonic groups.
+# Why measuring infra-red frequencies can be used for measuring temperatures in surfaces!
+# Better yet, the issue with the sampling problems regarding ''spin'', could essentially lead to the proof that there is a 50% chance that God or any other similar entity/group may or may not exist! And essentially the reason why some people believe that one exists and why others don't believe it, is precisely because it's something that is felt by each person, i.e. by each ''measuring entity''.
+#* This can then even be derived to why a Zen state, a Nirvana state and others such as praying, are essentially means to achieve/produce/read harmonic groups that can affect ones state of being or someone else's state of being!
+#* This could be why science fiction portraits magic as it does, namely where either mixing chemicals and/or intoning verses would unleash a magical result. Because if it's based on some real past event, it might have been precisely because the right harmonic groups were generated!
+#* This pretty much sort-of proves why some many religions exist! Because different groups of people, using non-fully accurate measuring means, reached somewhat different ways to almost the same solution.
+#* Spirits might exist as electromagnetic harmonic groups, which are too hard to measure with the current scientific technology, precisely because they are either in a very high frequency harmonics, or very low.
+
+
+= Bad Consequences of this theory =
+But there is also the other side to this theory, one somewhat more pessimistic. Where:
+# This means that as with any wave, it's possible to produce the opposite wave and cancel the other one out.
+# That one way to bring ''absolute peace'' to the Universe is to neutralize all harmonic groups, by producing the opposite harmonic wave shapes.
+# That making wars among the human race, or bringing total peace to the human race, is something that could lead to its destruction either way. Namely because:
+#* Total war could more easily lead to a statistic even where everyone takes everyone else out;
+#* And because total peace could actually lead to not longer creating the necessary waves for evolution to continue to progress. Case in point: The [http://en.wikipedia.org/wiki/Q_%28Star_Trek%29 Q race from Star Trek]
+
+
+= If this theory is proved to become as a perceived fact, then what? =
+If this theory is somehow scientifically proved, then the following deductions seem to be potentially be as probable of being true:
+# TODO
