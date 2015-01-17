@@ -1,0 +1,69 @@
+= Introduction =
+This is essentially a write up of the thought process I went through during and after seeing this video: [https://www.youtube.com/watch?v=ZuvK-od647c Quantum Entanglement & Spooky Action at a Distance].
+
+In this video Derek Muller once again explains a scientific topic in a very approachable manner, and I saw this video some time after seeing a few others from his channel ''Veritasium'', for example:
+* [https://www.youtube.com/watch?v=XBr4GkRnY04 Misconceptions About the Universe] - where he somewhat explains that faster than speed of light is possible, but only for the expanding space.
+* [https://www.youtube.com/watch?v=g_IaVepNDT4 How Does a Quantum Computer Work?] - This explanation, along a few others from the sibling channel [https://www.youtube.com/channel/UC2LZO6swZ9SLUEOks3WnsfA 2veritasium] on quantum computing, help understand a bit more about how quantum computing works.
+* [https://www.youtube.com/watch?v=vBX-KulgJ1o Would You Take This Bet?] - which discusses that winning is possible if the bet is done multiple sequential times, when a higher payoff exists per bet.
+* [https://www.youtube.com/watch?v=GeyDf4ooPdo Anti-Gravity Wheel?] - how a spinning a 19kg wheel can make it easier to lift it!
+* [https://www.youtube.com/watch?v=TRL7o2kPqw0 The Most Radioactive Places on Earth] - where I began learning about the effects of radiation, which he explains in more detail in other videos.
+** The interesting tidbit here is that apparently tobacco's smoke can be radioactive when inhaled, as detailed here: [http://www.epa.gov/radtown/tobacco.html Radiation in Tobacco @ EPA.gov]
+
+
+The title ''Hypothesis for a unifying theory about the universe "Part A"'' refers to a conclusion that was drawn over this thought process, where one major component to explaining how the universe actually works is hypothesised here.
+
+
+= Initial Deduction =
+During and after watching the video, the thoughts that went through my mind were roughly as follows:
+* Both measurements were being made in a laboratory environment, using likely the conventional laboratory environment temperature. But more importantly, both are in the same time-space referential.
+* Measuring the various directions of spin... the result of having a 50% chance of measuring either up-up or down-down... as well as the fact that measuring at a non-aligned direction gives a percentage of spin up and spin down...
+* All of this makes sense if we visualize that the particles are in-sync and if so, this what is being viewed is actually a traditional digital signal sampling problem!
+* Being in-sync is something that implies that things can be seemingly communicating as fast or faster than light! All that is needed is for them to first sync up at a reference point/seed and then they can be far apart.
+
+
+= Reasoning behind the deduction =
+The ''traditional digital signal sampling problem'' I'm thinking here is when we try to use a digital instrument with a fixed sample time to measure a analogue signal that is working at a higher frequency. This is an oversimplification of what kinds of signals are produced by 3D/4D particles.
+
+Thanks to [http://wolframalpha.com wolframalpha.com] for the following plots:
+<pre>
+plot sin(theta), theta = [0, 10]
+plot sin(3.4*beta), beta = [0, 10]
+</pre>
+
+<center>
+{|
+|| <a id="Figure-1" href="images/sintheta.gif">[[images/sintheta.gif]]</a> || <a id="Figure-2" href="images/sinbeta.gif">[[images/sinbeta.gif]]</a>
+|-
+|| Figure 1: Signal 1 - ''theta'' is the frequency at which we do the measure. || Figure 2: Signal 2 - ''3.4*beta'' is our analogue signal.
+|}
+</center>
+
+Now, if ''theta'' is the frequency at which we measure the analogue signal ''beta'', this means that we're only able to catch the intersections between the digital and the analogue signal, as shown below:
+
+<center>
+{|
+|| <a id="Figure-3" href="images/sinbeta_over_theta.gif">[[images/sinbeta_over_theta.gif]]</a> || <a id="Figure-4" href="images/sinbeta_over_theta_hitpoints.gif">[[images/sinbeta_over_theta_hitpoints.gif]]</a>
+|-
+|| Figure 3: This shows the two signals overlapped. || Figure 4: This shows what happens when we use the ''theta'' signal to measure the ''beta'' signal.
+|}
+</center>
+As you can see, the digital ''theta'' signal is not able to sample properly what's going on with the analogue ''beta'' signal.
+
+This is pretty much what's happening in the experiments mentioned in the video. If the particles being measured are pretty much synced, it won't matter how far they are from each other; in addition, the measurement methodology cannot provide an accurate solution and can only deliver a probabilistic result, specifically because of what you can see in Figure 4.
+
+Worse even is that what is in fact being measured is an integrated effect, hence the percentages regarding the spin being up or down:
+<center>
+{|
+|| <a id="Figure-5" href="images/sinbeta_spin_percentages.gif">[[images/sinbeta_spin_percentages.gif]]</a> || Figure 5: Demonstration of what spin up, spin down and measurements at an angle mean, where in red is the result of the integrated measurement: <br>
+'''A''' - 100% Spin up <br>
+'''B''' - 60% Spin up + 40% Spin down <br>
+'''C''' - 40% Spin up + 60% Spin down <br>
+'''D''' - 100% Spin down
+|}
+</center>
+
+
+= Deductions ensue =
+It then all became clearer and clearer as deductions continued one after the other:
+# The reason why Quantum Physics is studied as it is, is precisely because there isn't technology available yet to measure this kind of information with sufficient accuracy!
+
