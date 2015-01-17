@@ -81,10 +81,23 @@ plot sin(20*gamma), gamma = [0, 10]
 |}
 </center>
 
-As you can see from figure 8, you can almost clearly see what the ''beta'' signal is like, since the ''gamma'' signal is working a higher frequency. This is *not* what is being achieved with the experiments mentioned in the video, which is why the measurements are so probabilistic in their nature.
+As you can see from figure 8, you can almost clearly see what the ''beta'' signal is like, since the ''gamma'' signal is working a higher frequency. This is '''not''' what is being achieved with the experiments mentioned in the video, which is why the measurements are so probabilistic in their nature.
 
 
 = Deductions ensue =
 It then all became clearer and clearer as deductions continued one after the other:
-# The reason why Quantum Physics is studied as it is, is precisely because there isn't technology available yet to measure this kind of information with sufficient accuracy! For example, if the signal being measured was 
-
+# The reason why Quantum Physics is studied as it is, is precisely because there isn't technology available yet to measure this kind of information with sufficient accuracy!
+# The reasons why the electrons are currently represented by the accepted theory as density wave functions. For example, see [http://en.wikipedia.org/wiki/File:Hydrogen_Density_Plots.png Hydrogen Density Plots.png] at Wikipedia's article [http://en.wikipedia.org/wiki/Wave_function Wave function, section "Definitions (other cases)"].
+# This means that all particles (electrons, protons, neutrons, ''etc'') have movements so fast that are only seen as density shapes of their 3D/4D very high frequency wave forms.
+# Furthermore, the harmonic waves of each particle will interact with each other in such a way that there are several levels of interaction. Inferred examples:
+## How electrons stay within an atom and orbit around a group of protons, while staying in sync.
+## How electromagnetic waves interact with each other, where in fact it's that they are syncing up at a particular set of harmonic 3D/4D frequencies.
+## How gravity actually works! Yes, it seems that it is in fact because the particles are clustered in such a way that they sync up another group of harmonic 3D/4D frequencies.
+## That electromagnetic waves are similar to how pressure waves propagate (aka sound waves)! The electromagnetic waves might actually be a result of the syncing up of sets of harmonics between particles!
+# This deduction leads to the reason why the speed of light is the limit for our space-time continuum, precisely because this is how fast the syncing can occur between particles among the wave harmonics that can carry the electromagnetic signals!
+# This also means that what we perceive as temperature is in fact the number of levels of harmonics working within molecules and atoms, where actually the increase in speed or oscillation or variety of the waves each group of electrons-protons are able to have as more energy is added to them!
+# This can also explain why superconductors are so great and why materials at very low temperature exhibit ''weird behaviours'', such as floating capabilities: [https://www.youtube.com/watch?v=zPqEEZa2Gis Levitating Superconductor on a Möbius strip]
+#* Essentially because at a lower temperature, it means that there are less added harmonic frequencies, therefore allowing for easier syncing between the low temperature materials.
+# This essentially explains what is at the core of entropy: the more entropy a system has, the more multiple harmonic groups it has got!
+# A nice explanation of what a ''harmonic group'' I'm referring to is: [https://www.youtube.com/watch?v=eC36AqL5mw8 #59: Basics of a Square Wave signal's harmonic content]
+# The 3D/4D waves I'm referring to is the fact that a 3D particle is pulsating over time, generating a frequency over time, hence the 4th dimension.
