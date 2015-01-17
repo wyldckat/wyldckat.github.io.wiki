@@ -10,7 +10,7 @@ In this video Derek Muller once again explains a scientific topic in a very appr
 ** The interesting tidbit here is that apparently tobacco's smoke can be radioactive when inhaled, as detailed here: [http://www.epa.gov/radtown/tobacco.html Radiation in Tobacco @ EPA.gov]
 
 
-The title ''Hypothesis for a unifying theory about the universe "Part A"'' refers to a conclusion that was drawn over this thought process, where one major component to explaining how the universe actually works is hypothesised here.
+The title ''Hypothesis for a unifying theory about the universe - Part A'' refers to a conclusion that was drawn over this thought process, where one major component to explaining how the universe actually works is hypothesised here.
 
 
 = Initial Deduction =
@@ -47,14 +47,19 @@ Now, if ''theta'' is the frequency at which we measure the analogue signal ''bet
 || Figure 3: This shows the two signals overlapped. || Figure 4: This shows what happens when we use the ''theta'' signal to measure the ''beta'' signal.
 |}
 </center>
-As you can see, the digital ''theta'' signal is not able to sample properly what's going on with the analogue ''beta'' signal.
-
-This is pretty much what's happening in the experiments mentioned in the video. If the particles being measured are pretty much synced, it won't matter how far they are from each other; in addition, the measurement methodology cannot provide an accurate solution and can only deliver a probabilistic result, specifically because of what you can see in Figure 4.
-
-Worse even is that what is in fact being measured is an integrated effect, hence the percentages regarding the spin being up or down:
+As you can see in Figure 4, the digital ''theta'' signal is not able to sample properly what's going on with the analogue ''beta'' signal. Uhm... OK, this might not be very clear for the inexperienced viewer. The idea is that the intersection points are representative of the signal ''theta'' and with them alone you might be able to deduce only that signal, as shown in Figure 5.
 <center>
 {|
-|| <a id="Figure-5" href="images/sinbeta_spin_percentages.gif">[[images/sinbeta_spin_percentages.gif]]</a> || Figure 5: Demonstration of what spin up, spin down and measurements at an angle mean, where in red is the result of the integrated measurement: <br>
+|| <a id="Figure-5" href="images/sintheta_sampled.gif">[[images/sintheta_sampled.gif]]</a> || Figure 5: What is seen by the digital signal, which is essentially only itself.
+|}
+</center>
+
+This is pretty much what's happening in the experiments mentioned in the video. If the particles being measured are pretty much synced, it won't matter how far they are from each other; in addition, the measurement methodology cannot provide an accurate solution and can only deliver a probabilistic result, specifically because of what you can see in Figures 4 and 5.
+
+Worse even is that what is in fact being measured is an integrated effect, hence the percentages regarding the spin being up or down, as exemplified in Figure 6.
+<center>
+{|
+|| <a id="Figure-6" href="images/sinbeta_spin_percentages.gif">[[images/sinbeta_spin_percentages.gif]]</a> || Figure 6: Demonstration of what spin up, spin down and measurements at an angle mean, where in red is the result of the integrated measurement: <br>
 '''A''' - 100% Spin up <br>
 '''B''' - 60% Spin up + 40% Spin down <br>
 '''C''' - 40% Spin up + 60% Spin down <br>
@@ -63,7 +68,21 @@ Worse even is that what is in fact being measured is an integrated effect, hence
 </center>
 
 
+In the following Figure 7 is a demonstration of what would be seen if the measurements had higher sampling resolution, i.e. if a signal ''gamma'' was being used to measure ''beta'':
+<pre>
+plot sin(20*gamma), gamma = [0, 10]
+</pre>
+
+<center>
+{|
+|| <a id="Figure-7" href="images/singamma.gif">[[images/singamma.gif]]</a> || <a id="Figure-8" href="images/singamma_sampled_beta.gif">[[images/singamma_sampled_beta.gif]]</a>
+|-
+|| Figure 7: The ''gamma'' signal being used for measuring || Figure 8: What the ''gamma'' signal is able to see from the ''beta'' signal.
+|}
+</center>
+
+
 = Deductions ensue =
 It then all became clearer and clearer as deductions continued one after the other:
-# The reason why Quantum Physics is studied as it is, is precisely because there isn't technology available yet to measure this kind of information with sufficient accuracy!
+# The reason why Quantum Physics is studied as it is, is precisely because there isn't technology available yet to measure this kind of information with sufficient accuracy! For example, if the signal being measured was 
 
