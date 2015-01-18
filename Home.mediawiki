@@ -18,16 +18,16 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * Please feel free to check these links and to answer to them yourself!
 
 
-Ongoing: Nothing at the moment.
+Ongoing:
+# [http://www.cfd-online.com/Forums/openfoam-solving/142765-viv-cylinder-using-pimpledymfoam.html#post527165]
+# Nothing at the moment.
+
 
 
 ===== TO-DO - Installation related threads =====
 
 * [http://www.cfd-online.com/Forums/openfoam-installation-windows-mac/110864-pyfoam-windows.html#post527602]
 
-
-* [http://www.cfd-online.com/Forums/openfoam-installation/103805-swak4foam-4.html#post527499]
-** Need to update the pages regarding swak4Foam for the latest one.
 
 
 
@@ -54,7 +54,6 @@ The ones below require some considerable time put into them:
 
 ===== TO-DO - General questions to answer =====
 
-# [http://www.cfd-online.com/Forums/openfoam-solving/142765-viv-cylinder-using-pimpledymfoam.html#post527165]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/147007-parallel-issue-solid-particle.html#post527020]
 # [http://www.cfd-online.com/Forums/openfoam-installation/146895-building-source-foam-extended-3-1-a.html#post527066]
 # [http://www.cfd-online.com/Forums/openfoam-installation/146923-problem-openfoam-2-3-1-installation-ubuntu-14-04lts.html#post527046]
