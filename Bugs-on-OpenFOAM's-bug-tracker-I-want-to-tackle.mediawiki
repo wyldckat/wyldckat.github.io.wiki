@@ -4,20 +4,6 @@ The following is a list of interesting bugs I want to try and have a look into t
 = Need to review some details =
 These issues need some more details confirmed on what they're about, which can be done fairly quickly.
 
-* [http://www.openfoam.org/mantisbt/view.php?id=1191]
-
-    unlink system/backgroundMeshDecomposition
-    unlink system/cellShapeControlMesh
-
-    mkdir system/backgroundMeshDecomposition
-    ln -s ../decomposeParDict system/backgroundMeshDecomposition/decomposeParDict
-    ln -s ../fvSchemes system/backgroundMeshDecomposition/fvSchemes
-    ln -s ../fvSolution system/backgroundMeshDecomposition/fvSolution
-
-
-    It's unclear why "system/cellShapeControlMesh" is necessary. I could not find any evidence in the source code that anything is needed from this folder. If anything, it might be needed from the time folders, not from the "system" folder.
-
-
 # [http://www.openfoam.org/mantisbt/view.php?id=1487]
 #* Need to report a similar bug first.
 # [http://www.openfoam.org/mantisbt/view.php?id=1432]
