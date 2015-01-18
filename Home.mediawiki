@@ -26,6 +26,7 @@ Ongoing:
 
 ===== TO-DO - Installation related threads =====
 
+# [http://www.cfd-online.com/Forums/paraview/129356-building-paraview-4-1-0-mpi-python-support.html#post516552]
 
 The ones below require some considerable time put into them:
 * [http://www.cfd-online.com/Forums/openfoam-installation/145938-problem-openfoam-vmwarefusio-osx-maverick-vmware-workstation-win-8-1-a.html#post524329]
@@ -49,9 +50,6 @@ The ones below require some considerable time put into them:
 
 ===== TO-DO - General questions to answer =====
 
-# [http://www.cfd-online.com/Forums/openfoam-programming-development/144714-problem-implementing-non-linear-sgs-model.html#post527029]
-# [http://www.cfd-online.com/Forums/openfoam-meshing-utilities/109885-contribution-new-utility-refine-wall-layer-mesh-based-yplus-field-3.html#post527314]
-# [http://www.cfd-online.com/Forums/openfoam-programming-development/147100-icofoam-set-outflow-dirichlet-conditions-p-during-runtime.html]
 
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/116371-sampledict-controldict-2.html#post520710]
 #* I know this is related to a bug report... not sure which one...
@@ -62,11 +60,9 @@ The ones below require some considerable time put into them:
 # [http://www.cfd-online.com/Forums/openfoam-meshing/142997-how-separate-zone-using-toposet-other-option-chtmultiregionfoam.html#post517063]
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/142346-clarification-about-constant-heat-flux-boundary-condition-wall-fluid-region.html#post516305]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/141940-combine-2-codes.html#post516120]
-# [http://www.cfd-online.com/Forums/paraview/129356-building-paraview-4-1-0-mpi-python-support.html#post516552]
 # [http://www.cfd-online.com/Forums/openfoam-solving/142538-after-3-timesteps-i-always-get-floating-point-exception.html#post515918]
 # [http://www.cfd-online.com/Forums/openfoam-solving/142456-running-les-dynamic-mesh.html#post515619]
 # [http://www.cfd-online.com/Forums/openfoam-solving/143343-interfoam-micro-channel.html]
-# [http://www.cfd-online.com/Forums/openfoam-solving/143507-cyclic-cyclicggi-foam-extend-3-0-a.html]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/142851-patchi-vs-patchi.html#post515162]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/141834-gravity-rotating-screw.html#post515089]
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/103304-calculate-wall-shear-stress-of210-les-simulation-2.html#post515027]
@@ -115,6 +111,7 @@ The ones below require some considerable time put into them:
 # [http://www.cfd-online.com/Forums/openfoam/103931-open-mpi-fork-error.html#post524573]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/145864-how-locate-bug.html#post524469]
 # [http://www.cfd-online.com/Forums/openfoam-solving/146639-weird-results-mrf-simulation-stirred-tank-steady-state-k-w-sst-model.html#post525996]
+# [http://www.cfd-online.com/Forums/openfoam-meshing-utilities/109885-contribution-new-utility-refine-wall-layer-mesh-based-yplus-field-3.html#post527314]
 
 
 
