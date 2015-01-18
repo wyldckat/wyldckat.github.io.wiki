@@ -19,7 +19,6 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 
 Ongoing:
-# [http://www.cfd-online.com/Forums/openfoam-solving/142765-viv-cylinder-using-pimpledymfoam.html#post527165]
 # Nothing at the moment.
 
 
