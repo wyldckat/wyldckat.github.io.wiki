@@ -27,7 +27,6 @@ Ongoing: Nothing at the moment.
 # [http://www.cfd-online.com/Forums/openfoam-installation/146513-of2-3-1-os13-2-trying-use-dummy-pstream-library.html#post528475]
 #* Related to this: http://www.openfoam.org/mantisbt/view.php?id=1450
 
-# [http://www.cfd-online.com/Forums/paraview/129356-building-paraview-4-1-0-mpi-python-support.html#post516552]
 
 The ones below require some considerable time put into them:
 * [http://www.cfd-online.com/Forums/openfoam-installation/145938-problem-openfoam-vmwarefusio-osx-maverick-vmware-workstation-win-8-1-a.html#post524329]
