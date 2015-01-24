@@ -50,7 +50,6 @@ The ones below require some considerable time put into them:
 
 ===== TO-DO - General questions to answer =====
 
-# [http://www.cfd-online.com/Forums/openfoam-solving/95697-problem-using-ami-11.html#post528654]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/72558-dakota-openfoam-2.html#post528579]
 # [http://www.cfd-online.com/Forums/openfoam-solving/140435-problem-cyclicami-periodic-boundaries-inside-mrf-zone.html#post528572]
 
