@@ -27,7 +27,6 @@ Ongoing: Nothing at the moment.
 # [http://www.cfd-online.com/Forums/openfoam-installation/146513-of2-3-1-os13-2-trying-use-dummy-pstream-library.html#post528475]
 #* Related to this: http://www.openfoam.org/mantisbt/view.php?id=1450
 
-# [http://www.cfd-online.com/Forums/openfoam-installation/136504-paraview-not-found-when-installing-openfoam-ubuntu-14-04-a-3.html#post528380]
 # [http://www.cfd-online.com/Forums/openfoam-installation/141505-python-not-enabled-parafoam-foamextend3-1-a.html#post528291]
 # [http://www.cfd-online.com/Forums/openfoam-installation/71741-pstream-library-error-parallel-mode.html#post528247]
 # [http://www.cfd-online.com/Forums/openfoam-installation/146895-building-source-foam-extended-3-1-a.html#post528194]
