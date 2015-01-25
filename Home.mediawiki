@@ -49,7 +49,6 @@ The ones below require some considerable time put into them:
 ===== TO-DO - General questions to answer =====
 
 
-# [http://www.cfd-online.com/Forums/openfoam-solving/142538-after-3-timesteps-i-always-get-floating-point-exception.html#post515918]
 # [http://www.cfd-online.com/Forums/openfoam-solving/142456-running-les-dynamic-mesh.html#post515619]
 # [http://www.cfd-online.com/Forums/openfoam-solving/143343-interfoam-micro-channel.html]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/142851-patchi-vs-patchi.html#post515162]
