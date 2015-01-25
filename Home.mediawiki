@@ -18,8 +18,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * Please feel free to check these links and to answer to them yourself!
 
 
-Ongoing: <!-- Nothing at the moment. -->
-# [http://www.cfd-online.com/Forums/openfoam-post-processing/104747-small-toolkit-reconstructing-interpolating-fields.html]
+Ongoing: Nothing at the moment.
 
 
 
