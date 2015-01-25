@@ -50,7 +50,6 @@ The ones below require some considerable time put into them:
 
 
 
-# [http://www.cfd-online.com/Forums/openfoam-solving/143343-interfoam-micro-channel.html]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/142851-patchi-vs-patchi.html#post515162]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/141834-gravity-rotating-screw.html#post515089]
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/103304-calculate-wall-shear-stress-of210-les-simulation-2.html#post515027]
