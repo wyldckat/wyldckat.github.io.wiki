@@ -22,12 +22,6 @@ Ongoing: <!-- Nothing at the moment. -->
 
 # [http://www.cfd-online.com/Forums/openfoam-solving/142456-running-les-dynamic-mesh.html#post515619]
 
-Hi Yaqing,
-
-Sorry for the late reply, but only now was I able to come back to your questions. I've also moved the latest two posts from their own threads, into this thread, because they are related to this one.
-
-
-
 
 ===== TO-DO - Installation related threads =====
 
