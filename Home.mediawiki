@@ -18,7 +18,14 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * Please feel free to check these links and to answer to them yourself!
 
 
-Ongoing: Nothing at the moment.
+Ongoing: <!-- Nothing at the moment. -->
+
+# [http://www.cfd-online.com/Forums/openfoam-solving/142456-running-les-dynamic-mesh.html#post515619]
+
+Hi Yaqing,
+
+Sorry for the late reply, but only now was I able to come back to your questions. I've also moved the latest two posts from their own threads, into this thread, because they are related to this one.
+
 
 
 
@@ -49,7 +56,8 @@ The ones below require some considerable time put into them:
 ===== TO-DO - General questions to answer =====
 
 
-# [http://www.cfd-online.com/Forums/openfoam-solving/142456-running-les-dynamic-mesh.html#post515619]
+
+
 # [http://www.cfd-online.com/Forums/openfoam-solving/143343-interfoam-micro-channel.html]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/142851-patchi-vs-patchi.html#post515162]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/141834-gravity-rotating-screw.html#post515089]
