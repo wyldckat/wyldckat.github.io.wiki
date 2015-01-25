@@ -49,10 +49,6 @@ The ones below require some considerable time put into them:
 ===== TO-DO - General questions to answer =====
 
 
-# [http://www.cfd-online.com/Forums/openfoam-solving/105533-nutkroughwallfunction-turbinesiting.html#post519510]
-# [http://www.cfd-online.com/Forums/openfoam-meshing/142997-how-separate-zone-using-toposet-other-option-chtmultiregionfoam.html#post517063]
-# [http://www.cfd-online.com/Forums/openfoam-post-processing/142346-clarification-about-constant-heat-flux-boundary-condition-wall-fluid-region.html#post516305]
-# [http://www.cfd-online.com/Forums/openfoam-programming-development/141940-combine-2-codes.html#post516120]
 # [http://www.cfd-online.com/Forums/openfoam-solving/142538-after-3-timesteps-i-always-get-floating-point-exception.html#post515918]
 # [http://www.cfd-online.com/Forums/openfoam-solving/142456-running-les-dynamic-mesh.html#post515619]
 # [http://www.cfd-online.com/Forums/openfoam-solving/143343-interfoam-micro-channel.html]
