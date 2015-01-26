@@ -49,6 +49,8 @@ The ones below require some considerable time put into them:
 ===== TO-DO - General questions to answer =====
 
 
+* [http://openfoamwiki.net/index.php/HowTo_setting_up_dynamic_mesh_cases]
+** Need to recover more of the missing data...
 
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/103304-calculate-wall-shear-stress-of210-les-simulation-2.html#post515027]
 # [http://www.cfd-online.com/Forums/openfoam-meshing-utilities/109885-contribution-new-utility-refine-wall-layer-mesh-based-yplus-field-3.html#post515541]
