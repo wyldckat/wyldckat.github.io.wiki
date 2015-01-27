@@ -56,6 +56,7 @@ The ones below require some considerable time put into them:
 * [http://www.cfd-online.com/Forums/openfoam-news-announcements-other/137520-release-foam-extend-3-1-a.html#post529036]
 ** Not sure what to answer here...
 
+# [http://www.cfd-online.com/Forums/openfoam-solving/147598-thermal-cfd-simulation-co2-openfoam.html]
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/103304-calculate-wall-shear-stress-of210-les-simulation-2.html#post515027]
 # [http://www.cfd-online.com/Forums/openfoam-meshing-utilities/109885-contribution-new-utility-refine-wall-layer-mesh-based-yplus-field-3.html#post515541]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/139956-applying-schaeffer-frictional-stress.html]
