@@ -4,9 +4,9 @@ The following is a list of interesting bugs I want to try and have a look into t
 = Need to review some details =
 These issues need some more details confirmed on what they're about, which can be done fairly quickly.
 
+
 # [http://www.openfoam.org/mantisbt/view.php?id=1487]
 #* Need to report a similar bug first.
-# [http://www.openfoam.org/mantisbt/view.php?id=1205]
 # [http://www.openfoam.org/mantisbt/view.php?id=1207]
 # [http://www.openfoam.org/mantisbt/view.php?id=1201]
 # [http://www.openfoam.org/mantisbt/view.php?id=924]
