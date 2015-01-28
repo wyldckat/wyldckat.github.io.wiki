@@ -38,6 +38,7 @@ These will take some considerable time to do.
 # [http://www.openfoam.org/mantisbt/view.php?id=1443]
 # [http://www.openfoam.org/mantisbt/view.php?id=1427]
 # [http://www.openfoam.org/mantisbt/view.php?id=1438]
+#* cylindrical transformation...
 # [http://www.openfoam.org/mantisbt/view.php?id=1416]
 # [http://www.openfoam.org/mantisbt/view.php?id=1403]
 # [http://www.openfoam.org/mantisbt/view.php?id=1400]
@@ -56,6 +57,7 @@ These will take some considerable time to do.
 # [http://www.openfoam.org/mantisbt/view.php?id=619]
 # [http://www.openfoam.org/mantisbt/view.php?id=1026]
 # [http://www.openfoam.org/mantisbt/view.php?id=979]
+#* blockMesh... need to find the other bugs that are blockMesh related and tag them...
 # [http://www.openfoam.org/mantisbt/view.php?id=972]
 # [http://www.openfoam.org/mantisbt/view.php?id=970]
 # [http://www.openfoam.org/mantisbt/view.php?id=915]
@@ -64,11 +66,10 @@ These will take some considerable time to do.
 #* I thought this was already fixed: [http://www.openfoam.org/mantisbt/view.php?id=726]
 # [http://www.openfoam.org/mantisbt/view.php?id=905]
 # [http://www.openfoam.org/mantisbt/view.php?id=897]
-# [http://www.openfoam.org/mantisbt/view.php?id=888]
-#* Related: [http://www.openfoam.org/mantisbt/view.php?id=788]
 # [http://www.openfoam.org/mantisbt/view.php?id=885]
 #* There was one such issue related to cylindrical transformation...
 # [http://www.openfoam.org/mantisbt/view.php?id=741]
+#* AMI instabilities?
 # [http://www.openfoam.org/mantisbt/view.php?id=725]
 # [http://www.openfoam.org/mantisbt/view.php?id=690]
 # [http://www.openfoam.org/mantisbt/view.php?id=685]
@@ -77,6 +78,7 @@ These will take some considerable time to do.
 #* Seems familiar... Lagrangian dynamic meshing
 # [http://www.openfoam.org/mantisbt/view.php?id=526]
 # [http://www.openfoam.org/mantisbt/view.php?id=252]
+#* Doxygen
 # [http://www.openfoam.org/mantisbt/view.php?id=109]
 
 
