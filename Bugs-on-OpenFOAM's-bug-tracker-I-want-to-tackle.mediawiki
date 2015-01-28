@@ -23,6 +23,8 @@ These issues need some more details confirmed on what they're about, which can b
 # [http://www.openfoam.org/mantisbt/view.php?id=1139]
 #* Related: [http://www.openfoam.org/mantisbt/view.php?id=802]
 #* This actually needs rechecking, since in OpenFOAM-dev the yPlus application has been fused between RAS and LES.
+# [http://www.openfoam.org/mantisbt/view.php?id=1348]
+#* I think this was already fixed? Or at least changed...
 
 
 = Bugs that need preliminary diagnosis =
@@ -38,7 +40,6 @@ These will take some considerable time to do.
 # [http://www.openfoam.org/mantisbt/view.php?id=1403]
 # [http://www.openfoam.org/mantisbt/view.php?id=1400]
 # [http://www.openfoam.org/mantisbt/view.php?id=1379]
-# [http://www.openfoam.org/mantisbt/view.php?id=1348]
 # [http://www.openfoam.org/mantisbt/view.php?id=1339]
 # [http://www.openfoam.org/mantisbt/view.php?id=1324]
 # [http://www.openfoam.org/mantisbt/view.php?id=1147]
