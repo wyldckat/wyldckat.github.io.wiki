@@ -25,6 +25,8 @@ These issues need some more details confirmed on what they're about, which can b
 #* This actually needs rechecking, since in OpenFOAM-dev the yPlus application has been fused between RAS and LES.
 # [http://www.openfoam.org/mantisbt/view.php?id=1348]
 #* I think this was already fixed? Or at least changed...
+# [http://www.openfoam.org/mantisbt/view.php?id=1245]
+#* http://www.cfd-online.com/Forums/openfoam-solving/119309-omega-wall-function.html
 
 
 = Bugs that need preliminary diagnosis =
@@ -43,7 +45,6 @@ These will take some considerable time to do.
 # [http://www.openfoam.org/mantisbt/view.php?id=1339]
 # [http://www.openfoam.org/mantisbt/view.php?id=1324]
 # [http://www.openfoam.org/mantisbt/view.php?id=1147]
-# [http://www.openfoam.org/mantisbt/view.php?id=1245]
 # [http://www.openfoam.org/mantisbt/view.php?id=1140]
 # [http://www.openfoam.org/mantisbt/view.php?id=1158]
 # [http://www.openfoam.org/mantisbt/view.php?id=895]
