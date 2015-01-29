@@ -29,6 +29,10 @@ Ongoing: Nothing at the moment.
 
 
 The ones below require some considerable time put into them:
+* [http://www.cfd-online.com/Forums/openfoam-installation/147800-installation-issue-cgal-delaunay_triangulation_3-h.html]
+** SLES 11 seems to be carrying some old stuff... need to check what it's running on...
+** SLES 11 SP3, for 60 day evaluation: [https://www.suse.com/products/server/download/]
+
 * [http://www.cfd-online.com/Forums/openfoam-installation/145938-problem-openfoam-vmwarefusio-osx-maverick-vmware-workstation-win-8-1-a.html#post524329]
 ** Need to reproduce the idiot error that Ubuntu 14.10 has got... going to be difficult...
 
