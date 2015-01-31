@@ -5,7 +5,6 @@ The following is a list of interesting bugs I want to try and have a look into t
 These issues need some more details confirmed on what they're about, which can be done fairly quickly.
 
 
-# [http://www.openfoam.org/mantisbt/view.php?id=452]
 # [http://www.openfoam.org/mantisbt/view.php?id=777]
 #* Need to check if this is already fixed...
 #* CSV for post-processing
