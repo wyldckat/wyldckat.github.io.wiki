@@ -24,6 +24,11 @@ Ongoing: Nothing at the moment.
 
 ===== TO-DO - Installation related threads =====
 
+* [http://www.cfd-online.com/Forums/openfoam-installation/112385-openfoam-2-1-1-installation-opensuse-12-2-32-bit.html#post529708]
+* [http://www.cfd-online.com/Forums/openfoam-installation/147526-howto-optimize-openfoam-core-i7-cpu-using-extended-instruction-set.html#post529700]
+* [http://www.cfd-online.com/Forums/openfoam-installation/147800-installation-issue-cgal-delaunay_triangulation_3-h.html#post529656]
+* [http://www.cfd-online.com/Forums/openfoam-news-announcements-other/145668-openfoam-foundation-releases-openfoam-2-3-1-a.html#post529226]
+
 * [http://www.cfd-online.com/Forums/openfoam-installation/146895-building-source-foam-extended-3-1-a.html#post529022]
 ** There must be some sort of shell environment contamination... I still need to think more about this...
 
