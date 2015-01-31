@@ -19,7 +19,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 
 Ongoing: 
-# [http://www.cfd-online.com/Forums/openfoam-solving/147598-thermal-cfd-simulation-co2-openfoam.html]
+# [http://www.cfd-online.com/Forums/openfoam-post-processing/103304-calculate-wall-shear-stress-of210-les-simulation-2.html#post515027]
 
 
 //Nothing at the moment.
@@ -63,7 +63,6 @@ The ones below require some considerable time put into them:
 * [http://openfoamwiki.net/index.php/HowTo_setting_up_dynamic_mesh_cases]
 ** Need to recover more of the missing data...
 
-# [http://www.cfd-online.com/Forums/openfoam-post-processing/103304-calculate-wall-shear-stress-of210-les-simulation-2.html#post515027]
 # [http://www.cfd-online.com/Forums/openfoam-meshing-utilities/109885-contribution-new-utility-refine-wall-layer-mesh-based-yplus-field-3.html#post515541]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/139956-applying-schaeffer-frictional-stress.html]
 # [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/92039-snappyhexmesh-refinement-ncellsbetweenlevels.html#post508441]
