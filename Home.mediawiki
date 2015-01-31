@@ -19,8 +19,6 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 
 Ongoing: 
-* [http://www.cfd-online.com/Forums/openfoam-installation/146895-building-source-foam-extended-3-1-a.html#post529022]
-** There must be some sort of shell environment contamination... I still need to think more about this...
 # [http://www.cfd-online.com/Forums/openfoam-bugs/147796-different-nu-effects-amount-gravity.html]
 
 
