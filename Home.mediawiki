@@ -29,6 +29,9 @@ Ongoing: Nothing at the moment.
 
 
 The ones below require some considerable time put into them:
+* [http://en.wikipedia.org/wiki/Advanced_Vector_Extensions#Operating_system_support]
+** AVX support is more complicated than expected...
+
 * [http://www.cfd-online.com/Forums/openfoam-installation/147800-installation-issue-cgal-delaunay_triangulation_3-h.html]
 ** SLES 11 seems to be carrying some old stuff... need to check what it's running on...
 ** SLES 11 SP3, for 60 day evaluation: [https://www.suse.com/products/server/download/]
