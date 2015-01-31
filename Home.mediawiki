@@ -18,10 +18,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * Please feel free to check these links and to answer to them yourself!
 
 
-Ongoing: 
-# [http://www.cfd-online.com/Forums/openfoam-paraview/117815-paraview-slice-type-cylinder-2.html#post506507]
-
-//Nothing at the moment.
+Ongoing: Nothing at the moment.
 
 
 ===== TO-DO - Installation related threads =====
@@ -33,15 +30,11 @@ The ones below require some considerable time put into them:
 ** [http://en.wikipedia.org/wiki/Advanced_Vector_Extensions#Operating_system_support]
 ** AVX support is more complicated than expected...
 
-* [http://www.cfd-online.com/Forums/openfoam-installation/147800-installation-issue-cgal-delaunay_triangulation_3-h.html]
-** SLES 11 seems to be carrying some old stuff... need to check what it's running on...
-** SLES 11 SP3, for 60 day evaluation: [https://www.suse.com/products/server/download/]
-
 * [http://www.cfd-online.com/Forums/openfoam-installation/145938-problem-openfoam-vmwarefusio-osx-maverick-vmware-workstation-win-8-1-a.html#post524329]
 ** Need to reproduce the idiot error that Ubuntu 14.10 has got... going to be difficult...
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/142846-i-think-i-made-mistake-bashrc-file.html#post514685]
-** HelyxOS not working on Ubuntu 14.04?
+** HelyxOS 2.1.1 not working on Ubuntu 14.04?
 
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/136477-inconsistency-detected-ld-so-2-3-0-ubuntu-14-04-a.html#post495126]
@@ -59,9 +52,7 @@ The ones below require some considerable time put into them:
 ===== TO-DO - General questions to answer =====
 
 
-* [http://openfoamwiki.net/index.php/HowTo_setting_up_dynamic_mesh_cases]
-** Need to recover more of the missing data...
-
+# [http://www.cfd-online.com/Forums/openfoam-paraview/117815-paraview-slice-type-cylinder-2.html#post506507]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/140504-modify-reactingfoam-order-make-steady-state-solver.html#post506999]
 # [http://www.cfd-online.com/Forums/openfoam-solving/140463-misterious-red-boxes.html#post506517]
 #* Need to check if chtMultiRegion*Foam is accounting for conduction in the fluid region. Using a highly viscous fluid should give a better notion for this.
@@ -135,21 +126,15 @@ The ones below require some considerable time put into them:
 
 ==== Wiki related TODO's ====
 
-* Change the instructions on the wiki, regarding the building and installation of ParaView, before OpenFOAM is built.
-** Ubuntu is already done, still have the others...
-** Need to create a wiki page that explains how to clean up after the build is complete, so that the user can save space.
+* [http://openfoamwiki.net/index.php/HowTo_setting_up_dynamic_mesh_cases]
+** Need to recover more of the missing data...
 
-* [http://www.openfoam.org/mantisbt/view.php?id=1350]
-** Needs to be added to the other addendum page...
+* Need to create a wiki page that explains how to clean up after the build is complete, so that the user can save space.
 
 * [http://openfoamwiki.net/index.php/Tecplot]
 ** Needs updating
 ** [http://www.cfd-online.com/Forums/openfoam-post-processing/91473-tecplot-360-2011-r2-preview-openfoam-data-loader-available-evaluation-2.html#post493166]
 *** Instructions can be found there, and there is some additional info regarding how to open in Tecplot.
-
-* [http://openfoamwiki.net/index.php/Installation/Linux/foam-extend-3.0/Ubuntu]
-** Need to deprecate better these somewhat outdated pages...
-** And to improve the instructions on the main page, as they're not very easy to follow...
 
 * Page dedicated to detail several possibilities for residual plotting
 ** http://www.cfd-online.com/Forums/openfoam-solving/64146-tutorial-how-plot-residuals-5.html#post495916
@@ -187,7 +172,8 @@ The ones below require some considerable time put into them:
 
 * [http://www.cfd-online.com/Forums/openfoam/95146-magneticfoam-2.html#post508179]
 ** Need to update the wiki page: http://openfoamwiki.net/index.php/MagneticFoam
-
+* [http://www.cfd-online.com/Forums/openfoam/92884-adding-side-force-forcecoeffs-c.html#post473819]
+** The idea is to create the wiki page for it and to improve the README file... or indicate in the README file to look into the wiki page.
 
 ==== Threads and posts that I want to answer sometime in the somewhat-near future: ====
 
@@ -228,15 +214,6 @@ This threads and posts are those that I would like to answer to, but I won't be 
 
 * To confirm if this happens on Linux or not: [http://www.cfd-online.com/Forums/openfoam-installation-windows-mac/114265-patches-compile-openfoam-2-2-mac-os-x-3.html#post438525]
 
-* [http://www.cfd-online.com/Forums/openfoam-meshing/118589-problem-converting-fluent-msh-into-foam-format-very-big-mesh.html#post435124]
-** [http://www.cfd-online.com/Forums/openfoam-meshing/110655-bad-setsize-while-building-up-too-large-mesh.html#post434260]
-** [http://www.openfoam.org/mantisbt/view.php?id=1033]
-
-* [http://www.cfd-online.com/Forums/openfoam-installation/129312-foam-extend-3-0-installed-error-ubuntu-about-thirdparty-allmake-stage3.html#post473461]
-** Building libccmio in 32bit requires some strangely deep hacking...
-
-* [http://www.cfd-online.com/Forums/openfoam/92884-adding-side-force-forcecoeffs-c.html#post473819]
-** The idea is to create the wiki page for it and to improve the README file... or indicate in the README file to look into the wiki page.
 
 
 ==== Threads and posts I wish I could answer to: ====
