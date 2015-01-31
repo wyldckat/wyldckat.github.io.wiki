@@ -33,6 +33,9 @@ These issues need some more details confirmed on what they're about, which can b
 
 These will take some considerable time to do.
 
+# [http://www.openfoam.org/mantisbt/view.php?id=379]
+#* [https://www.securecoding.cert.org/confluence/display/seccode/SIG30-C.+Call+only+asynchronous-safe+functions+within+signal+handlers]
+#* Need to check foam-extend regarding this...
 # [http://www.openfoam.org/mantisbt/view.php?id=1450]
 #* Related to this: [http://www.cfd-online.com/Forums/openfoam-installation/146513-of2-3-1-os13-2-trying-use-dummy-pstream-library.html#post528475]
 # [http://www.openfoam.org/mantisbt/view.php?id=1443]
