@@ -81,7 +81,7 @@ These will take some considerable time to do.
 #* Doxygen
 # [http://www.openfoam.org/mantisbt/view.php?id=109]
 # [http://www.openfoam.org/mantisbt/view.php?id=1487]
-#* Need to report a similar bug first.
+#* Hard one to diagnose without more data...
 
 
 
