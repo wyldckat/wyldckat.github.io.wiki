@@ -10,8 +10,6 @@ Commit 7ac96f1f979f8e158300f54b6561e792ef4033df in 2.3.x might have fixed one of
 # [http://www.openfoam.org/mantisbt/view.php?id=1207]
 #* Refers to "lagrangian/reactingParcelFilmFoam/hotBoxes"
 #* Takes a long time to run...
-# [http://www.openfoam.org/mantisbt/view.php?id=1487]
-#* Need to report a similar bug first.
 # [http://www.openfoam.org/mantisbt/view.php?id=1201]
 # [http://www.openfoam.org/mantisbt/view.php?id=924]
 #* This one is about Lagrangian particles getting lost... possibly due to binary vs ascii issue?
@@ -82,6 +80,8 @@ These will take some considerable time to do.
 # [http://www.openfoam.org/mantisbt/view.php?id=252]
 #* Doxygen
 # [http://www.openfoam.org/mantisbt/view.php?id=109]
+# [http://www.openfoam.org/mantisbt/view.php?id=1487]
+#* Need to report a similar bug first.
 
 
 
