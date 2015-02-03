@@ -7,9 +7,6 @@ These issues need some more details confirmed on what they're about, which can b
 Note: Commit 7ac96f1f979f8e158300f54b6561e792ef4033df in 2.3.x might have fixed one of the sampling problems...
 
 
-# [http://www.openfoam.org/mantisbt/view.php?id=924]
-#* This one is about Lagrangian particles getting lost... possibly due to binary vs ascii issue?
-#* ongoing...
 # [http://www.openfoam.org/mantisbt/view.php?id=758]
 #* Seems familiar...
 # [http://www.openfoam.org/mantisbt/view.php?id=1139]
