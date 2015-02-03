@@ -51,7 +51,8 @@ The ones below require some considerable time put into them:
 
 ===== TO-DO - General questions to answer =====
 
-
+# [http://www.cfd-online.com/Forums/openfoam-solving/95697-problem-using-ami-12.html#post530186]
+# [http://www.cfd-online.com/Forums/openfoam-pre-processing/131044-oscillating-cylinder-dynamic-mesh-4.html#post530167]
 # [http://www.cfd-online.com/Forums/openfoam-paraview/117815-paraview-slice-type-cylinder-2.html#post506507]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/140504-modify-reactingfoam-order-make-steady-state-solver.html#post506999]
 # [http://www.cfd-online.com/Forums/openfoam-solving/140463-misterious-red-boxes.html#post506517]
