@@ -11,6 +11,7 @@ Note: Commit 7ac96f1f979f8e158300f54b6561e792ef4033df in 2.3.x might have fixed 
 #* I think this was already fixed? Or at least changed...
 # [http://www.openfoam.org/mantisbt/view.php?id=1245]
 #* http://www.cfd-online.com/Forums/openfoam-solving/119309-omega-wall-function.html
+# http://www.openfoam.org/mantisbt/view.php?id=1464
 
 
 = Bugs that need preliminary diagnosis =
