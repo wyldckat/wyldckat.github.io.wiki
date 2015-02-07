@@ -19,7 +19,6 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 
 Ongoing: 
-# [http://www.cfd-online.com/Forums/openfoam-pre-processing/131044-oscillating-cylinder-dynamic-mesh-4.html#post530167]
 
 //Nothing at the moment.
 
