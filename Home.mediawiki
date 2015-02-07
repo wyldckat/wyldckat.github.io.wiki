@@ -9,7 +9,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 === Availability to answer questions on the CFD-Online forum ===
 
-'''Don't expect answers from me before the 7th of February 2015.'''
+'''Don't expect answers from me before the 8th of February 2015.'''
 
 
 ==== Threads and posts I still want to answer to: ====
@@ -18,10 +18,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * Please feel free to check these links and to answer to them yourself!
 
 
-Ongoing: 
-* [http://www.cfd-online.com/Forums/openfoam-paraview/147729-big-endian-little-endian-conversion-how-do-openfoam.html#post530844]
-
-//Nothing at the moment.
+Ongoing: Nothing at the moment.
 
 
 ===== TO-DO - Installation related threads =====
