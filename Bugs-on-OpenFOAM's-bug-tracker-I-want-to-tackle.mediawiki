@@ -7,10 +7,6 @@ These issues need some more details confirmed on what they're about, which can b
 Note: Commit 7ac96f1f979f8e158300f54b6561e792ef4033df in 2.3.x might have fixed one of the sampling problems...
 
 Ongoing:
-# [http://www.openfoam.org/mantisbt/view.php?id=1512]
-#* Was pointed out in [http://www.openfoam.org/mantisbt/view.php?id=1016]
-#* Diagnosing what happened
-# Need to figure out how to replace the  file path created in "bin/tools/doxyFilter" to use the URL on the OpenFOAM Github page.
 
 
 TODO:
