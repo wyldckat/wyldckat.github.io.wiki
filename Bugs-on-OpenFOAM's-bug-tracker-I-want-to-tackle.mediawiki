@@ -10,8 +10,6 @@ Ongoing:
 
 
 TODO:
-# [http://www.openfoam.org/mantisbt/view.php?id=1245]
-#* http://www.cfd-online.com/Forums/openfoam-solving/119309-omega-wall-function.html
 # http://www.openfoam.org/mantisbt/view.php?id=1464
 
 
