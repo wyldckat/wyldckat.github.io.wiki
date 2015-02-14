@@ -12,7 +12,6 @@ The following is a list of interesting bugs I want to try and have a look into t
 
 These will take some considerable time to do.
 
-# [http://www.openfoam.org/mantisbt/view.php?id=1427]
 # Various blockMesh issues
 #* [http://www.openfoam.org/mantisbt/view.php?id=1443]
 #* [http://www.openfoam.org/mantisbt/view.php?id=979]
