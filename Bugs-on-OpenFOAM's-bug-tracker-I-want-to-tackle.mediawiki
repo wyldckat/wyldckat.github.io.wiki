@@ -8,6 +8,8 @@ The following is a list of interesting bugs I want to try and have a look into t
 * Need to provide another patch for the version number: [http://www.openfoam.org/mantisbt/view.php?id=1516]
 * Need to remind that SKA is still mentioned in SDA...
 
+* [http://www.openfoam.org/mantisbt/view.php?id=1519]
+
 
 = Bugs that need preliminary diagnosis =
 
