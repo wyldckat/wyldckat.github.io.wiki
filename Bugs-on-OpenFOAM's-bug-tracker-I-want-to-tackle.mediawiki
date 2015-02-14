@@ -86,4 +86,5 @@ These will take some considerable time to do.
 #* Suggest an actual patch for this?
 # [http://www.openfoam.org/mantisbt/view.php?id=777]
 #* Use "sampledSets" as a basis for creating a class that writes tabular data
-
+# [http://www.openfoam.org/mantisbt/view.php?id=1525]
+#* multi-patch refineWallLayer
