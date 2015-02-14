@@ -12,8 +12,11 @@ The following is a list of interesting bugs I want to try and have a look into t
 
 These will take some considerable time to do.
 
-# [http://www.openfoam.org/mantisbt/view.php?id=1443]
 # [http://www.openfoam.org/mantisbt/view.php?id=1427]
+# Various blockMesh issues
+#* [http://www.openfoam.org/mantisbt/view.php?id=1443]
+#* [http://www.openfoam.org/mantisbt/view.php?id=979]
+#* [http://www.openfoam.org/mantisbt/view.php?id=636]
 # [http://www.openfoam.org/mantisbt/view.php?id=1438]
 #* cylindrical transformation...
 # [http://www.openfoam.org/mantisbt/view.php?id=1416]
@@ -32,8 +35,6 @@ These will take some considerable time to do.
 # [http://www.openfoam.org/mantisbt/view.php?id=1089]
 # [http://www.openfoam.org/mantisbt/view.php?id=1085]
 # [http://www.openfoam.org/mantisbt/view.php?id=1026]
-# [http://www.openfoam.org/mantisbt/view.php?id=979]
-#* blockMesh... need to find the other bugs that are blockMesh related and tag them...
 # [http://www.openfoam.org/mantisbt/view.php?id=972]
 # [http://www.openfoam.org/mantisbt/view.php?id=970]
 # [http://www.openfoam.org/mantisbt/view.php?id=915]
