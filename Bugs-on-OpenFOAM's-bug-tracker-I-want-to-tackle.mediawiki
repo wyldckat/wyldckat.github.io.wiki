@@ -12,12 +12,6 @@ The following is a list of interesting bugs I want to try and have a look into t
 
 These will take some considerable time to do.
 
-# Various blockMesh issues
-#* [http://www.openfoam.org/mantisbt/view.php?id=1443]
-#* [http://www.openfoam.org/mantisbt/view.php?id=979]
-#* [http://www.openfoam.org/mantisbt/view.php?id=636]
-# [http://www.openfoam.org/mantisbt/view.php?id=1438]
-#* cylindrical transformation...
 # [http://www.openfoam.org/mantisbt/view.php?id=1416]
 # [http://www.openfoam.org/mantisbt/view.php?id=1403]
 # [http://www.openfoam.org/mantisbt/view.php?id=1400]
@@ -50,14 +44,14 @@ These will take some considerable time to do.
 # [http://www.openfoam.org/mantisbt/view.php?id=690]
 # [http://www.openfoam.org/mantisbt/view.php?id=685]
 #* Need to test this with the latest distros...
-# [http://www.openfoam.org/mantisbt/view.php?id=677]
-#* Seems familiar... Lagrangian dynamic meshing
 # [http://www.openfoam.org/mantisbt/view.php?id=526]
-# [http://www.openfoam.org/mantisbt/view.php?id=252]
-#* Doxygen
 # [http://www.openfoam.org/mantisbt/view.php?id=109]
 # [http://www.openfoam.org/mantisbt/view.php?id=1487]
 #* Hard one to diagnose without more data...
+# Various blockMesh issues
+#* [http://www.openfoam.org/mantisbt/view.php?id=1443]
+#* [http://www.openfoam.org/mantisbt/view.php?id=979]
+#* [http://www.openfoam.org/mantisbt/view.php?id=636]
 
 
 
@@ -84,3 +78,4 @@ These will take some considerable time to do.
 #* Use "sampledSets" as a basis for creating a class that writes tabular data
 # [http://www.openfoam.org/mantisbt/view.php?id=1525]
 #* multi-patch refineWallLayer
+# [http://www.openfoam.org/mantisbt/view.php?id=1205]
