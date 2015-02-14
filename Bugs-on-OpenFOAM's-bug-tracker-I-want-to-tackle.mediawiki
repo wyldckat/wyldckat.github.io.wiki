@@ -12,8 +12,6 @@ The following is a list of interesting bugs I want to try and have a look into t
 
 These will take some considerable time to do.
 
-# [http://www.openfoam.org/mantisbt/view.php?id=1450]
-#* Related to this: [http://www.cfd-online.com/Forums/openfoam-installation/146513-of2-3-1-os13-2-trying-use-dummy-pstream-library.html#post528475]
 # [http://www.openfoam.org/mantisbt/view.php?id=1443]
 # [http://www.openfoam.org/mantisbt/view.php?id=1427]
 # [http://www.openfoam.org/mantisbt/view.php?id=1438]
