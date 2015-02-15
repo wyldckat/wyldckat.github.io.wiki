@@ -10,8 +10,8 @@ The following is a list of interesting bugs I want to try and have a look into t
 
 These will take some considerable time to do.
 
-# [http://www.openfoam.org/mantisbt/view.php?id=1416]
-#* ongoing...
+# [http://www.openfoam.org/mantisbt/view.php?id=895]
+# [http://www.openfoam.org/mantisbt/view.php?id=915]
 # [http://www.openfoam.org/mantisbt/view.php?id=1403]
 # [http://www.openfoam.org/mantisbt/view.php?id=1400]
 # [http://www.openfoam.org/mantisbt/view.php?id=1379]
@@ -21,11 +21,9 @@ These will take some considerable time to do.
 # [http://www.openfoam.org/mantisbt/view.php?id=1147]
 # [http://www.openfoam.org/mantisbt/view.php?id=1140]
 # [http://www.openfoam.org/mantisbt/view.php?id=1158]
-# [http://www.openfoam.org/mantisbt/view.php?id=895]
 # [http://www.openfoam.org/mantisbt/view.php?id=1023]
 # [http://www.openfoam.org/mantisbt/view.php?id=1112]
 # [http://www.openfoam.org/mantisbt/view.php?id=1026]
-# [http://www.openfoam.org/mantisbt/view.php?id=915]
 # [http://www.openfoam.org/mantisbt/view.php?id=815]
 #* Orphan... although I vaguely remember someone complaining about this recently on the forum...
 #* I thought this was already fixed: [http://www.openfoam.org/mantisbt/view.php?id=726]
@@ -67,3 +65,5 @@ These will take some considerable time to do.
 # [http://www.openfoam.org/mantisbt/view.php?id=1525]
 #* multi-patch refineWallLayer
 # [http://www.openfoam.org/mantisbt/view.php?id=1205]
+# [http://www.openfoam.org/mantisbt/view.php?id=1416]
+#* function objects that use the "foamCalcFunctions".
