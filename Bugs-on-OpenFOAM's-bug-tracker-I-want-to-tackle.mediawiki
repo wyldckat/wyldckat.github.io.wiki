@@ -7,6 +7,7 @@ The following is a list of interesting bugs I want to try and have a look into t
 
 
 * Need to check and then report about the comment in snappyHexMeshDict.addLayersControls.finalLayerThickness for the simpleFoam/motorBike example.
+** Most of the snappyHexMeshDict dictionaries in tutorial folders need one form or another of removing outdated or damaged comments.
 * File a report about the inletOutlet bug, where we're not able to derive from this class.
 * File a bug about surfaceCheck utility not providing a properly limited output for the blockMeshDict file.
 * File a report about topoSet going into an infinite loop when a block is ill-defined and reaching a crash only after filling out all of the possible addressable memory.
