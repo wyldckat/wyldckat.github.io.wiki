@@ -6,6 +6,13 @@ The following is a list of interesting bugs I want to try and have a look into t
 * Commit 7ac96f1f979f8e158300f54b6561e792ef4033df in 2.3.x might have fixed one of the sampling problems...
 
 
+* File bug report about rhoSimpleFoam: it doesn't check if rhoMin and rhoMax are related or not...
+* File a report about the inletOutlet bug, where we're not able to derive from this class.
+* File a bug about surfaceCheck utility not providing a properly limited output for the blockMeshDict file.
+* File report about topoSet going into an infinite loop when a block is ill-defined and reaching a crash only after filling out all of the possible addressable memory.
+* Need to check and then report about the comment in snappyHexMeshDict.addLayersControls.finalLayerThickness for the simpleFoam/motorBike example.
+
+
 = Bugs that need preliminary diagnosis =
 
 These will take some considerable time to do.
