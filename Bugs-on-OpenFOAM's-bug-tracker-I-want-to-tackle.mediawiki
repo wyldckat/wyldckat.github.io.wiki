@@ -9,6 +9,8 @@ The following is a list of interesting bugs I want to try and have a look into t
 * [http://www.openfoam.org/mantisbt/view.php?id=1537]
 
 * Verbatim broken in Doxygen for timeVaryingMappedFixedValue
+** `find . -name "*.[HC]" -type f | xargs grep -e "/verbatim"`
+`./finiteVolume/fields/fvPatchFields/derived/timeVaryingMappedFixedValue/timeVaryingMappedFixedValueFvPatchField.H:    /verbatim`
 
 
 = Bugs that need preliminary diagnosis =
