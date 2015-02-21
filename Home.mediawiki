@@ -55,6 +55,9 @@ The ones below require some considerable time put into them:
 
 # [http://www.cfd-online.com/Forums/openfoam-paraview/147729-big-endian-little-endian-conversion-how-do-openfoam.html#post530895]
 
+# [http://www.cfd-online.com/Forums/openfoam-solving/59516-fixednormalslip.html#post532717]
+#* [http://www.openfoam.org/mantisbt/view.php?id=1540]
+#* [http://www.cfd-online.com/Forums/openfoam-solving/148696-boundary-conditions-patch.html#post532208]
 # [http://www.cfd-online.com/Forums/openfoam/103511-oscilating-cross-wind.html#post532421]
 # [http://www.cfd-online.com/Forums/openfoam-solving/122998-parallel-performance-large-case-2.html#post532291]
 # [http://www.cfd-online.com/Forums/openfoam-solving/123373-chtmultiregionsimplefoam-2.html#post532039]
