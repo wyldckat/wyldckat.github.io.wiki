@@ -5,14 +5,16 @@ The following is a list of interesting bugs I want to try and have a look into t
 
 * Commit 7ac96f1f979f8e158300f54b6561e792ef4033df in 2.3.x might have fixed one of the sampling problems...
 
-
 = Bugs that need preliminary diagnosis =
 
 These will take some considerable time to do.
 
+# [http://www.openfoam.org/mantisbt/view.php?id=1339]
+#* Needs the creation of a simpler case.
+# [www.openfoam.org/mantisbt/view.php?id=1403]
+#* Need to test again with the latest code...
 # [http://www.openfoam.org/mantisbt/view.php?id=1400]
 # [http://www.openfoam.org/mantisbt/view.php?id=1379]
-# [http://www.openfoam.org/mantisbt/view.php?id=1339]
 # [http://www.openfoam.org/mantisbt/view.php?id=1324]
 #* ACMI problems with non-zero fixed values
 # [http://www.openfoam.org/mantisbt/view.php?id=1147]
