@@ -5,6 +5,34 @@ The following is a list of interesting bugs I want to try and have a look into t
 
 * Commit 7ac96f1f979f8e158300f54b6561e792ef4033df in 2.3.x might have fixed one of the sampling problems...
 
+```
+Greetings to all!
+
+I've installed Ubuntu 14.04.2 x86_64 on a virtual machine just now, followed the same installation instructions and I've gotten the same error message, namely:
+[CODE]ofuser@ofuser-virtual-machine:~$ sudo apt-get install paraviewopenfoam410
+Reading package lists... Done
+Building dependency tree      
+Reading state information... Done
+Some packages could not be installed. This may mean that you have
+requested an impossible situation or if you are using the unstable
+distribution that some required packages have not yet been created
+or been moved out of Incoming.
+The following information may help to resolve the situation:
+
+The following packages have unmet dependencies:
+ libcheese-gtk23 : Depends: libclutter-gtk-1.0-0 (>= 0.91.8) but it is not going to be installed
+                   Depends: libcogl15 (>= 1.15.8) but it is not going to be installed
+ libcheese7 : Depends: libclutter-gst-2.0-0 (>= 0.10.0) but it is not going to be installed
+              Depends: gstreamer1.0-clutter but it is not going to be installed
+ libclutter-1.0-0 : Depends: libcogl-pango15 (>= 1.15.8) but it is not going to be installed
+                    Depends: libcogl15 (>= 1.15.8) but it is not going to be installed
+E: Error, pkgProblemResolver::Resolve generated breaks, this may be caused by held packages.
+[/CODE]The solution I managed to figure out after a bit of online researching, seems a bit strange to me, because the following command will lead to the removal of the problem libraries that are indicated in the previous message:
+[CODE]sudo apt-get remove libcheese7[/CODE]what is confusing me is that when it uninstalls these libraries, it automatically replaces the removed packages for other ones that apt-get apparently indicates that are alternatively needed for the proper operation of Ubuntu.
+```
+* [http://www.cfd-online.com/Forums/openfoam-installation/149007-cannot-install-paraview-4-1-0-ubuntu-14-04-lts.html]
+
+
 = Bugs that need preliminary diagnosis =
 
 These will take some considerable time to do.
