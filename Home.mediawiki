@@ -100,7 +100,9 @@ The ones below require some considerable time put into them:
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/139956-applying-schaeffer-frictional-stress.html]
 # [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/92039-snappyhexmesh-refinement-ncellsbetweenlevels.html#post508441]
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/148378-what-difference-between-sloshingtank3d-sloshingtank3d3dof.html#post533012]
-
+# [http://www.cfd-online.com/Forums/openfoam-solving/58043-les-11.html#post533642]
+# [http://www.cfd-online.com/Forums/openfoam-solving/122998-parallel-performance-large-case-2.html#post533476]
+# [http://www.cfd-online.com/Forums/openfoam/131488-immersed-boundary-cylinder-tutorial-using-icoibfoam-application.html#post533256]
 
 
 ===== TO-DO - Mental notes regarding installation instructions =====
