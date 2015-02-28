@@ -41,6 +41,7 @@ These will take some considerable time to do.
 
 # [http://www.openfoam.org/mantisbt/view.php?id=1167]
 #* Directly related: [http://www.openfoam.org/mantisbt/view.php?id=1549]
+#* Problems with system-wide MPICH
 # [http://www.openfoam.org/mantisbt/view.php?id=1428]
 # [http://www.openfoam.org/mantisbt/view.php?id=1349]
 # [http://www.openfoam.org/mantisbt/view.php?id=1387]
