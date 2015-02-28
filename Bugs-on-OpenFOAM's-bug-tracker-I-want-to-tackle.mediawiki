@@ -10,8 +10,6 @@ The following is a list of interesting bugs I want to try and have a look into t
 
 These will take some considerable time to do.
 
-# [http://www.openfoam.org/mantisbt/view.php?id=1549]
-#* Also related to another one...
 # [http://www.openfoam.org/mantisbt/view.php?id=1403]
 #* Need to test again with the latest code...
 # [http://www.openfoam.org/mantisbt/view.php?id=1400]
@@ -41,6 +39,8 @@ These will take some considerable time to do.
 
 = Feature requests =
 
+# [http://www.openfoam.org/mantisbt/view.php?id=1167]
+#* Directly related: [http://www.openfoam.org/mantisbt/view.php?id=1549]
 # [http://www.openfoam.org/mantisbt/view.php?id=1428]
 # [http://www.openfoam.org/mantisbt/view.php?id=1349]
 # [http://www.openfoam.org/mantisbt/view.php?id=1387]
@@ -51,7 +51,6 @@ These will take some considerable time to do.
 # [http://www.openfoam.org/mantisbt/view.php?id=1270]
 #* Related: [http://www.openfoam.org/mantisbt/view.php?id=688]
 # [http://www.openfoam.org/mantisbt/view.php?id=1227]
-# [http://www.openfoam.org/mantisbt/view.php?id=1167]
 # [http://www.openfoam.org/mantisbt/view.php?id=1145]
 # [http://www.openfoam.org/mantisbt/view.php?id=793]
 # [http://www.openfoam.org/mantisbt/view.php?id=347]
