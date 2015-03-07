@@ -12,30 +12,25 @@ The following is a list of interesting bugs I want to try and have a look into t
 
 These will take some considerable time to do.
 
-# [http://www.openfoam.org/mantisbt/view.php?id=1403]
-#* Need to test again with the latest code...
+# [http://www.openfoam.org/mantisbt/view.php?id=815]
+#* Orphan... although I vaguely remember someone complaining about this recently on the forum...
+#* I thought this was already fixed: [http://www.openfoam.org/mantisbt/view.php?id=726]
 # [http://www.openfoam.org/mantisbt/view.php?id=1400]
 # [http://www.openfoam.org/mantisbt/view.php?id=1379]
 # [http://www.openfoam.org/mantisbt/view.php?id=1324]
 #* ACMI problems with non-zero fixed values
 # [http://www.openfoam.org/mantisbt/view.php?id=1147]
-# [http://www.openfoam.org/mantisbt/view.php?id=1158]
 # [http://www.openfoam.org/mantisbt/view.php?id=1023]
 # [http://www.openfoam.org/mantisbt/view.php?id=1112]
 # [http://www.openfoam.org/mantisbt/view.php?id=1026]
-# [http://www.openfoam.org/mantisbt/view.php?id=815]
-#* Orphan... although I vaguely remember someone complaining about this recently on the forum...
-#* I thought this was already fixed: [http://www.openfoam.org/mantisbt/view.php?id=726]
 # [http://www.openfoam.org/mantisbt/view.php?id=741]
 #* AMI instabilities?
 # [http://www.openfoam.org/mantisbt/view.php?id=725]
 # [http://www.openfoam.org/mantisbt/view.php?id=1487]
 #* Hard one to diagnose without more data...
 # Various blockMesh issues
-#* [http://www.openfoam.org/mantisbt/view.php?id=1443]
 #* [http://www.openfoam.org/mantisbt/view.php?id=979]
 #* [http://www.openfoam.org/mantisbt/view.php?id=897]
-#* [http://www.openfoam.org/mantisbt/view.php?id=636]
 
 
 
