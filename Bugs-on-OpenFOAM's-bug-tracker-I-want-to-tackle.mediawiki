@@ -6,8 +6,13 @@ The following is a list of interesting bugs I want to try and have a look into t
 * Commit 7ac96f1f979f8e158300f54b6561e792ef4033df in 2.3.x might have fixed one of the sampling problems...
 
 Ongoing:
-# [https://github.com/OpenFOAM/OpenFOAM-2.3.x/commit/fe29caafb0f0546c553391dba9377f08950284a6]
-#* Need to check if there is already a SMALL*SMALL macro
+# [http://www.openfoam.org/mantisbt/view.php?id=815]
+#* Orphan... although I vaguely remember someone complaining about this recently on the forum...
+#* I thought this was already fixed: [http://www.openfoam.org/mantisbt/view.php?id=726]
+#* There are a few main issues:
+#*# The automatic precision upping mechanism.
+#*# The interpretation of the 
+*#* Should issue a message regarding the mesh used for starting it all up.
 
 
 = Bugs that need preliminary diagnosis =
@@ -16,9 +21,6 @@ These will take some considerable time to do.
 
 # [http://www.openfoam.org/mantisbt/view.php?id=1560]
 # [http://www.openfoam.org/mantisbt/view.php?id=1554]
-# [http://www.openfoam.org/mantisbt/view.php?id=815]
-#* Orphan... although I vaguely remember someone complaining about this recently on the forum...
-#* I thought this was already fixed: [http://www.openfoam.org/mantisbt/view.php?id=726]
 # [http://www.openfoam.org/mantisbt/view.php?id=1400]
 # [http://www.openfoam.org/mantisbt/view.php?id=1379]
 # [http://www.openfoam.org/mantisbt/view.php?id=1324]
