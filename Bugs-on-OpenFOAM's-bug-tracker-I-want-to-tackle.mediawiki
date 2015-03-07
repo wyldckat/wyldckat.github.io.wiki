@@ -5,7 +5,10 @@ The following is a list of interesting bugs I want to try and have a look into t
 
 * Commit 7ac96f1f979f8e158300f54b6561e792ef4033df in 2.3.x might have fixed one of the sampling problems...
 
-* Need to test with a few MPI toolboxes: [http://www.openfoam.org/mantisbt/view.php?id=1549]
+Ongoing:
+# [http://www.openfoam.org/mantisbt/view.php?id=1549]
+#* Problems with system-wide MPICH
+# [http://www.openfoam.org/mantisbt/view.php?id=1167]
 
 
 = Bugs that need preliminary diagnosis =
@@ -36,12 +39,7 @@ These will take some considerable time to do.
 
 = Feature requests =
 
-# [http://www.openfoam.org/mantisbt/view.php?id=1167]
-#* Directly related: [http://www.openfoam.org/mantisbt/view.php?id=1549]
-#* Problems with system-wide MPICH
 # [http://www.openfoam.org/mantisbt/view.php?id=1428]
-# [http://www.openfoam.org/mantisbt/view.php?id=1349]
-# [http://www.openfoam.org/mantisbt/view.php?id=1387]
 # [http://www.openfoam.org/mantisbt/view.php?id=1377]
 #* Same goes from some other applications that were reported as working to be able to do so.
 # [http://www.openfoam.org/mantisbt/view.php?id=1301]
