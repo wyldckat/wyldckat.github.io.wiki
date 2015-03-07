@@ -9,6 +9,8 @@ Ongoing:
 # [http://www.openfoam.org/mantisbt/view.php?id=1549]
 #* Problems with system-wide MPICH
 # [http://www.openfoam.org/mantisbt/view.php?id=1167]
+# [https://github.com/OpenFOAM/OpenFOAM-2.3.x/commit/fe29caafb0f0546c553391dba9377f08950284a6]
+#* Need to check if there is already a SMALL*SMALL macro
 
 
 = Bugs that need preliminary diagnosis =
