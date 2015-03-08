@@ -27,9 +27,6 @@ These will take some considerable time to do.
 # [http://www.openfoam.org/mantisbt/view.php?id=725]
 # [http://www.openfoam.org/mantisbt/view.php?id=1487]
 #* Hard one to diagnose without more data...
-# Various blockMesh issues
-#* [http://www.openfoam.org/mantisbt/view.php?id=979]
-#* [http://www.openfoam.org/mantisbt/view.php?id=897]
 # [http://www.openfoam.org/mantisbt/view.php?id=1560]
 #* Pending feedback
 
