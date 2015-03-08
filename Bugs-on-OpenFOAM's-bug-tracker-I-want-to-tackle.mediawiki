@@ -7,16 +7,7 @@ The following is a list of interesting bugs I want to try and have a look into t
 
 Ongoing:
 # [http://www.openfoam.org/mantisbt/view.php?id=815]
-#* Orphan... although I vaguely remember someone complaining about this recently on the forum...
-#* I thought this was already fixed: [http://www.openfoam.org/mantisbt/view.php?id=726]
-#* There are a few main issues:
-#*# There should be a test app/case for checking if the time steps work as intended.
-#*#* Done.
-#*# The interpretation of the latest time folder, which should double check if it's valid upon finding it.
-#*#* done'ish...
-#*# The automatic precision upping mechanism.
-#*#* done'ish...
-#*# Should issue a message regarding the mesh used for starting it all up.
+#* Should issue a message regarding the mesh used for starting it all up.
 
 
 = Bugs that need preliminary diagnosis =
