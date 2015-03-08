@@ -5,79 +5,12 @@ The following is a list of interesting bugs I want to try and have a look into t
 
 * Commit 7ac96f1f979f8e158300f54b6561e792ef4033df in 2.3.x might have fixed one of the sampling problems...
 
-Ongoing:
-* [http://www.openfoam.org/mantisbt/view.php?id=1530]
-# [http://www.openfoam.org/mantisbt/view.php?id=1560]
-#* Diagnosis:
-#** In serial, the crash occurs like this:
-    Restraint verticalSpring:  attachmentPt - anchor (0 1.621915777e-05 0) spring length 1.621915777e-05 force (-0 -0.2144983615 -0)
-    Restraint axialSpring:  angle -0 moment (0 0 0.0001064404695)
-    6-DoF rigid body motion
-        Centre of rotation: (0 1.621915777e-05 0.00125)
-        Centre of mass: (0 1.621915777e-05 0.00125)
-        Orientation: (1 3.827538753e-16 0 -3.827538753e-16 1 0 0 0 1)
-        Linear velocity: (0 0.04204299532 0)
-        Angular velocity: (0 0 -1.064346859e-12)
-    #0  Foam::error::printStack(Foam::Ostream&) in "/home/ofuser/OpenFOAM/OpenFOAM-2.3.x/platforms/linux64GccDPOpt/lib/libOpenFOAM.so"
-    #1  Foam::sigSegv::sigHandler(int) in "/home/ofuser/OpenFOAM/OpenFOAM-2.3.x/platforms/linux64GccDPOpt/lib/libOpenFOAM.so"
-    #2   in "/lib/x86_64-linux-gnu/libc.so.6"
-    #3  Foam::face::centre(Foam::Field<Foam::Vector<double> > const&) const in "/home/ofuser/OpenFOAM/OpenFOAM-2.3.x/platforms/linux64GccDPOpt/lib/libOpenFOAM.so"
-    #4  Foam::face::sweptVol(Foam::Field<Foam::Vector<double> > const&, Foam::Field<Foam::Vector<double> > const&) const in "/home/ofuser/OpenFOAM/OpenFOAM-2.3.x/platforms/linux64GccDPOpt/lib/libOpenFOAM.so"
-    #5  Foam::primitiveMesh::movePoints(Foam::Field<Foam::Vector<double> > const&, Foam::Field<Foam::Vector<double> > const&) in "/home/ofuser/OpenFOAM/OpenFOAM-2.3.x/platforms/linux64GccDPOpt/lib/libOpenFOAM.so"
-    #6  Foam::polyMesh::movePoints(Foam::Field<Foam::Vector<double> > const&) in "/home/ofuser/OpenFOAM/OpenFOAM-2.3.x/platforms/linux64GccDPOpt/lib/libOpenFOAM.so"
-    #7  Foam::fvMesh::movePoints(Foam::Field<Foam::Vector<double> > const&) in "/home/ofuser/OpenFOAM/OpenFOAM-2.3.x/platforms/linux64GccDPOpt/lib/libfiniteVolume.so"
-    #8  Foam::dynamicMotionSolverFvMesh::update() in "/home/ofuser/OpenFOAM/OpenFOAM-2.3.x/platforms/linux64GccDPOpt/lib/libdynamicFvMesh.so"
-    #9  
-    in "/home/ofuser/OpenFOAM/OpenFOAM-2.3.x/platforms/linux64GccDPOpt/bin/pimpleDyMFoam"
-    #10  __libc_start_main in "/lib/x86_64-linux-gnu/libc.so.6"
-    #11  
-    in "/home/ofuser/OpenFOAM/OpenFOAM-2.3.x/platforms/linux64GccDPOpt/bin/pimpleDyMFoam"
-    *** glibc detected *** pimpleDyMFoam: free(): invalid next size (normal): 0x0000000000b41330 ***
-
-#** In parallel crashes differently:
-    Restraint verticalSpring:  attachmentPt - anchor (0 1.836448475e-06 0) spring length 1.836448475e-06 force (-0 -0.02428703108 -0)
-    Restraint axialSpring:  angle -0 moment (0 0 0.0001057798344)
-    6-DoF rigid body motion
-        Centre of rotation: (0 1.836448475e-06 0.00125)
-        Centre of mass: (0 1.836448475e-06 0.00125)
-        Orientation: (1 1.827847316e-17 0 -1.827847316e-17 1 0 0 0 1)
-        Linear velocity: (0 0.04204300137 0)
-        Angular velocity: (0 0 -1.063821063e-12)
-    GAMG:  Solving for pcorr, Initial residual = 1, Final residual = 0.01966290636, No Iterations 14
-    time step continuity errors : sum local = 4.065550382e-16, global = 6.176912014e-17, cumulative = 6.482316207e-13
-    PIMPLE: iteration 1
-    smoothSolver:  Solving for Ux, Initial residual = 0.0004437241169, Final residual = 7.915987138e-10, No Iterations 1
-    smoothSolver:  Solving for Uy, Initial residual = 4.462147407e-05, Final residual = 7.34327875e-11, No Iterations 1
-    GAMG:  Solving for p, Initial residual = 0.7764223265, Final residual = 0.004563556203, No Iterations 5
-    time step continuity errors : sum local = 8.148615441e-12, global = 4.84242012e-15, cumulative = 6.530740408e-13
-    PIMPLE: iteration 2
-    smoothSolver:  Solving for Ux, Initial residual = 0.0001225900916, Final residual = 3.095476269e-10, No Iterations 1
-    smoothSolver:  Solving for Uy, Initial residual = 1.169210354e-05, Final residual = 2.936022832e-11, No Iterations 1
-    GAMG:  Solving for p, Initial residual = 0.7653448325, Final residual = 9.710260203e-08, No Iterations 52
-    time step continuity errors : sum local = 1.631002438e-16, global = -4.395472556e-18, cumulative = 6.530696453e-13
-    ExecutionTime = 2.28 s  ClockTime = 6 s
-
-    [0] #0  Foam::error::printStack(Foam::Ostream&) in "/home/ofuser/OpenFOAM/OpenFOAM-2.3.x/platforms/linux64GccDPOpt/lib/libOpenFOAM.so"
-    [0] #1  Foam::sigSegv::sigHandler(int) in "/home/ofuser/OpenFOAM/OpenFOAM-2.3.x/platforms/linux64GccDPOpt/lib/libOpenFOAM.so"
-    [0] #2   in "/lib/x86_64-linux-gnu/libc.so.6"
-    [0] #3  Foam::forces::calcForcesMoment() in "/home/ofuser/OpenFOAM/OpenFOAM-2.3.x/platforms/linux64GccDPOpt/lib/libforces.so"
-    [0] #4  Foam::forceCoeffs::write() in "/home/ofuser/OpenFOAM/OpenFOAM-2.3.x/platforms/linux64GccDPOpt/lib/libforces.so"
-    [0] #5  Foam::OutputFilterFunctionObject<Foam::forceCoeffs>::execute(bool) in "/home/ofuser/OpenFOAM/OpenFOAM-2.3.x/platforms/linux64GccDPOpt/lib/libforces.so"
-    [0] #6  Foam::functionObjectList::execute(bool) in "/home/ofuser/OpenFOAM/OpenFOAM-2.3.x/platforms/linux64GccDPOpt/lib/libOpenFOAM.so"
-    [0] #7  Foam::Time::run() const in "/home/ofuser/OpenFOAM/OpenFOAM-2.3.x/platforms/linux64GccDPOpt/lib/libOpenFOAM.so"
-    [0] #8  
-    [0]  in "/home/ofuser/OpenFOAM/OpenFOAM-2.3.x/platforms/linux64GccDPOpt/bin/pimpleDyMFoam"
-    [0] #9  __libc_start_main in "/lib/x86_64-linux-gnu/libc.so.6"
-    [0] #10  
-    [0]  in "/home/ofuser/OpenFOAM/OpenFOAM-2.3.x/platforms/linux64GccDPOpt/bin/pimpleDyMFoam"
-    [omega8:15567] *** Process received signal ***
-
-
 
 = Bugs that need preliminary diagnosis =
 
 These will take some considerable time to do.
 
+* [http://www.openfoam.org/mantisbt/view.php?id=1530]
 # [http://www.openfoam.org/mantisbt/view.php?id=1112]
 # [http://www.openfoam.org/mantisbt/view.php?id=741]
 #* AMI instabilities?
