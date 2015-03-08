@@ -5,12 +5,27 @@ The following is a list of interesting bugs I want to try and have a look into t
 
 * Commit 7ac96f1f979f8e158300f54b6561e792ef4033df in 2.3.x might have fixed one of the sampling problems...
 
+* [http://www.openfoam.org/mantisbt/view.php?id=1530]
+
+    OK, I did a bit of looking into this and here's what I've seen so far:
+
+    1- The tutorial "multiphase/interDyMFoam/ras/floatingObject" can be used for testing this, since it has the field "pointDisplacement", which is critical for the proper operation of the simulation.
+        Side note: Never forget that coding without unit tests is... well... not safe :)
+
+        Steps:
+          decomposePar
+
+          #change core count
+
+          redistributePar
+
+    2- There are a lot of mappings that need to be done in several places!!!
+
 
 = Bugs that need preliminary diagnosis =
 
 These will take some considerable time to do.
 
-* [http://www.openfoam.org/mantisbt/view.php?id=1530]
 # [http://www.openfoam.org/mantisbt/view.php?id=1112]
 # [http://www.openfoam.org/mantisbt/view.php?id=741]
 #* AMI instabilities?
