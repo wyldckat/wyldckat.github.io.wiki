@@ -6,8 +6,6 @@ The following is a list of interesting bugs I want to try and have a look into t
 * Commit 7ac96f1f979f8e158300f54b6561e792ef4033df in 2.3.x might have fixed one of the sampling problems...
 
 Ongoing:
-# [http://www.openfoam.org/mantisbt/view.php?id=815]
-#* Should issue a message regarding the mesh used for starting it all up.
 
 
 = Bugs that need preliminary diagnosis =
