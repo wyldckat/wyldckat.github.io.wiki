@@ -7,7 +7,6 @@ The following is a list of interesting bugs I want to try and have a look into t
 
 Ongoing:
 * [http://www.openfoam.org/mantisbt/view.php?id=1530]
-* [http://www.openfoam.org/mantisbt/view.php?id=1560]
 
 
 = Bugs that need preliminary diagnosis =
@@ -31,7 +30,8 @@ These will take some considerable time to do.
 # Various blockMesh issues
 #* [http://www.openfoam.org/mantisbt/view.php?id=979]
 #* [http://www.openfoam.org/mantisbt/view.php?id=897]
-
+# [http://www.openfoam.org/mantisbt/view.php?id=1560]
+#* Pending feedback
 
 
 = Feature requests =
