@@ -5,6 +5,7 @@ The following is a list of interesting bugs I want to try and have a look into t
 
 * Commit 7ac96f1f979f8e158300f54b6561e792ef4033df in 2.3.x might have fixed one of the sampling problems...
 
+
 * [http://www.openfoam.org/mantisbt/view.php?id=1530]
 
     OK, I did a bit of looking into this and here's what I've seen so far:
@@ -26,6 +27,8 @@ The following is a list of interesting bugs I want to try and have a look into t
 
 These will take some considerable time to do.
 
+# [http://www.openfoam.org/mantisbt/view.php?id=1569]
+#* Stitchmesh issue
 # [http://www.openfoam.org/mantisbt/view.php?id=1112]
 # [http://www.openfoam.org/mantisbt/view.php?id=741]
 #* AMI instabilities?
