@@ -27,6 +27,7 @@ Ongoing: Nothing at the moment.
 * [http://www.cfd-online.com/Forums/openfoam-paraview/78167-parafoam-does-not-show-results-cavity-tutorial.html#post534926]
 * [http://www.cfd-online.com/Forums/openfoam-installation/139300-how-can-i-install-paraview-foam-extend-3-1-a-2.html#post534382]
 * [http://www.cfd-online.com/Forums/openfoam-news-announcements-other/137520-release-foam-extend-3-1-a-2.html#post534191]
+* [http://www.cfd-online.com/Forums/openfoam-installation/136504-paraview-not-found-when-installing-openfoam-ubuntu-14-04-a-3.html#post536091]
 
 The ones below require some considerable time put into them:
 
