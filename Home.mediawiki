@@ -23,6 +23,9 @@ Ongoing: Nothing at the moment.
 
 ===== TO-DO - Installation related threads =====
 
+* [http://www.cfd-online.com/Forums/openfoam-installation/149309-swak4foam-installaton-issue-cluster.html#post535569]
+* [http://www.cfd-online.com/Forums/openfoam-installation/149007-cannot-install-paraview-4-1-0-ubuntu-14-04-lts.html#post535250]
+* [http://www.cfd-online.com/Forums/openfoam-installation/97301-mpirun-not-working-paralleoe-openmpi.html#post534307]
 * [http://www.cfd-online.com/Forums/openfoam-installation/149175-openfoam-2-3-1-sles-10-sp1.html#post534092]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/78167-parafoam-does-not-show-results-cavity-tutorial.html#post534926]
 * [http://www.cfd-online.com/Forums/openfoam-installation/139300-how-can-i-install-paraview-foam-extend-3-1-a-2.html#post534382]
@@ -57,7 +60,8 @@ The ones below require some considerable time put into them:
 ===== TO-DO - General questions to answer =====
 
 # [http://www.cfd-online.com/Forums/openfoam-paraview/147729-big-endian-little-endian-conversion-how-do-openfoam.html#post530895]
-
+# [http://www.cfd-online.com/Forums/openfoam-programming-development/141321-immersed-boundary-method-openfoam-3-1-ext-2.html#post535973]
+#* Something weird is going on... why aren't the wall functions being compiled?
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/131044-oscillating-cylinder-dynamic-mesh-4.html#post530907]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/144714-problem-implementing-non-linear-sgs-model-2.html#post530905]
 #* requires adapting the source code to OpenFOAM 2.3
