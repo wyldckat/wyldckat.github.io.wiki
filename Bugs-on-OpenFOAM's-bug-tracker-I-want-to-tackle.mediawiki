@@ -8,6 +8,8 @@ The following is a list of interesting bugs I want to try and have a look into t
 * [http://www.openfoam.org/mantisbt/view.php?id=815]
 ** Still need to figure this one out...
 
+* [http://www.openfoam.org/mantisbt/view.php?id=1492]
+** Need to figure out if "freeglut3-dev" is better than "libglu1-mesa-dev"
 
 * [http://www.openfoam.org/mantisbt/view.php?id=1530]
 
