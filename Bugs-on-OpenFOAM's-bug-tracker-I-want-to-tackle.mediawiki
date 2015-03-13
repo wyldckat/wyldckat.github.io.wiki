@@ -5,6 +5,9 @@ The following is a list of interesting bugs I want to try and have a look into t
 
 * Commit 7ac96f1f979f8e158300f54b6561e792ef4033df in 2.3.x might have fixed one of the sampling problems...
 
+* [http://www.openfoam.org/mantisbt/view.php?id=815]
+** Still need to figure this one out...
+
 
 * [http://www.openfoam.org/mantisbt/view.php?id=1530]
 
@@ -43,13 +46,15 @@ These will take some considerable time to do.
 # [http://www.openfoam.org/mantisbt/view.php?id=725]
 # [http://www.openfoam.org/mantisbt/view.php?id=1487]
 #* Hard one to diagnose without more data...
+# [http://www.openfoam.org/mantisbt/view.php?id=1559]
+# [http://www.openfoam.org/mantisbt/view.php?id=1566]
 
 
 = Feature requests =
 
 # [http://www.openfoam.org/mantisbt/view.php?id=1428]
 # [http://www.openfoam.org/mantisbt/view.php?id=1377]
-#* Same goes from some other applications that were reported as working to be able to do so.
+#* Same goes from some other applications that were reported as working to be able to do so, such as redistributeMesh?
 # [http://www.openfoam.org/mantisbt/view.php?id=1301]
 # [http://www.openfoam.org/mantisbt/view.php?id=1336]
 # [http://www.openfoam.org/mantisbt/view.php?id=1270]
@@ -65,3 +70,4 @@ These will take some considerable time to do.
 # [http://www.openfoam.org/mantisbt/view.php?id=1416]
 #* function objects that use the "foamCalcFunctions".
 # [http://www.openfoam.org/mantisbt/view.php?id=905]
+# [http://www.openfoam.org/mantisbt/view.php?id=1567]
