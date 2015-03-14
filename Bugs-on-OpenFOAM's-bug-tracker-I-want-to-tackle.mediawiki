@@ -32,8 +32,6 @@ These will take some considerable time to do.
 
 # [http://www.openfoam.org/mantisbt/view.php?id=1569]
 #* Stitchmesh issue
-#* Related: [http://www.openfoam.org/mantisbt/view.php?id=347]
-#** Actually, this is just needs some code clean up and making a pull request for the contribution request.
 # [http://www.openfoam.org/mantisbt/view.php?id=1112]
 # [http://www.openfoam.org/mantisbt/view.php?id=741]
 #* AMI instabilities?
@@ -53,6 +51,8 @@ These will take some considerable time to do.
 
 = Feature requests =
 
+# [http://www.openfoam.org/mantisbt/view.php?id=347]
+#* Actually, this is just needs some code clean up and making a pull request for the contribution request.
 # [http://www.openfoam.org/mantisbt/view.php?id=1428]
 # [http://www.openfoam.org/mantisbt/view.php?id=1377]
 #* Same goes from some other applications that were reported as working to be able to do so, such as redistributeMesh?
