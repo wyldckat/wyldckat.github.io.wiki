@@ -5,10 +5,6 @@ The following is a list of interesting bugs I want to try and have a look into t
 
 * Commit 7ac96f1f979f8e158300f54b6561e792ef4033df in 2.3.x might have fixed one of the sampling problems...
 
-* [http://www.openfoam.org/mantisbt/view.php?id=815]
-** "uniform/time.value" doesn't save with the same precision. Unable to confirm if this is good or bad...
-** 
-
 
 * [http://www.openfoam.org/mantisbt/view.php?id=1492]
 ** Need to figure out if "freeglut3-dev" is better than "libglu1-mesa-dev"
@@ -36,6 +32,8 @@ These will take some considerable time to do.
 
 # [http://www.openfoam.org/mantisbt/view.php?id=1569]
 #* Stitchmesh issue
+#* Related: [http://www.openfoam.org/mantisbt/view.php?id=347]
+#** Actually, this is just needs some code clean up and making a pull request for the contribution request.
 # [http://www.openfoam.org/mantisbt/view.php?id=1112]
 # [http://www.openfoam.org/mantisbt/view.php?id=741]
 #* AMI instabilities?
@@ -65,8 +63,6 @@ These will take some considerable time to do.
 # [http://www.openfoam.org/mantisbt/view.php?id=1227]
 # [http://www.openfoam.org/mantisbt/view.php?id=1145]
 # [http://www.openfoam.org/mantisbt/view.php?id=793]
-# [http://www.openfoam.org/mantisbt/view.php?id=347]
-#* Actually, this is just needs some code clean up and making a pull request for the contribution request.
 # [http://www.openfoam.org/mantisbt/view.php?id=777]
 #* Use "sampledSets" as a basis for creating a class that writes tabular data
 # [http://www.openfoam.org/mantisbt/view.php?id=1205]
