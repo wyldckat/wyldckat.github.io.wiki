@@ -23,14 +23,8 @@ Ongoing: Nothing at the moment.
 
 ===== TO-DO - Installation related threads =====
 
-* [http://www.cfd-online.com/Forums/openfoam-installation/149309-swak4foam-installaton-issue-cluster.html#post535569]
 * [http://www.cfd-online.com/Forums/openfoam-installation/149007-cannot-install-paraview-4-1-0-ubuntu-14-04-lts.html#post535250]
 * [http://www.cfd-online.com/Forums/openfoam-installation/97301-mpirun-not-working-paralleoe-openmpi.html#post534307]
-* [http://www.cfd-online.com/Forums/openfoam-installation/149175-openfoam-2-3-1-sles-10-sp1.html#post534092]
-* [http://www.cfd-online.com/Forums/openfoam-paraview/78167-parafoam-does-not-show-results-cavity-tutorial.html#post534926]
-* [http://www.cfd-online.com/Forums/openfoam-installation/139300-how-can-i-install-paraview-foam-extend-3-1-a-2.html#post534382]
-* [http://www.cfd-online.com/Forums/openfoam-news-announcements-other/137520-release-foam-extend-3-1-a-2.html#post534191]
-* [http://www.cfd-online.com/Forums/openfoam-installation/136504-paraview-not-found-when-installing-openfoam-ubuntu-14-04-a-3.html#post536091]
 
 The ones below require some considerable time put into them:
 
