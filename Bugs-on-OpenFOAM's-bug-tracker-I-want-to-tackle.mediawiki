@@ -5,6 +5,19 @@ The following is a list of interesting bugs I want to try and have a look into t
 
 * Commit 7ac96f1f979f8e158300f54b6561e792ef4033df in 2.3.x might have fixed one of the sampling problems...
 
+* http://www.openfoam.org/mantisbt/view.php?id=815
+
+  deltaT          0.5e-5;
+  writeInterval   0.54325;
+
+    Time = 49.146475
+
+    --> FOAM Warning : 
+        From function Time::operator++()
+        in file db/Time/Time.C at line 1127
+        Increased the timePrecision from 8 to 10 to distinguish between timeNames at time 49.14648001
+    Time = 49.14648001
+
 
 * [http://www.openfoam.org/mantisbt/view.php?id=1492]
 ** Need to figure out if "freeglut3-dev" is better than "libglu1-mesa-dev"
