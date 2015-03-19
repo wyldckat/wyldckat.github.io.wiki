@@ -51,6 +51,7 @@ The ones below require some considerable time put into them:
 
 ===== TO-DO - General questions to answer =====
 
+# [http://www.cfd-online.com/Forums/openfoam/150206-typo-programmers-guide-about-su-sp.html]
 # [http://www.cfd-online.com/Forums/openfoam-paraview/147729-big-endian-little-endian-conversion-how-do-openfoam.html#post530895]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/141321-immersed-boundary-method-openfoam-3-1-ext-2.html#post535973]
 #* Something weird is going on... why aren't the wall functions being compiled?
