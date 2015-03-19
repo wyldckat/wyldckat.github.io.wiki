@@ -5,6 +5,8 @@ The following is a list of interesting bugs I want to try and have a look into t
 
 * Commit 7ac96f1f979f8e158300f54b6561e792ef4033df in 2.3.x might have fixed one of the sampling problems...
 
+* [http://www.cfd-online.com/Forums/openfoam-post-processing/115229-having-problems-foamtotecplot360.html#post536473]
+** Bug to be reported, regarding foamToTecplot360 having to export scalar fields first and vector fields last...
 
 * [http://www.openfoam.org/mantisbt/view.php?id=1492]
 ** Need to figure out if "freeglut3-dev" is better than "libglu1-mesa-dev"
