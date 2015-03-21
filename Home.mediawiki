@@ -157,8 +157,6 @@ The ones below require some considerable time put into them:
 
 
 * To add to the wiki:
-** [https://github.com/nicolasedh/salomeToOpenFOAM]
-** [https://github.com/nicolasedh/hexBlocker]
 ** [https://bitbucket.org/albertop/dynamicsmagorinsky]
 ** [http://www.cfd-online.com/Forums/openfoam-meshing/133486-patcheditor-blender-addon-edit-patches.html#post486332]
 ** [http://www.cfd-online.com/Forums/openfoam/133927-abe-kondoh-nagano-low-re-k-epsilon-model.html#post487564]
