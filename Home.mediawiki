@@ -157,8 +157,6 @@ The ones below require some considerable time put into them:
 
 
 * To add to the wiki:
-** [http://www.cfd-online.com/Forums/openfoam-solving/126256-multi-region-solver-electric-magnetic-fields-charged-particles.html#post495054]
-** [http://www.cfd-online.com/Forums/openfoam-programming-development/122668-new-solver-ddtfoam.html#post495175]
 ** [http://www.cfd-online.com/Forums/openfoam-solving/58551-iapwsif97-water-properties-4.html]
 *** Needs extracting the changes into its own toolkit...
 * [http://www.cfd-online.com/Forums/openfoam/103304-calculate-wall-shear-stress-of210-les-simulation-2.html#post491118]
