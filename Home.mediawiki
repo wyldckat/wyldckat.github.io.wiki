@@ -157,13 +157,6 @@ The ones below require some considerable time put into them:
 
 
 * To add to the wiki:
-* [http://www.cfd-online.com/Forums/openfoam-post-processing/101972-wallheatflux-utility-incompressible-case-2.html#post492845]
-** [http://www.cfd-online.com/Forums/openfoam-post-processing/101972-wallheatflux-utility-incompressible-case.html#post368330]
-** [http://openfoamwiki.net/index.php/Contrib/wallHeatFlux]
-** [http://www.cfd-online.com/Forums/openfoam-solving/66705-wallheatflux-bc-not-constant-after-restart.html]
-** Latest code: [http://www.cfd-online.com/Forums/openfoam-post-processing/101972-wallheatflux-utility-incompressible-case-2.html#post498177]
-* [http://www.cfd-online.com/Forums/openfoam-meshing-blockmesh/114139-blockmesh-pipe-problem.html#post499574]
-** How to create pipes in blockMesh...
 * [http://www.cfd-online.com/Forums/openfoam/141821-tabulated-thermophysicalproperties-library.html]
 * [http://www.cfd-online.com/Forums/openfoam-solving/141818-how-prepare-case-openfoam-beginners.html#post510618]
 * [http://www.cfd-online.com/Forums/openfoam-programming-development/143006-richardsfoam-solver-water-flow-unsaturated-porous-media.html#post520441]
