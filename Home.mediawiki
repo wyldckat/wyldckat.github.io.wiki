@@ -156,12 +156,6 @@ The ones below require some considerable time put into them:
 ** http://www.cfd-online.com/Forums/openfoam-bugs/144722-error-dsmccloud-collisions-dsmcfoam.html#post520807
 
 
-
-* [http://www.cfd-online.com/Forums/openfoam/95146-magneticfoam-2.html#post508179]
-** Need to update the wiki page: http://openfoamwiki.net/index.php/MagneticFoam
-* [http://www.cfd-online.com/Forums/openfoam/92884-adding-side-force-forcecoeffs-c.html#post473819]
-** The idea is to create the wiki page for it and to improve the README file... or indicate in the README file to look into the wiki page.
-
 ==== Threads and posts that I want to answer sometime in the somewhat-near future: ====
 
 # [http://www.cfd-online.com/Forums/engrid/127481-core-dump-engrid-machine-limitation.html#post467656]
