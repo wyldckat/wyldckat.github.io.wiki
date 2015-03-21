@@ -156,9 +156,6 @@ The ones below require some considerable time put into them:
 ** http://www.cfd-online.com/Forums/openfoam-bugs/144722-error-dsmccloud-collisions-dsmcfoam.html#post520807
 
 
-* To add to the wiki:
-* [http://www.cfd-online.com/Forums/openfoam-news-announcements-other/150036-sbmfoam-suspension-flow-solver.html#post536205]
-* [http://www.cfd-online.com/Forums/openfoam-news-announcements-other/143248-porous-multiphase-toolbox-openfoam.html]
 
 * [http://www.cfd-online.com/Forums/openfoam/95146-magneticfoam-2.html#post508179]
 ** Need to update the wiki page: http://openfoamwiki.net/index.php/MagneticFoam
