@@ -157,8 +157,6 @@ The ones below require some considerable time put into them:
 
 
 * To add to the wiki:
-** [http://www.cfd-online.com/Forums/openfoam-solving/59602-perturbu.html]
-*** Requires auxiliary git repository and respective ports
 ** [http://www.cfd-online.com/Forums/openfoam-solving/126256-multi-region-solver-electric-magnetic-fields-charged-particles.html#post495054]
 ** [http://www.cfd-online.com/Forums/openfoam-programming-development/122668-new-solver-ddtfoam.html#post495175]
 ** [http://www.cfd-online.com/Forums/openfoam-solving/58551-iapwsif97-water-properties-4.html]
