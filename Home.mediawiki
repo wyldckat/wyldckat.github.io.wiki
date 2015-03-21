@@ -157,8 +157,6 @@ The ones below require some considerable time put into them:
 
 
 * To add to the wiki:
-* [http://www.cfd-online.com/Forums/openfoam/103304-calculate-wall-shear-stress-of210-les-simulation-2.html#post491118]
-** [http://www.cfd-online.com/Forums/openfoam/103304-calculate-wall-shear-stress-of210-les-simulation-2.html#post498165]
 * [http://www.cfd-online.com/Forums/openfoam-post-processing/101972-wallheatflux-utility-incompressible-case-2.html#post492845]
 ** [http://www.cfd-online.com/Forums/openfoam-post-processing/101972-wallheatflux-utility-incompressible-case.html#post368330]
 ** [http://openfoamwiki.net/index.php/Contrib/wallHeatFlux]
