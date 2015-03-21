@@ -55,7 +55,6 @@ The ones below require some considerable time put into them:
 
 ===== TO-DO - General questions to answer =====
 
-# [http://www.cfd-online.com/Forums/openfoam/150206-typo-programmers-guide-about-su-sp.html]
 # [http://www.cfd-online.com/Forums/openfoam-meshing-blockmesh/150008-creating-similar-multiplte-geomentry-m4.html]
 # [http://www.cfd-online.com/Forums/openfoam-paraview/147729-big-endian-little-endian-conversion-how-do-openfoam.html#post530895]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/86662-viscoelastic-flow-free-surface.html#post536723]
