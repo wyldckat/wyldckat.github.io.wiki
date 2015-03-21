@@ -157,7 +157,6 @@ The ones below require some considerable time put into them:
 
 
 * To add to the wiki:
-* [http://www.edcpisofoam.decgroup.org/]
 * [http://www.cfd-online.com/Forums/openfoam-news-announcements-other/150036-sbmfoam-suspension-flow-solver.html#post536205]
 * [http://www.cfd-online.com/Forums/openfoam-news-announcements-other/143248-porous-multiphase-toolbox-openfoam.html]
 
