@@ -157,7 +157,6 @@ The ones below require some considerable time put into them:
 
 
 * To add to the wiki:
-** [http://www.cfd-online.com/Forums/openfoam/133927-abe-kondoh-nagano-low-re-k-epsilon-model.html#post487564]
 ** [http://www.cfd-online.com/Forums/openfoam/82197-dsmcfoam-modified-version-download.html]
 *** [http://www.physimmasters.com/wordpress/?page_id=224]
 ** [http://www.cfd-online.com/Forums/openfoam-solving/59602-perturbu.html]
