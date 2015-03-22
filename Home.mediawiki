@@ -19,8 +19,6 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 
 Ongoing: Nothing at the moment.
-# [http://www.cfd-online.com/Forums/openfoam/117857-yplusles-3.html#post537217]
-#* Need to update https://github.com/wyldckat/yPlusLESWCompressible for OpenFOAM 2.3.* and to give indication that the latest -dev already has this... I think...
 
 
 ===== TO-DO - Installation related threads =====
@@ -208,3 +206,17 @@ This threads and posts are those that I would like to answer to, but I won't be 
 ** "rmdepall" and "rmoall" might come in handy...
 
 
+=== Repositories that need to be updated/checked on each major version ===
+
+* [https://github.com/wyldckat/wallShearStressLES]
+* [https://github.com/wyldckat/solidMechanics]
+* [https://github.com/wyldckat/localFoamToTecplot360]
+* [https://github.com/wyldckat/forceDirCoeffs]
+* [https://github.com/wyldckat/execFunctionObjects]
+* [https://github.com/wyldckat/stitchMeshMultiPatch]
+* [https://github.com/wyldckat/transientSimple]
+* [https://github.com/wyldckat/wallHeatFluxIncompressible]
+* [https://github.com/wyldckat/perturbU]
+* [https://github.com/wyldckat/reconstruct-interpolate-fields]
+* [https://github.com/wyldckat/IcoStructFoam]
+* [https://github.com/wyldckat/libOpenSMOKE]
