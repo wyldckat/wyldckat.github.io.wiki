@@ -24,6 +24,7 @@ Ongoing: Nothing at the moment.
 ===== TO-DO - Installation related threads =====
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/150723-1-4-installation-ubuntu-12-04-a.html#post538699]
+* [http://www.cfd-online.com/Forums/openfoam-installation/139300-how-can-i-install-paraview-foam-extend-3-1-a-2.html#post538356]
 
 
 The ones below require some considerable time put into them:
