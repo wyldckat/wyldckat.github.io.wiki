@@ -31,6 +31,7 @@ The following is a list of interesting bugs I want to try and have a look into t
 These will take some considerable time to do.
 
 # [http://www.openfoam.org/mantisbt/view.php?id=1581]
+
 # [http://www.openfoam.org/mantisbt/view.php?id=1559]
 # [http://www.openfoam.org/mantisbt/view.php?id=1112]
 # [http://www.openfoam.org/mantisbt/view.php?id=741]
@@ -72,3 +73,6 @@ These will take some considerable time to do.
 # [http://www.openfoam.org/mantisbt/view.php?id=1567]
 # [http://www.openfoam.org/mantisbt/view.php?id=1639]
 # [http://www.openfoam.org/mantisbt/view.php?id=1569]
+#* Needs a reaaaally simple test case.
+#* [http://www.cfd-online.com/Forums/openfoam-meshing-utilities/113863-when-can-stitchmesh-used.html#post427123]
+#* and [http://www.cfd-online.com/Forums/openfoam-meshing-utilities/113863-when-can-stitchmesh-used.html#post430919]
