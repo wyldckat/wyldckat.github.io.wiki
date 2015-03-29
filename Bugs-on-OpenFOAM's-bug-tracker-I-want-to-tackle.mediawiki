@@ -31,11 +31,9 @@ The following is a list of interesting bugs I want to try and have a look into t
 These will take some considerable time to do.
 
 Ongoing:
-# [http://www.openfoam.org/mantisbt/view.php?id=1581]
 # [http://www.openfoam.org/mantisbt/view.php?id=1554]
 
 TODO:
-# [http://www.openfoam.org/mantisbt/view.php?id=1559]
 # [http://www.openfoam.org/mantisbt/view.php?id=1112]
 # [http://www.openfoam.org/mantisbt/view.php?id=741]
 #* AMI instabilities?
