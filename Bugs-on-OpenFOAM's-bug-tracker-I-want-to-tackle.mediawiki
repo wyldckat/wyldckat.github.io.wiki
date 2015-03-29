@@ -31,13 +31,11 @@ The following is a list of interesting bugs I want to try and have a look into t
 These will take some considerable time to do.
 
 Ongoing:
-# [http://www.openfoam.org/mantisbt/view.php?id=1112]
 
 TODO:
 # [http://www.openfoam.org/mantisbt/view.php?id=741]
 #* AMI instabilities?
 # [http://www.openfoam.org/mantisbt/view.php?id=1400]
-# [http://www.openfoam.org/mantisbt/view.php?id=1379]
 # [http://www.openfoam.org/mantisbt/view.php?id=1324]
 #* ACMI problems with non-zero fixed values
 # [http://www.openfoam.org/mantisbt/view.php?id=1147]
