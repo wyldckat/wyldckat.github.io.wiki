@@ -56,6 +56,7 @@ The ones below require some considerable time put into them:
 
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/150642-simulationtype-laminar-but-rasproperties-file-included.html]
 #* Gotta check the planeWall2D in more detail...
+# [http://www.cfd-online.com/Forums/openfoam-pre-processing/150776-mapfields-taking-too-long.html#post538957]
 # [http://www.cfd-online.com/Forums/openfoam-paraview/147729-big-endian-little-endian-conversion-how-do-openfoam.html#post530895]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/86662-viscoelastic-flow-free-surface.html#post536723]
 # [http://www.cfd-online.com/Forums/openfoam-solving/95697-problem-using-ami-12.html#post532848]
