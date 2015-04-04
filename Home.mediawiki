@@ -18,16 +18,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * Please feel free to check these links and to answer to them yourself!
 
 
-Ongoing:
-# [http://www.cfd-online.com/Forums/openfoam-paraview/147729-big-endian-little-endian-conversion-how-do-openfoam.html#post530895]
-#* [http://www.cfd-online.com/Forums/openfoam-paraview/147729-big-endian-little-endian-conversion-how-do-openfoam.html#post530823]
-<pre>I know that in paraview vtk reader exist the following commands:
-Code:
-
-SetDataByteOrderToBigEndian()
-SetDataByteOrderToLittleEndian()
-
-</pre>
+Ongoing: Nothing at the moment.
 
 
 ===== TO-DO - Installation related threads =====
