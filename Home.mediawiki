@@ -18,12 +18,12 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * Please feel free to check these links and to answer to them yourself!
 
 
-Ongoing: Nothing at the moment.
+Ongoing:
+# [http://www.cfd-online.com/Forums/openfoam-pre-processing/150642-simulationtype-laminar-but-rasproperties-file-included.html]
+#* Gotta check the planeWall2D in more detail...
 
 
 ===== TO-DO - Installation related threads =====
-
-* [http://www.cfd-online.com/Forums/openfoam-installation/150723-1-4-installation-ubuntu-12-04-a.html#post538699]
 
 
 The ones below require some considerable time put into them:
@@ -38,8 +38,6 @@ The ones below require some considerable time put into them:
 
 ===== TO-DO - General questions to answer =====
 
-# [http://www.cfd-online.com/Forums/openfoam-pre-processing/150642-simulationtype-laminar-but-rasproperties-file-included.html]
-#* Gotta check the planeWall2D in more detail...
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/150776-mapfields-taking-too-long.html#post538957]
 # [http://www.cfd-online.com/Forums/openfoam-paraview/147729-big-endian-little-endian-conversion-how-do-openfoam.html#post530895]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/86662-viscoelastic-flow-free-surface.html#post536723]
