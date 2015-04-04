@@ -33,22 +33,14 @@ The ones below require some considerable time put into them:
 ** [http://en.wikipedia.org/wiki/Advanced_Vector_Extensions#Operating_system_support]
 ** AVX support is more complicated than expected...
 
-* [http://www.cfd-online.com/Forums/openfoam-installation/145938-problem-openfoam-vmwarefusio-osx-maverick-vmware-workstation-win-8-1-a.html#post524329]
-** Need to reproduce the idiot error that Ubuntu 14.10 has got... going to be difficult...
-
-* [http://www.cfd-online.com/Forums/openfoam-installation/142846-i-think-i-made-mistake-bashrc-file.html#post514685]
-** HelyxOS 2.1.1 not working on Ubuntu 14.04?
-
+* [http://www.cfd-online.com/Forums/openfoam-installation/144476-foamyhexmeshtools-openfoam-2-3-0-a.html]
+** I'm curious about this one...
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/136477-inconsistency-detected-ld-so-2-3-0-ubuntu-14-04-a.html#post495126]
 ** Still need to think what could be done here... although I don't even know how to reproduce the error :(
 ** Seems to be related to a problem for when we want to run in parallel, because FOAM_SETTINGS is not propagating to foamExec
+** One possible solution is to use instead the file prefs.sh ...
 
-* [http://www.cfd-online.com/Forums/openfoam-installation/135094-complile-doxygen-source-guide-foam-extend-3-0-a.html]
-** Takes a long time to figure this out and test it.
-
-* [http://www.cfd-online.com/Forums/openfoam-installation/144476-foamyhexmeshtools-openfoam-2-3-0-a.html]
-** I'm curious about this one...
 
 
 
@@ -180,7 +172,6 @@ The ones below require some considerable time put into them:
 # [http://www.cfd-online.com/Forums/openfoam-bugs/75110-particles-not-hitting-wall.html#post499096]
 #* Requires creating a 3D case with a geometry and mesh that can lead to frozen particles...
 #** Now available here: [http://www.cfd-online.com/Forums/openfoam-bugs/75110-particles-not-hitting-wall-2.html#post517949]
-# [http://www.openfoam.org/mantisbt/view.php?id=1310]
 
 
 ==== Threads and posts that I won't be able to answer any time soon: ====
