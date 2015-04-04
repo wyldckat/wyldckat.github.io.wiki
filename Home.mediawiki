@@ -9,7 +9,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 === Availability to answer questions on the CFD-Online forum ===
 
-'''Please don't expect answers from me before the 3rd of April 2015. I will try to answer a few quick questions before then, if and when I can.'''
+'''Currently trying to answer as many as I can, to close the pending list of threads I have on my wait list... Last day will be 5th of April 2015.'''
 
 
 ==== Threads and posts I still want to answer to: ====
@@ -35,13 +35,6 @@ The ones below require some considerable time put into them:
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/144476-foamyhexmeshtools-openfoam-2-3-0-a.html]
 ** I'm curious about this one...
-
-* [http://www.cfd-online.com/Forums/openfoam-installation/136477-inconsistency-detected-ld-so-2-3-0-ubuntu-14-04-a.html#post495126]
-** Still need to think what could be done here... although I don't even know how to reproduce the error :(
-** Seems to be related to a problem for when we want to run in parallel, because FOAM_SETTINGS is not propagating to foamExec
-** One possible solution is to use instead the file prefs.sh ...
-
-
 
 
 ===== TO-DO - General questions to answer =====
@@ -107,16 +100,16 @@ The ones below require some considerable time put into them:
 
 
 ===== TO-DO - Mental notes regarding installation instructions =====
-* [http://www.cfd-online.com/Forums/openfoam-installation/127815-foam-extend-3-0-installation.html#post483525]
-** Interpret and test the building instructions for CentOS 6.5.
-*** [http://www.cfd-online.com/Forums/openfoam-installation/137793-foam-extend-3-1-centos-6-5-a.html]
-** [http://www.cfd-online.com/Forums/openfoam-installation/136667-paraview-4-0-1-did-not-compile-foam-extend-3-0-installation.html]
+
 * [http://www.cfd-online.com/Forums/openfoam-installation/129700-error-building-paraview-3-12-0-centos-6-5-a.html#post475346]
 ** Strange bug in CMake... I think I got it in the past, but not sure how I solved it...
 ** Mental note: there is no hurry, since the forum member skipped to OpenFOAM 2.3.0 and is happily using it.
 ** Seems related: [http://www.cfd-online.com/Forums/openfoam-installation/121996-error-installing-openfoam-2-2-0-centos-6-4-a-2.html#post476541]
 ** Have to compare issue with this one: [http://www.cfd-online.com/Forums/openfoam-installation/135658-openfoam-2-3-0-installation-rhel-5-a.html#post495262]
 * Running in parallel with the alias "of*" will not work properly, at least not if foamJob is used. Need to rely on the "prefs.sh" file instead, possibly for the local user.
+** Example: [http://www.cfd-online.com/Forums/openfoam-installation/136477-inconsistency-detected-ld-so-2-3-0-ubuntu-14-04-a.html#post495126]
+*** Still need to think what could be done here... although I don't even know how to reproduce the error :(
+*** Seems to be related to a problem for when we want to run in parallel, because FOAM_SETTINGS is not propagating to foamExec
 
 
 ===== TO-DO - enGrid =====
@@ -154,28 +147,11 @@ The ones below require some considerable time put into them:
 * http://openfoamwiki.net/index.php/Main_Tutorials needs revising...
 
 
-==== Threads and posts that I want to answer sometime in the somewhat-near future: ====
-
-# [http://www.cfd-online.com/Forums/engrid/127481-core-dump-engrid-machine-limitation.html#post467656]
-# [http://www.cfd-online.com/Forums/openfoam-post-processing/126102-get-values-scalar-matrix.html#post468096]
-#* Need to figure out how to add to the sampling library, the ability to sample cellSet, faceSet and pointSet data.
-# [http://www.openfoam.org/mantisbt/view.php?id=1123]
-#* The objective is to create something similar to foamFormatConvert, but meant for updating dimensions to the 7 element vectors.
-# [http://www.cfd-online.com/Forums/paraview/125704-pvbatch-script-saving-animations-modifing-each-frame.html#post472520]
-# [http://www.cfd-online.com/Forums/openfoam-solving/119231-how-map-fields-openfoam-using-utility.html#post469197]
-#* [http://www.cfd-online.com/Forums/openfoam/105787-mapfield-same-mesh-one-more-patch.html#post469198]
-# [http://www.cfd-online.com/Forums/openfoam-programming-development/121114-foamtocgns-cgnstofoam-openfoam-2-1-1-a.html#post476157]
-# [http://www.cfd-online.com/Forums/openfoam-post-processing/125447-fieldaverage-not-averaging.html#post481319]
-#* Requires creating a test case.
-# [http://www.cfd-online.com/Forums/openfoam-paraview/131586-particle-tracking-particle-pathlines-paraview.html#post482828]
-#* [http://www.cfd-online.com/Forums/openfoam-paraview/82036-do-particle-tracking-paraview-2.html#post483718]
-# [http://www.cfd-online.com/Forums/openfoam-bugs/75110-particles-not-hitting-wall.html#post499096]
-#* Requires creating a 3D case with a geometry and mesh that can lead to frozen particles...
-#** Now available here: [http://www.cfd-online.com/Forums/openfoam-bugs/75110-particles-not-hitting-wall-2.html#post517949]
 
 
-==== Threads and posts that I won't be able to answer any time soon: ====
-This threads and posts are those that I would like to answer to, but I won't be able to answer in the near future... probably not before 2015 :(
+==== Threads and posts I wish I could answer to ====
+
+This threads and posts are those that I would like to answer to, but I won't be able to answer in the near future... probably not before 2016 :(
 
 * [http://www.cfd-online.com/Forums/openfoam-solving/111926-questions-dynamictopofvmesh-3.html#post460627]
 ** [http://www.cfd-online.com/Forums/openfoam-solving/110813-mesquite-adaptive-mesh-refinement-coarsening-5.html]
@@ -183,18 +159,33 @@ This threads and posts are those that I would like to answer to, but I won't be 
 * [http://www.cfd-online.com/Forums/openfoam-installation/113239-error-installing-swak4foam-5.html#post466025]
 ** The stand-by here is that some testing is needed to confirm this. Better wait for swak4Foam 0.3.0 to be released first.
 
-* [http://www.openfoam.org/mantisbt/view.php?id=793]
-** Needs Debian Sid
-
 * [http://www.cfd-online.com/Forums/openfoam-solving/123528-how-can-i-use-absoluteenthalpy-thermo-type-in2-2-1-a.html#post457076]
 
 * [http://www.cfd-online.com/Forums/openfoam-bugs/94510-laplacian-tensor-tensor-seg-faults.html#post463684]
 
 * To confirm if this happens on Linux or not: [http://www.cfd-online.com/Forums/openfoam-installation-windows-mac/114265-patches-compile-openfoam-2-2-mac-os-x-3.html#post438525]
 
+* [http://www.cfd-online.com/Forums/engrid/127481-core-dump-engrid-machine-limitation.html#post467656]
 
+* [http://www.cfd-online.com/Forums/openfoam-post-processing/126102-get-values-scalar-matrix.html#post468096]
+** Need to figure out how to add to the sampling library, the ability to sample cellSet, faceSet and pointSet data.
 
-==== Threads and posts I wish I could answer to: ====
+* [http://www.cfd-online.com/Forums/paraview/125704-pvbatch-script-saving-animations-modifing-each-frame.html#post472520]
+
+* [http://www.cfd-online.com/Forums/openfoam-solving/119231-how-map-fields-openfoam-using-utility.html#post469197]
+** [http://www.cfd-online.com/Forums/openfoam/105787-mapfield-same-mesh-one-more-patch.html#post469198]
+
+* [http://www.cfd-online.com/Forums/openfoam-programming-development/121114-foamtocgns-cgnstofoam-openfoam-2-1-1-a.html#post476157]
+
+* [http://www.cfd-online.com/Forums/openfoam-post-processing/125447-fieldaverage-not-averaging.html#post481319]
+** Requires creating a test case.
+
+* [http://www.cfd-online.com/Forums/openfoam-paraview/131586-particle-tracking-particle-pathlines-paraview.html#post482828]
+** [http://www.cfd-online.com/Forums/openfoam-paraview/82036-do-particle-tracking-paraview-2.html#post483718]
+
+* [http://www.cfd-online.com/Forums/openfoam-bugs/75110-particles-not-hitting-wall.html#post499096]
+** Requires creating a 3D case with a geometry and mesh that can lead to frozen particles...
+*** Now available here: [http://www.cfd-online.com/Forums/openfoam-bugs/75110-particles-not-hitting-wall-2.html#post517949]
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/124754-problem-installing-swak4foam.html#post456509]
 
