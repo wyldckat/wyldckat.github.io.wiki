@@ -18,7 +18,8 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * Please feel free to check these links and to answer to them yourself!
 
 
-Ongoing: Nothing at the moment.
+Ongoing:
+# [http://www.cfd-online.com/Forums/openfoam-programming-development/86662-viscoelastic-flow-free-surface.html#post536723]
 
 
 ===== TO-DO - Installation related threads =====
@@ -36,7 +37,6 @@ The ones below require some considerable time put into them:
 
 ===== TO-DO - General questions to answer =====
 
-# [http://www.cfd-online.com/Forums/openfoam-programming-development/86662-viscoelastic-flow-free-surface.html#post536723]
 # [http://www.cfd-online.com/Forums/openfoam-solving/95697-problem-using-ami-12.html#post532848]
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/101972-wallheatflux-utility-incompressible-case-2.html#post536602]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/141321-immersed-boundary-method-openfoam-3-1-ext-2.html#post535973]
