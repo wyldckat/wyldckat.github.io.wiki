@@ -19,7 +19,8 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 
 Ongoing: Nothing at the moment.
-
+# [http://www.cfd-online.com/Forums/openfoam-post-processing/101972-wallheatflux-utility-incompressible-case-2.html#post536602]
+# [http://www.cfd-online.com/Forums/openfoam-solving/134739-externalwallheatfluxtemperature.html]
 
 ===== TO-DO - Installation related threads =====
 
@@ -36,7 +37,6 @@ The ones below require some considerable time put into them:
 
 ===== TO-DO - General questions to answer =====
 
-# [http://www.cfd-online.com/Forums/openfoam-post-processing/101972-wallheatflux-utility-incompressible-case-2.html#post536602]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/141321-immersed-boundary-method-openfoam-3-1-ext-2.html#post535973]
 #* Something weird is going on... why aren't the wall functions being compiled?
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/131044-oscillating-cylinder-dynamic-mesh-4.html#post530907]
