@@ -19,8 +19,6 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 
 Ongoing: Nothing at the moment.
-# [http://www.cfd-online.com/Forums/openfoam-programming-development/141321-immersed-boundary-method-openfoam-3-1-ext-2.html#post535973]
-#* Something weird is going on... why aren't the wall functions being compiled?
 
 
 ===== TO-DO - Installation related threads =====
@@ -38,7 +36,6 @@ The ones below require some considerable time put into them:
 
 ===== TO-DO - General questions to answer =====
 
-# [http://www.cfd-online.com/Forums/openfoam-pre-processing/131044-oscillating-cylinder-dynamic-mesh-4.html#post530907]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/144714-problem-implementing-non-linear-sgs-model-2.html#post530905]
 #* requires adapting the source code to OpenFOAM 2.3
 # [http://www.cfd-online.com/Forums/openfoam-paraview/117815-paraview-slice-type-cylinder-2.html#post506507]
@@ -87,6 +84,7 @@ The ones below require some considerable time put into them:
 # [http://www.cfd-online.com/Forums/openfoam/131488-immersed-boundary-cylinder-tutorial-using-icoibfoam-application.html#post533256]
 # [http://www.cfd-online.com/Forums/paraview/137941-xlib-extension-xinputextension-missing-display.html#post536679]
 # [http://www.cfd-online.com/Forums/openfoam-paraview/82036-do-particle-tracking-paraview-3.html#post537950]
+# [http://www.cfd-online.com/Forums/openfoam-pre-processing/131044-oscillating-cylinder-dynamic-mesh-4.html#post530907]
 
 
 ===== TO-DO - Mental notes regarding installation instructions =====
