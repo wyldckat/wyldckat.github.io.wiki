@@ -19,6 +19,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 
 Ongoing: Nothing at the moment.
+# [http://www.cfd-online.com/Forums/openfoam-programming-development/143957-error-implementing-polynomial-properties-thermophysicalproperties.html#post518440]
 
 
 ===== TO-DO - Installation related threads =====
@@ -37,10 +38,6 @@ The ones below require some considerable time put into them:
 ===== TO-DO - General questions to answer =====
 
 
-# [http://www.cfd-online.com/Forums/openfoam-paraview/130191-plot-over-line-question.html#post517137]
-# [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/142789-crash-shm.html#post518372]
-# [http://www.cfd-online.com/Forums/openfoam-solving/121077-continuity-error-volume-flow-split-boundary-condition.html#post519374]
-# [http://www.cfd-online.com/Forums/openfoam-programming-development/143957-error-implementing-polynomial-properties-thermophysicalproperties.html#post518440]
 # [http://www.cfd-online.com/Forums/openfoam-meshing/124152-dynamic-mesh-2-dimension.html#post518442]
 # [http://www.cfd-online.com/Forums/openfoam-solving/143930-sixdofrigidbody-more-than-one-body.html#post518503]
 # [http://www.cfd-online.com/Forums/openfoam-paraview/130494-problem-cell-area-calculation-slice.html#post520427]
