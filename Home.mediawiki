@@ -45,7 +45,6 @@ The ones below require some considerable time put into them:
 # [http://www.cfd-online.com/Forums/openfoam-solving/140463-misterious-red-boxes.html#post506517]
 #* Need to check if chtMultiRegion*Foam is accounting for conduction in the fluid region. Using a highly viscous fluid should give a better notion for this.
 
-# [http://www.cfd-online.com/Forums/openfoam-pre-processing/141091-groovybc-openfoam-230-a.html#post510249]
 # [http://www.cfd-online.com/Forums/openfoam-solving/141449-influence-mesh-structure.html#post511269]
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/118267-pressuretools-postprocessing-function-objects-2-2-0-a-2.html#post511441]
 # [http://www.cfd-online.com/Forums/openfoam-solving/139356-acmi-patch.html#post511377]
