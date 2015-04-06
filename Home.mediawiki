@@ -19,8 +19,6 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 
 Ongoing: Nothing at the moment.
-# [http://www.cfd-online.com/Forums/openfoam-programming-development/141236-new-flameletfoam-openfoam-2-3-0-a.html#post508904]
-#* Add a reference to this on the wiki page: http://openfoamwiki.net/index.php/Extend-bazaar/solvers/combustion/flameletFoam
 
 
 ===== TO-DO - Installation related threads =====
