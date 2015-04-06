@@ -40,6 +40,8 @@ The ones below require some considerable time put into them:
 
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/144714-problem-implementing-non-linear-sgs-model-2.html#post530905]
 #* requires adapting the source code to OpenFOAM 2.3
+# [http://www.cfd-online.com/Forums/openfoam-solving/95697-problem-using-ami-13.html#post540052]
+#* Testing how the AMI patch mesh can be morphed
 
 # [http://www.cfd-online.com/Forums/openfoam-solving/140463-misterious-red-boxes.html#post506517]
 #* Need to check if chtMultiRegion*Foam is accounting for conduction in the fluid region. Using a highly viscous fluid should give a better notion for this.
