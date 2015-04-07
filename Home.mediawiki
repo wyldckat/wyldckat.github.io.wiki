@@ -36,7 +36,8 @@ The ones below require some considerable time put into them:
 
 ===== TO-DO - General questions to answer =====
 
-
+# [http://www.cfd-online.com/Forums/openfoam-solving/134739-externalwallheatfluxtemperature.html#post540314]
+# [http://www.cfd-online.com/Forums/openfoam-post-processing/101972-wallheatflux-utility-incompressible-case-2.html#post540258]
 # [http://www.cfd-online.com/Forums/openfoam-paraview/130494-problem-cell-area-calculation-slice.html#post520427]
 # [http://www.cfd-online.com/Forums/openfoam/126792-error-during-reconstructing-lagarangian-fields.html#post519560]
 #* [http://www.cfd-online.com/Forums/openfoam/126792-error-during-reconstructing-lagarangian-fields.html#post500607]
@@ -62,6 +63,7 @@ The ones below require some considerable time put into them:
 # [http://www.cfd-online.com/Forums/paraview/137941-xlib-extension-xinputextension-missing-display.html#post536679]
 # [http://www.cfd-online.com/Forums/openfoam-paraview/82036-do-particle-tracking-paraview-3.html#post537950]
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/131044-oscillating-cylinder-dynamic-mesh-5.html#post540115]
+#* [http://www.cfd-online.com/Forums/openfoam-pre-processing/131044-oscillating-cylinder-dynamic-mesh-5.html#post540325]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/151145-can-someone-explain-io-openfoam.html#post540136]
 
 These will take considerable time/effort to handle:
