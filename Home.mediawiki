@@ -36,9 +36,6 @@ The ones below require some considerable time put into them:
 
 ===== TO-DO - General questions to answer =====
 
-# [http://www.cfd-online.com/Forums/openfoam-installation/85118-swak4foam-building-problem-3.html#post540480]
-#* Two unanswered questions.
-# [http://www.cfd-online.com/Forums/openfoam-pre-processing/150642-simulationtype-laminar-but-rasproperties-file-included.html#post540783]
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/114387-problem-fluentdatatofoam-1-6-ex-2-1-1-a-2.html#post540971]
 # [http://www.cfd-online.com/Forums/openfoam-solving/134739-externalwallheatfluxtemperature.html#post540314]
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/101972-wallheatflux-utility-incompressible-case-2.html#post540258]
