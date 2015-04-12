@@ -23,8 +23,6 @@ Ongoing: Nothing at the moment.
 
 ===== TO-DO - Installation related threads =====
 
-* [http://www.cfd-online.com/Forums/openfoam-installation/144754-openfoam-installation-fedora-19-a-2.html#post541159]
-** Fedora 19, using MPICH2?
 
 The ones below require some considerable time put into them:
 
