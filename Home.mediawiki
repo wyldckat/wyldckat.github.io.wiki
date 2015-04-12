@@ -36,7 +36,6 @@ The ones below require some considerable time put into them:
 
 ===== TO-DO - General questions to answer =====
 
-# [http://www.cfd-online.com/Forums/openfoam-pre-processing/114387-problem-fluentdatatofoam-1-6-ex-2-1-1-a-2.html#post540971]
 # [http://www.cfd-online.com/Forums/openfoam-solving/134739-externalwallheatfluxtemperature.html#post540314]
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/101972-wallheatflux-utility-incompressible-case-2.html#post540258]
 # [http://www.cfd-online.com/Forums/openfoam-paraview/130494-problem-cell-area-calculation-slice.html#post520427]
