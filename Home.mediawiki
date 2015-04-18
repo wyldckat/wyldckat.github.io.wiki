@@ -23,6 +23,9 @@ Ongoing: Nothing at the moment.
 
 ===== TO-DO - Installation related threads =====
 
+* [http://www.cfd-online.com/Forums/openfoam-installation/151529-problem-alias-openfoam-2-3-1-a.html#post541323]
+* [http://www.cfd-online.com/Forums/openfoam-installation/144754-openfoam-installation-fedora-19-a-2.html#post542118]
+
 * Need to review all wiki pages: [http://www.cfd-online.com/Forums/openfoam-installation/151529-problem-alias-openfoam-2-3-1-a.html#post541304]
 
 The ones below require some considerable time put into them:
@@ -37,7 +40,12 @@ The ones below require some considerable time put into them:
 
 ===== TO-DO - General questions to answer =====
 
+# [http://www.cfd-online.com/Forums/openfoam-bugs/151171-version-numbering.html#post541630]
+# [http://www.cfd-online.com/Forums/openfoam-solving/151528-questions-dynamictopofvmesh-no-mesh-update.html#post541343]
+# [http://www.cfd-online.com/Forums/openfoam-programming-development/151227-how-modify-vectorfield-runtime.html#post541324]
 # [http://www.cfd-online.com/Forums/openfoam-solving/134739-externalwallheatfluxtemperature.html#post540314]
+# [http://www.cfd-online.com/Forums/openfoam-post-processing/101972-wallheatflux-utility-incompressible-case-2.html#post541487]
+# [http://www.cfd-online.com/Forums/openfoam-pre-processing/116270-boundary-conditions-internal-faces.html#post541864]
 # [http://www.cfd-online.com/Forums/openfoam-paraview/130494-problem-cell-area-calculation-slice.html#post520427]
 # [http://www.cfd-online.com/Forums/openfoam/126792-error-during-reconstructing-lagarangian-fields.html#post519560]
 #* [http://www.cfd-online.com/Forums/openfoam/126792-error-during-reconstructing-lagarangian-fields.html#post500607]
@@ -66,6 +74,9 @@ The ones below require some considerable time put into them:
 #* [http://www.cfd-online.com/Forums/openfoam-pre-processing/131044-oscillating-cylinder-dynamic-mesh-5.html#post540325]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/151145-can-someone-explain-io-openfoam.html#post540136]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/140504-modify-reactingfoam-order-make-steady-state-solver.html#post541070]
+# [http://www.cfd-online.com/Forums/openfoam-programming-development/122668-new-solver-ddtfoam-2.html#post537850]
+#* ddtFoam wiki page needs more details and the solver might need fixing...
+# [http://www.cfd-online.com/Forums/openfoam-solving/123373-chtmultiregionsimplefoam-2.html#post541879]
 
 These will take considerable time/effort to handle:
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/144714-problem-implementing-non-linear-sgs-model-2.html#post530905]
