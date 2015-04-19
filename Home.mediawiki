@@ -9,7 +9,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 === Availability to answer questions on the CFD-Online forum ===
 
-'''Don't expect answers from me before the 10th of April, 2015... or before the 1st of May 2015... I'm not sure.'''
+'''Don't expect answers from me before the 25 of April, 2015... or before the 1st of May 2015... I'm not sure.'''
 
 
 ==== Threads and posts I still want to answer to: ====
@@ -22,8 +22,6 @@ Ongoing: Nothing at the moment.
 
 
 ===== TO-DO - Installation related threads =====
-
-* [http://www.cfd-online.com/Forums/openfoam-installation/144754-openfoam-installation-fedora-19-a-2.html#post542118]
 
 * Need to review all wiki pages: [http://www.cfd-online.com/Forums/openfoam-installation/151529-problem-alias-openfoam-2-3-1-a.html#post541304]
 
