@@ -43,7 +43,6 @@ The ones below require some considerable time put into them:
 # [https://github.com/7islands/vtkPOFFReader/pull/9]
 #* Need to review the code and split the test cases from the source code.
 
-# [http://www.cfd-online.com/Forums/main/151654-hpc-dying-mpi-killing.html]
 # [http://www.cfd-online.com/Forums/openfoam-bugs/151171-version-numbering.html#post541630]
 # [http://www.cfd-online.com/Forums/openfoam-solving/151528-questions-dynamictopofvmesh-no-mesh-update.html#post541343]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/151227-how-modify-vectorfield-runtime.html#post541324]
