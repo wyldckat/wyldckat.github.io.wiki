@@ -38,7 +38,6 @@ The ones below require some considerable time put into them:
 
 ===== TO-DO - General questions to answer =====
 
-# [http://www.cfd-online.com/Forums/openfoam/127669-residual-controls-chtmultiregionsimplefoam.html#post543636]
 # [http://www.cfd-online.com/Forums/openfoam-installation/85118-swak4foam-building-problem-3.html#post542858]
 #* update details for building swak4Foam
 # [https://github.com/7islands/vtkPOFFReader/pull/9]
