@@ -19,8 +19,6 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 
 Ongoing: Nothing at the moment.
-# [http://www.cfd-online.com/Forums/openfoam-solving/148033-apparent-anomalies-acmi-interface.html]
-#* [http://www.cfd-online.com/Forums/openfoam-solving/149894-cyclicacmi-boundary-condition-treatment.html]
 
 
 ===== TO-DO - Installation related threads =====
