@@ -20,6 +20,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 Ongoing: Nothing at the moment.
 # [http://www.cfd-online.com/Forums/openfoam-paraview/151482-display-center-mass-mesh.html#post542742]
+#* Related: [http://www.cfd-online.com/Forums/paraview/145117-text-annotation-table-cell-function-time.html]
 
 
 ===== TO-DO - Installation related threads =====
@@ -41,7 +42,6 @@ The ones below require some considerable time put into them:
 
 # [https://github.com/7islands/vtkPOFFReader/pull/9]
 #* Need to review the code and split the test cases from the source code.
-# [http://www.cfd-online.com/Forums/paraview/145117-text-annotation-table-cell-function-time.html]
 
 # [http://www.cfd-online.com/Forums/main/151654-hpc-dying-mpi-killing.html#post542827]
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/150642-simulationtype-laminar-but-rasproperties-file-included.html#post543015]
