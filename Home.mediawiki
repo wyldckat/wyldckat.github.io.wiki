@@ -42,6 +42,8 @@ The ones below require some considerable time put into them:
 #* Need to review the code and split the test cases from the source code.
 # [http://www.cfd-online.com/Forums/main/151654-hpc-dying-mpi-killing.html#post542827]
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/150642-simulationtype-laminar-but-rasproperties-file-included.html#post543015]
+# [http://www.cfd-online.com/Forums/openfoam-programming-development/152170-runtime-mapfields-finemesh-coarsemesh.html]
+# [http://www.cfd-online.com/Forums/openfoam-solving/139356-acmi-patch.html#post543958]
 # [http://www.cfd-online.com/Forums/openfoam/146796-dice-openfoam-gui-project.html#post543082]
 #* Want to take a look into it...
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/151020-programming-new-format-writer-surface-sampling.html#post543084]
