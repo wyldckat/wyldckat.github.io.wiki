@@ -45,6 +45,10 @@ These will take some considerable time to do.
 # [http://www.openfoam.org/mantisbt/view.php?id=1575]
 # [http://www.openfoam.org/mantisbt/view.php?id=1645]
 # [http://www.openfoam.org/mantisbt/view.php?id=1641]
+# [http://www.openfoam.org/mantisbt/view.php?id=1681]
+# [http://www.openfoam.org/mantisbt/view.php?id=1680]
+#* Wasn't this already fixed?
+# [http://www.openfoam.org/mantisbt/view.php?id=1677]
 
 
 = Feature requests =
