@@ -48,6 +48,8 @@ These will take some considerable time to do.
 # [http://www.openfoam.org/mantisbt/view.php?id=1681]
 # [http://www.openfoam.org/mantisbt/view.php?id=1680]
 #* Wasn't this already fixed?
+# [http://www.openfoam.org/mantisbt/view.php?id=1157]
+#* Somewhat related to #1680.
 # [http://www.openfoam.org/mantisbt/view.php?id=1677]
 
 
