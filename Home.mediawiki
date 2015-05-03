@@ -19,11 +19,12 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 
 Ongoing: Nothing at the moment.
+* Need to review all wiki pages:
+** [http://www.cfd-online.com/Forums/openfoam-installation/151529-problem-alias-openfoam-2-3-1-a.html#post541304]
 
 
 ===== TO-DO - Installation related threads =====
 
-* Need to review all wiki pages: [http://www.cfd-online.com/Forums/openfoam-installation/151529-problem-alias-openfoam-2-3-1-a.html#post541304]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/151879-new-installation-gives-only-segmentation-faults.html#post542850]
 * [http://www.cfd-online.com/Forums/openfoam-installation/140824-sig-turboperformance-library-foam-extend-3-0-3-1-a.html#post544413]
 ** port needed for fe-31?
