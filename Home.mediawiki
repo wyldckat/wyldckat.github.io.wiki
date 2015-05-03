@@ -18,9 +18,8 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * Please feel free to check these links and to answer to them yourself!
 
 
-Ongoing: Nothing at the moment.
-* Need to review all wiki pages:
-** [http://www.cfd-online.com/Forums/openfoam-installation/151529-problem-alias-openfoam-2-3-1-a.html#post541304]
+Ongoing:
+* Write up instructions for installing OpenFOAM 2.3.1 on Fedora 22.
 
 
 ===== TO-DO - Installation related threads =====
