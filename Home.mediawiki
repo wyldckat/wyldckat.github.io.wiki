@@ -20,7 +20,6 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 Ongoing:
 * Write up instructions for installing OpenFOAM 2.3.1 on Fedora 22.
-# [http://www.cfd-online.com/Forums/openfoam-programming-development/121366-time-varying-boundary-condition-2.html]
 
 
 ===== TO-DO - Installation related threads =====
