@@ -52,6 +52,7 @@ These will take some considerable time to do.
 # [http://www.openfoam.org/mantisbt/view.php?id=1157]
 #* Somewhat related to #1680.
 # [http://www.openfoam.org/mantisbt/view.php?id=1677]
+# [http://www.openfoam.org/mantisbt/view.php?id=1684]
 
 
 = Feature requests =
