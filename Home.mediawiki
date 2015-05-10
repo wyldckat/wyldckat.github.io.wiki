@@ -89,6 +89,9 @@ The ones below require some considerable time put into them:
 #* ddtFoam wiki page needs more details and the solver might need fixing...
 # [http://www.cfd-online.com/Forums/openfoam-solving/123373-chtmultiregionsimplefoam-2.html#post541879]
 # [http://www.cfd-online.com/Forums/paraview/120562-eps-files-paraview.html#post545069]
+# [http://www.cfd-online.com/Forums/openfoam-solving/139356-acmi-patch.html#post544865]
+#* ACMI: this needs being looked into, since restarting the simulation seems to solve part of the problem...
+
 
 These will take considerable time/effort to handle:
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/144714-problem-implementing-non-linear-sgs-model-2.html#post530905]
