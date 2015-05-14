@@ -23,6 +23,7 @@ Ongoing: Noting at the moment.
 
 ===== TO-DO - Installation related threads =====
 
+* [http://www.cfd-online.com/Forums/openfoam-installation/152775-openfoam-installation-suse-enterpeise-12-a.html#post545797]
 * [http://www.cfd-online.com/Forums/openfoam-paraview/151879-new-installation-gives-only-segmentation-faults.html#post542850]
 * [http://www.cfd-online.com/Forums/openfoam-installation/140824-sig-turboperformance-library-foam-extend-3-0-3-1-a.html#post544413]
 ** port needed for fe-31?
@@ -94,6 +95,7 @@ The ones below require some considerable time put into them:
 # [http://www.cfd-online.com/Forums/paraview/120562-eps-files-paraview.html#post545069]
 # [http://www.cfd-online.com/Forums/openfoam-solving/139356-acmi-patch.html#post544865]
 #* ACMI: this needs being looked into, since restarting the simulation seems to solve part of the problem...
+# [http://www.cfd-online.com/Forums/openfoam-programming-development/152522-filter-problem-unalloclabellist.html]
 
 
 These will take considerable time/effort to handle:
