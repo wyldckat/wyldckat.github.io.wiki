@@ -41,6 +41,8 @@ The ones below require some considerable time put into them:
 
 # [https://github.com/7islands/vtkPOFFReader/pull/9]
 #* Need to review the code and split the test cases from the source code.
+# [http://www.tudelft.nl/onderzoek/delft-research-centres/computational-science-and-engineering/courses/openfoam/]
+#* Another course to be added to [http://openfoamwiki.net/index.php/Main_Courses]
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/131044-oscillating-cylinder-dynamic-mesh-5.html#post540115]
 #* [http://www.cfd-online.com/Forums/openfoam-pre-processing/131044-oscillating-cylinder-dynamic-mesh-5.html#post540325]
 #* [http://www.cfd-online.com/Forums/openfoam-pre-processing/131044-oscillating-cylinder-dynamic-mesh-5.html#post544363]
