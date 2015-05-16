@@ -25,8 +25,6 @@ Ongoing:
 ===== TO-DO - Installation related threads =====
 
 * [http://www.cfd-online.com/Forums/openfoam-paraview/151879-new-installation-gives-only-segmentation-faults.html#post542850]
-* [http://www.cfd-online.com/Forums/openfoam-installation/140824-sig-turboperformance-library-foam-extend-3-0-3-1-a.html#post544413]
-** port needed for fe-31?
 
 The ones below require some considerable time put into them:
 
