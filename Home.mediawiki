@@ -18,7 +18,9 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * Please feel free to check these links and to answer to them yourself!
 
 
-Ongoing: Noting at the moment.
+Ongoing:
+# [http://www.cfd-online.com/Forums/paraview/137941-xlib-extension-xinputextension-missing-display.html#post536679]
+# Nothing at the moment.
 
 
 ===== TO-DO - Installation related threads =====
@@ -58,7 +60,6 @@ The ones below require some considerable time put into them:
 # [http://www.cfd-online.com/Forums/openfoam/146796-dice-openfoam-gui-project.html#post543082]
 #* Want to take a look into it...
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/151020-programming-new-format-writer-surface-sampling.html#post543084]
-# [http://www.cfd-online.com/Forums/engrid/123725-engrid-modify-shape-stl.html#post543178]
 # [http://www.cfd-online.com/Forums/openfoam-solving/151528-questions-dynamictopofvmesh-no-mesh-update.html#post541343]
 # [http://www.cfd-online.com/Forums/openfoam-solving/134739-externalwallheatfluxtemperature.html#post540314]
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/101972-wallheatflux-utility-incompressible-case-2.html#post541487]
@@ -85,7 +86,6 @@ The ones below require some considerable time put into them:
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/149242-few-questions-k-w-sst-model-les.html#post533642]
 # [http://www.cfd-online.com/Forums/openfoam-solving/122998-parallel-performance-large-case-2.html#post533476]
 # [http://www.cfd-online.com/Forums/openfoam/131488-immersed-boundary-cylinder-tutorial-using-icoibfoam-application.html#post533256]
-# [http://www.cfd-online.com/Forums/paraview/137941-xlib-extension-xinputextension-missing-display.html#post536679]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/151145-can-someone-explain-io-openfoam.html#post540136]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/140504-modify-reactingfoam-order-make-steady-state-solver.html#post541070]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/122668-new-solver-ddtfoam-2.html#post537850]
