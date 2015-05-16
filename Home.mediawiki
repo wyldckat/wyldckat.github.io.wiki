@@ -20,7 +20,6 @@ By the way, if you want to know some of the neat tricks I write about on the for
 Basis-Devel
 
 Ongoing:
-# [http://www.cfd-online.com/Forums/openfoam-solving/151622-segmentation-fault-chtmultiregionsimplefoam.html#post541612]
 # Nothing at the moment.
 
 
