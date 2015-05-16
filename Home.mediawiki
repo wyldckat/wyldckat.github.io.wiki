@@ -17,8 +17,6 @@ By the way, if you want to know some of the neat tricks I write about on the for
 '''Notes''':
 * Please feel free to check these links and to answer to them yourself!
 
-Basis-Devel
-
 Ongoing:
 # Nothing at the moment.
 
