@@ -6,6 +6,9 @@ The following is a list of interesting bugs I want to try and have a look into t
 * Commit 7ac96f1f979f8e158300f54b6561e792ef4033df in 2.3.x might have fixed one of the sampling problems...
 
 
+* [http://www.openfoam.org/mantisbt/view.php?id=1684]
+
+
 * [http://www.openfoam.org/mantisbt/view.php?id=1492]
 ** Need to figure out if "freeglut3-dev" is better than "libglu1-mesa-dev"
 
@@ -52,7 +55,6 @@ These will take some considerable time to do.
 # [http://www.openfoam.org/mantisbt/view.php?id=1157]
 #* Somewhat related to #1680.
 # [http://www.openfoam.org/mantisbt/view.php?id=1677]
-# [http://www.openfoam.org/mantisbt/view.php?id=1684]
 
 
 = Feature requests =
