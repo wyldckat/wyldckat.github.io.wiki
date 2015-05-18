@@ -142,9 +142,10 @@ These will take considerable time/effort to handle:
 * Page dedicated to detail several possibilities for residual plotting
 ** http://www.cfd-online.com/Forums/openfoam-solving/64146-tutorial-how-plot-residuals-5.html#post495916
 
-* Thse should be added somewhere on the wiki:
+* These should be added somewhere on the wiki:
 ** http://www.cfd-online.com/Forums/openfoam-bugs/144722-error-dsmccloud-collisions-dsmcfoam.html#post520807
 ** http://www.cfd-online.com/Forums/openfoam-meshing-utilities/152060-my-layeradditionremoval-demo.html
+** http://www.cfd-online.com/Forums/openfoam-programming-development/85450-acoustic-solver-openfoam-2.html#post546762
 
 * http://openfoamwiki.net/index.php/Main_Tutorials needs revising...
 
