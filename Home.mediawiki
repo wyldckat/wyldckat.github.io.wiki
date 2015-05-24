@@ -94,6 +94,8 @@ The ones below require some considerable time put into them:
 
 These will take considerable time/effort to handle:
 # [http://www.cfd-online.com/Forums/openfoam/152605-original-openfoam-author-s.html]
+#* `A good solution is one which does justice to the inner nature of the problem- Cornelius Lanczos in a letter to Albert Einstein on March 9, 1947 `
+#** http://www.cfd-online.com/Forums/members/flowalways.html
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/144714-problem-implementing-non-linear-sgs-model-2.html#post530905]
 #* requires adapting the source code to OpenFOAM 2.3
 # [http://www.cfd-online.com/Forums/openfoam-solving/95697-problem-using-ami-13.html#post540052]
