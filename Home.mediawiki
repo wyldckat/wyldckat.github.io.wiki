@@ -9,7 +9,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 === Availability to answer questions on the CFD-Online forum ===
 
-'''Sorry, but don't expect answers from me before the 7th of June 2015. I'll try to answer the ones I can until then.'''
+'''Sorry, but don't expect answers from me before July 2015. I'll try to answer the ones I can until then.'''
 
 
 ==== Threads and posts I still want to answer to: ====
@@ -44,7 +44,9 @@ The ones below require some considerable time put into them:
 #* and the post after that
 # [http://www.cfd-online.com/Forums/openfoam-bugs/153082-thermalbaffle1d-showing-bad-behavior.html#post546783]
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/92515-execflowfunctionobjects-unknown-field-problem.html#post547698]
+# [http://www.cfd-online.com/Forums/openfoam-programming-development/144714-problem-implementing-non-linear-sgs-model-2.html#post547495]
 # [http://www.cfd-online.com/Forums/hardware/153046-hpc-server-amd-40-million-cells-how-cores-do-i-need-where-i-can-buy.html#post547872]
+# [http://www.cfd-online.com/Forums/openfoam-paraview/86971-generation-streamlines-possible-have-area-source-seed-type.html]
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/131044-oscillating-cylinder-dynamic-mesh-5.html#post540115]
 #* [http://www.cfd-online.com/Forums/openfoam-pre-processing/131044-oscillating-cylinder-dynamic-mesh-5.html#post540325]
 #* [http://www.cfd-online.com/Forums/openfoam-pre-processing/131044-oscillating-cylinder-dynamic-mesh-5.html#post544363]
