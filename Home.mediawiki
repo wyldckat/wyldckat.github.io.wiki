@@ -108,7 +108,7 @@ These will take considerable time/effort to handle:
 #* Need to check if chtMultiRegion*Foam is accounting for conduction in the fluid region. Using a highly viscous fluid should give a better notion for this.
 # [http://www.cfd-online.com/Forums/openfoam-solving/111926-questions-dynamictopofvmesh-3.html#post514642]
 #* [http://www.cfd-online.com/Forums/openfoam-solving/111926-questions-dynamictopofvmesh-4.html#post515088]
-
+# [http://www.cfd-online.com/Forums/openfoam/60683-pyfoam-15.html#post550024]
 
 ===== TO-DO - Mental notes regarding installation instructions =====
 
