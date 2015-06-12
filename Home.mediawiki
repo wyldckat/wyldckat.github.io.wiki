@@ -27,6 +27,7 @@ Ongoing:
 ** Gotta think of a reason why enGrid wouldn't start...
 * [http://www.cfd-online.com/Forums/openfoam-installation/153905-mpi-compiling-version-mismatch.html#post549532]
 * [http://www.cfd-online.com/Forums/openfoam/85702-installing-discretizer-2.html#post548809]
+* [http://www.cfd-online.com/Forums/openfoam-installation/153639-error-using-paraview-foam-extend-3-1-a.html#post548364]
 
 * [http://www.cfd-online.com/Forums/openfoam-paraview/151879-new-installation-gives-only-segmentation-faults.html#post542850]
 
