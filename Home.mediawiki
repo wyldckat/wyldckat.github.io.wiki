@@ -23,6 +23,9 @@ Ongoing:
 
 ===== TO-DO - Installation related threads =====
 
+* [http://www.cfd-online.com/Forums/engrid/154259-engrid-gui-doesnt-appear.html#post549886]
+** Gotta think of a reason why enGrid wouldn't start...
+
 * [http://www.cfd-online.com/Forums/openfoam-paraview/151879-new-installation-gives-only-segmentation-faults.html#post542850]
 
 The ones below require some considerable time put into them:
