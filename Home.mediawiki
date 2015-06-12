@@ -25,6 +25,7 @@ Ongoing:
 
 * [http://www.cfd-online.com/Forums/engrid/154259-engrid-gui-doesnt-appear.html#post549886]
 ** Gotta think of a reason why enGrid wouldn't start...
+* [http://www.cfd-online.com/Forums/openfoam-installation/153905-mpi-compiling-version-mismatch.html#post549532]
 
 * [http://www.cfd-online.com/Forums/openfoam-paraview/151879-new-installation-gives-only-segmentation-faults.html#post542850]
 
