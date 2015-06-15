@@ -24,8 +24,6 @@ Ongoing:
 ===== TO-DO - Installation related threads =====
 
 
-* [http://www.cfd-online.com/Forums/openfoam-installation/153072-trouble-installing-paraview-plugins.html#post550283]
-** openSUSE 13.2...
 * [http://www.cfd-online.com/Forums/openfoam/85702-installing-discretizer-2.html#post548809]
 * [http://www.cfd-online.com/Forums/openfoam-installation/153639-error-using-paraview-foam-extend-3-1-a.html#post548364]
 
