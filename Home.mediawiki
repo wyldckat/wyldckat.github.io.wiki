@@ -23,6 +23,9 @@ Ongoing:
 
 ===== TO-DO - Installation related threads =====
 
+
+* [http://www.cfd-online.com/Forums/openfoam-installation/153072-trouble-installing-paraview-plugins.html#post550283]
+** openSUSE 13.2...
 * [http://www.cfd-online.com/Forums/engrid/154259-engrid-gui-doesnt-appear.html#post549886]
 ** Gotta think of a reason why enGrid wouldn't start...
 * [http://www.cfd-online.com/Forums/openfoam-installation/153905-mpi-compiling-version-mismatch.html#post549532]
