@@ -25,6 +25,9 @@ Ongoing:
 
 
 * [http://www.cfd-online.com/Forums/openfoam/85702-installing-discretizer-2.html#post548809]
+<code>
+for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=require_relative '"$b"'=" $c; done; done
+</code>
 * [http://www.cfd-online.com/Forums/openfoam-installation/153639-error-using-paraview-foam-extend-3-1-a.html#post548364]
 
 
