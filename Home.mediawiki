@@ -103,6 +103,7 @@ The ones below require some considerable time put into them:
 # [http://www.cfd-online.com/Forums/openfoam-solving/139356-acmi-patch.html#post544865]
 #* ACMI: this needs being looked into, since restarting the simulation seems to solve part of the problem...
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/152522-filter-problem-unalloclabellist.html]
+# [http://www.cfd-online.com/Forums/openfoam-solving/152063-cyclicami-what-each-transform-type.html#post550518]
 
 
 These will take considerable time/effort to handle:
