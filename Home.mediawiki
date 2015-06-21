@@ -45,6 +45,7 @@ The ones below require some considerable time put into them:
 
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/153657-scalartransportfoam-issue-dynamic-meshes.html#post550196]
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/154315-wallheatflux-rhocentralfoam.html#post550303]
+# [http://www.cfd-online.com/Forums/openfoam-paraview/50662-paraview-greek-symbols.html#post550884]
 # [https://github.com/7islands/vtkPOFFReader/pull/9]
 #* Need to review the code and split the test cases from the source code.
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/152522-filter-problem-unalloclabellist.html#post546841]
