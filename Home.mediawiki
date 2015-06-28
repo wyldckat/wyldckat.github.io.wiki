@@ -51,6 +51,7 @@ The ones below require some considerable time put into them:
 #* Possible bug
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/141321-immersed-boundary-method-openfoam-3-1-ext-2.html#post542911]
 # [http://www.cfd-online.com/Forums/openfoam/146697-getting-started-openfoam.html#post551996]
+# [http://www.cfd-online.com/Forums/openfoam-meshing/68203-how-delete-cells-based-checkmesh.html#post551882]
 # [https://github.com/7islands/vtkPOFFReader/pull/9]
 #* Need to review the code and split the test cases from the source code.
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/152522-filter-problem-unalloclabellist.html#post546841]
