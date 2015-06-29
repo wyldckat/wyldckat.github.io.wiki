@@ -24,6 +24,8 @@ Ongoing:
 ===== TO-DO - Installation related threads =====
 
 
+* [http://www.cfd-online.com/Forums/openfoam-installation/155228-issues-openmpi-compilation.html]
+
 * [http://www.cfd-online.com/Forums/openfoam/85702-installing-discretizer-2.html#post548809]
 <code>
 for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=require_relative '"$b"'=" $c; done; done
