@@ -55,8 +55,11 @@ The ones below require some considerable time put into them:
 # [http://www.cfd-online.com/Forums/openfoam/146697-getting-started-openfoam.html#post551996]
 # [http://www.cfd-online.com/Forums/openfoam-meshing/68203-how-delete-cells-based-checkmesh.html#post551882]
 # [http://www.cfd-online.com/Forums/openfoam-meshing-other/154543-problem-export-unstructured-mesh-openfoam.html#post551880]
+# [http://www.cfd-online.com/Forums/paraview/155354-clip-filter-type-cylinder.html#post552554]
+#* [http://www.cfd-online.com/Forums/openfoam-paraview/95729-cut-clip-cylinder-instead-sphere-plane.html#post552844]
 # [https://github.com/7islands/vtkPOFFReader/pull/9]
 #* Need to review the code and split the test cases from the source code.
+# [http://www.cfd-online.com/Forums/openfoam-paraview/61047-native-paraview-reader-bugs-14.html#post552781]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/152522-filter-problem-unalloclabellist.html#post546841]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/152937-interface-reconstruction-point-value-access.html#post546798]
 #* and the post after that
