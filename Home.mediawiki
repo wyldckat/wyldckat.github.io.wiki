@@ -9,7 +9,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 === Availability to answer questions on the CFD-Online forum ===
 
-'''Sorry, but don't expect answers from me before July 2015. I'll try to answer the ones I can until then.'''
+'''Sorry, but don't expect answers from me before the end of July 2015. I'll try to answer the ones I can until then.'''
 
 
 ==== Threads and posts I still want to answer to: ====
@@ -61,6 +61,7 @@ The ones below require some considerable time put into them:
 # [https://github.com/7islands/vtkPOFFReader/pull/9]
 #* Need to review the code and split the test cases from the source code.
 # [http://www.cfd-online.com/Forums/openfoam-paraview/61047-native-paraview-reader-bugs-14.html#post552781]
+# [http://www.cfd-online.com/Forums/openfoam-solving/154868-janaf-warning-printstack-error-simulating-coal-gasification-coalchemistryfoam.html#post552618]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/152522-filter-problem-unalloclabellist.html#post546841]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/152937-interface-reconstruction-point-value-access.html#post546798]
 #* and the post after that
