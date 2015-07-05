@@ -24,7 +24,6 @@ Ongoing:
 ===== TO-DO - Installation related threads =====
 
 
-* [http://www.cfd-online.com/Forums/openfoam-installation/155228-issues-openmpi-compilation.html]
 * [http://www.cfd-online.com/Forums/openfoam-installation/155400-problem-installing-openfoam-1-5-ubuntu-12-04-a.html]
 
 * [http://www.cfd-online.com/Forums/openfoam/85702-installing-discretizer-2.html#post548809]
