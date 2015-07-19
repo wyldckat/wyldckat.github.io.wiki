@@ -8,11 +8,9 @@ The following is a list of interesting bugs I want to try and have a look into t
 * Ensure the user time is working: https://github.com/OpenFOAM/OpenFOAM-dev/commit/54af0e335999df303eae8f71e0854c4287e4f270
 
 
-* [http://www.openfoam.org/mantisbt/view.php?id=1492]
-** Need to figure out if "freeglut3-dev" is better than "libglu1-mesa-dev"
-
 * [http://www.openfoam.org/mantisbt/view.php?id=1530]
 
+```
     OK, I did a bit of looking into this and here's what I've seen so far:
 
     1- The tutorial "multiphase/interDyMFoam/ras/floatingObject" can be used for testing this, since it has the field "pointDisplacement", which is critical for the proper operation of the simulation.
@@ -26,12 +24,14 @@ The following is a list of interesting bugs I want to try and have a look into t
           redistributePar
 
     2- There are a lot of mappings that need to be done in several places!!!
+```
 
 
 = Bugs that need preliminary diagnosis =
 
 These will take some considerable time to do.
 
+# [http://www.openfoam.org/mantisbt/view.php?id=1692]
 # [http://www.openfoam.org/mantisbt/view.php?id=741]
 #* AMI instabilities?
 # [http://www.openfoam.org/mantisbt/view.php?id=1400]
@@ -41,20 +41,9 @@ These will take some considerable time to do.
 # [http://www.openfoam.org/mantisbt/view.php?id=1023]
 # [http://www.openfoam.org/mantisbt/view.php?id=1026]
 # [http://www.openfoam.org/mantisbt/view.php?id=725]
-# [http://www.openfoam.org/mantisbt/view.php?id=1487]
-#* Hard one to diagnose without more data...
-# [http://www.openfoam.org/mantisbt/view.php?id=1559]
-# [http://www.openfoam.org/mantisbt/view.php?id=1575]
 # [http://www.openfoam.org/mantisbt/view.php?id=1645]
-# [http://www.openfoam.org/mantisbt/view.php?id=1641]
 # [http://www.openfoam.org/mantisbt/view.php?id=1681]
 #* [http://www.cfd-online.com/Forums/openfoam-solving/152404-actuator-disks-orientation-issue.html]
-# [http://www.openfoam.org/mantisbt/view.php?id=1680]
-#* Wasn't this already fixed?
-# [http://www.openfoam.org/mantisbt/view.php?id=1157]
-#* Somewhat related to #1680.
-# [http://www.openfoam.org/mantisbt/view.php?id=1697]
-# [http://www.openfoam.org/mantisbt/view.php?id=1702]
 
 
 = Feature requests =
