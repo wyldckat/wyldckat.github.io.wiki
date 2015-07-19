@@ -69,7 +69,6 @@ These will take some considerable time to do.
 #* function objects that use the "foamCalcFunctions".
 #* Documentation needs updating
 # [http://www.openfoam.org/mantisbt/view.php?id=905]
-# [http://www.openfoam.org/mantisbt/view.php?id=1567]
 # [http://www.openfoam.org/mantisbt/view.php?id=1639]
 # [http://www.openfoam.org/mantisbt/view.php?id=1569]
 #* Needs a reaaaally simple test case.
