@@ -48,7 +48,6 @@ The ones below require some considerable time put into them:
 
 ===== TO-DO - General questions to answer =====
 
-# [http://www.cfd-online.com/Forums/openfoam-post-processing/156982-fieldaverage-function-object-does-not-average-over-all-time.html#post556051]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/156721-non-uniform-velocity-profile-utility.html]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/153657-scalartransportfoam-issue-dynamic-meshes.html#post550196]
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/154315-wallheatflux-rhocentralfoam.html#post550303]
