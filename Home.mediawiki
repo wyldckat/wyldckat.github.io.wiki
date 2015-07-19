@@ -25,7 +25,6 @@ Ongoing:
 
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/155400-problem-installing-openfoam-1-5-ubuntu-12-04-a.html]
-* [http://www.cfd-online.com/Forums/openfoam-installation/103805-swak4foam-5.html#post553926]
 * [http://www.cfd-online.com/Forums/openfoam-installation-windows-mac/155312-trying-build-install-openfoam-2-4-0-lubuntu-14-04-arm7.html#post553936]
 * [http://www.cfd-online.com/Forums/openfoam-installation/150640-dakota-6-1-installation-ubuntu-14-04-a.html#post554523]
 ** Dakota on Ubuntu...
