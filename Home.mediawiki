@@ -24,16 +24,15 @@ Ongoing:
 ===== TO-DO - Installation related threads =====
 
 
-* [http://www.cfd-online.com/Forums/openfoam-installation/155400-problem-installing-openfoam-1-5-ubuntu-12-04-a.html]
 * [http://www.cfd-online.com/Forums/openfoam-installation/150640-dakota-6-1-installation-ubuntu-14-04-a.html#post554523]
 ** Dakota on Ubuntu...
-* [http://www.cfd-online.com/Forums/openfoam-installation/157048-immersed-boundary-ext-3-1-installation-problem.html]
-** Need to update the wiki page, as soon as foam-extend 3.2 is officially released...
 
 * [http://www.cfd-online.com/Forums/openfoam/85702-installing-discretizer-2.html#post548809]
 <code>
 for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=require_relative '"$b"'=" $c; done; done
 </code>
+* [http://www.cfd-online.com/Forums/openfoam-installation/157048-immersed-boundary-ext-3-1-installation-problem.html]
+** Need to update the wiki page, as soon as foam-extend 3.2 is officially released...
 * [http://www.cfd-online.com/Forums/openfoam-installation/153639-error-using-paraview-foam-extend-3-1-a.html#post548364]
 
 
