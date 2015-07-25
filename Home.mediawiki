@@ -26,6 +26,7 @@ Ongoing:
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/113239-error-installing-swak4foam-7.html#post556428]
 ** Need OpenFOAM 2.3.1 to test building the latest swak4Foam...
+*** Tested. Found no problems.
 ** [http://openfoamwiki.net/index.php/Installation/swak4Foam] - instructions seriously need to be revised, because it's not properly organized... I lost my train a thought back then...
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/150640-dakota-6-1-installation-ubuntu-14-04-a.html#post554523]
