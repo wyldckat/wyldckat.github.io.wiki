@@ -48,6 +48,7 @@ The ones below require some considerable time put into them:
 
 ===== TO-DO - General questions to answer =====
 
+# [http://www.cfd-online.com/Forums/openfoam-paraview/116922-plot-cp-airfoils-2.html#post556983]
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/156982-fieldaverage-function-object-does-not-average-over-all-time.html#post556089]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/156721-non-uniform-velocity-profile-utility.html]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/153657-scalartransportfoam-issue-dynamic-meshes.html#post550196]
