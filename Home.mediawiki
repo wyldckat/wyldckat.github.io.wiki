@@ -9,7 +9,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 === Availability to answer questions on the CFD-Online forum ===
 
-'''Sorry, but don't expect answers from me before the end of July 2015. I'll try to answer the ones I can until then.'''
+'''Sorry, but don't expect answers from me before the 3rd of August 2015. I'll try to answer the ones I can until then.'''
 
 
 ==== Threads and posts I still want to answer to: ====
@@ -18,9 +18,15 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * Please feel free to check these links and to answer to them yourself!
 
 Ongoing:
-# Wrapping up the pending topics here: [http://www.cfd-online.com/Forums/openfoam-installation/102534-discussion-restructuring-installation-page-openfoamwiki-net.html]
+# On the 2nd of August 2015 - Finish wrapping up the pending topics here: [http://www.cfd-online.com/Forums/openfoam-installation/102534-discussion-restructuring-installation-page-openfoamwiki-net.html]
 #* [http://openfoamwiki.net/index.php/User:Wyldckat#List_of_pages_I_have_yet_to_finish_writing]
+#** [http://openfoamwiki.net/index.php/Installation/Linux/OpenFOAM-2.1.1#Building_Code_Documentation]
+#** TODO: [http://openfoamwiki.net/index.php?title=Installation/Build_the_Code_Documentation_with_Doxygen&action=edit]
+<pre>
+TODO...
 
+[[Category:Installing OpenFOAM - Other Details]]
+</pre>
 
 
 ===== TO-DO - Installation related threads =====
