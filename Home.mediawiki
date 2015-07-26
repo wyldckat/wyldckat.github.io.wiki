@@ -174,6 +174,8 @@ These will take considerable time/effort to handle:
 * [http://openfoamwiki.net/index.php/HowTo_setting_up_dynamic_mesh_cases]
 ** Need to recover more of the missing data...
 
+* FAQ needed, but I still need to reproduce the error to get more details: [http://www.cfd-online.com/Forums/openfoam-installation/157138-having-problems-installing-openfoam-2-2-2-ubuntu-14-04-a.html#post556509]
+
 * Need to create a wiki page that explains how to clean up after the build is complete, so that the user can save space.
 
 * [http://openfoamwiki.net/index.php/Tecplot]
