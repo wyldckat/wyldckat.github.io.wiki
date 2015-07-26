@@ -18,7 +18,9 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * Please feel free to check these links and to answer to them yourself!
 
 Ongoing:
-# Nothing at the moment.
+# Wrapping up the pending topics here: [http://www.cfd-online.com/Forums/openfoam-installation/102534-discussion-restructuring-installation-page-openfoamwiki-net.html]
+#* [http://openfoamwiki.net/index.php/User:Wyldckat#List_of_pages_I_have_yet_to_finish_writing]
+
 
 
 ===== TO-DO - Installation related threads =====
