@@ -67,6 +67,7 @@ The ones below require some considerable time put into them:
 #* Possible bug
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/157077-porousinterfoam-permeable-wall-bc-should-used.html#post555973]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/141321-immersed-boundary-method-openfoam-3-1-ext-2.html#post542911]
+#* [http://www.cfd-online.com/Forums/openfoam-programming-development/141321-immersed-boundary-method-openfoam-3-1-ext-2.html#post557134]
 # [http://www.cfd-online.com/Forums/openfoam/146697-getting-started-openfoam.html#post551996]
 # [http://www.cfd-online.com/Forums/openfoam-meshing/68203-how-delete-cells-based-checkmesh.html#post551882]
 # [http://www.cfd-online.com/Forums/openfoam-meshing-other/154543-problem-export-unstructured-mesh-openfoam.html#post551880]
