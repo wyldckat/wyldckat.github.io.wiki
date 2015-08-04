@@ -43,6 +43,9 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 ** Need to update the wiki page, as soon as foam-extend 3.2 is officially released...
 * [http://www.cfd-online.com/Forums/openfoam-installation/153639-error-using-paraview-foam-extend-3-1-a.html#post548364]
 
+* Interesting details on Xorg:
+** https://pleiades.ucsc.edu/hyades/OpenGL_on_Nvidia_K20
+** http://www.openfoam.org/mantisbt/view.php?id=1808
 
 The ones below require some considerable time put into them:
 
