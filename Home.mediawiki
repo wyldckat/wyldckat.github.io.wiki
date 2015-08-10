@@ -31,7 +31,6 @@ TODO...
 
 ===== TO-DO - Installation related threads =====
 
-* [http://www.cfd-online.com/Forums/openfoam-installation/157646-swak4foam-compilation-cant-find-lopenfoam.html#post558401]
 * [http://www.cfd-online.com/Forums/openfoam-installation/157440-cgal-delaunay_triangulation_2-h.html#post558437]
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/150640-dakota-6-1-installation-ubuntu-14-04-a.html#post554523]
