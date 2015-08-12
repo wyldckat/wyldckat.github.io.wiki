@@ -31,6 +31,7 @@ TODO...
 
 ===== TO-DO - Installation related threads =====
 
+* [http://www.cfd-online.com/Forums/openfoam-installation/157974-problem-installing-swak4foam.html]
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/150640-dakota-6-1-installation-ubuntu-14-04-a.html#post554523]
 ** Dakota on Ubuntu...
