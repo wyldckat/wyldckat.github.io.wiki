@@ -9,7 +9,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 === Availability to answer questions on the CFD-Online forum ===
 
-'''Sorry, but don't expect answers from me before the 12th of August 2015. I'll try to answer the ones I can until then.'''
+'''Will be on vacation for the most part of August. Will try to answer as many questions as possible and to clean up my looooong backlog :(.'''
 
 
 ==== Threads and posts I still want to answer to: ====
@@ -18,7 +18,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * Please feel free to check these links and to answer to them yourself!
 
 Ongoing:
-# Objective for the 10th of August 2015 - Finish wrapping up the pending topics here: [http://www.cfd-online.com/Forums/openfoam-installation/102534-discussion-restructuring-installation-page-openfoamwiki-net.html]
+# Objective for... uhm... sometime in August 2015 - Finish wrapping up the pending topics here: [http://www.cfd-online.com/Forums/openfoam-installation/102534-discussion-restructuring-installation-page-openfoamwiki-net.html]
 #* [http://openfoamwiki.net/index.php/User:Wyldckat#List_of_pages_I_have_yet_to_finish_writing]
 #** [http://openfoamwiki.net/index.php/Installation/Linux/OpenFOAM-2.1.1#Building_Code_Documentation]
 #** TODO: [http://openfoamwiki.net/index.php?title=Installation/Build_the_Code_Documentation_with_Doxygen&action=edit]
@@ -75,6 +75,7 @@ The ones below require some considerable time put into them:
 # [http://www.cfd-online.com/Forums/openfoam-solving/128112-problems-surfacescalafield.html#post552393]
 #* Possible bug
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/157077-porousinterfoam-permeable-wall-bc-should-used.html#post555973]
+# [http://www.cfd-online.com/Forums/openfoam-solving/96641-floating-object-tutorial.html#post559481]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/141321-immersed-boundary-method-openfoam-3-1-ext-2.html#post542911]
 #* [http://www.cfd-online.com/Forums/openfoam-programming-development/141321-immersed-boundary-method-openfoam-3-1-ext-2.html#post557134]
 # [http://www.cfd-online.com/Forums/openfoam/146697-getting-started-openfoam.html#post551996]
