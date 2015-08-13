@@ -60,6 +60,7 @@ The ones below require some considerable time put into them:
 
 ===== TO-DO - General questions to answer =====
 
+# [http://www.cfd-online.com/Forums/openfoam-pre-processing/157077-porousinterfoam-permeable-wall-bc-should-used.html#post559435]
 # [http://www.cfd-online.com/Forums/openfoam/78047-2-errors.html#post558775]
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/117099-calcfvcgrad.html#post558372]
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/141527-how-define-velocity-circular-inlet-file.html#post558253]
