@@ -18,6 +18,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * Please feel free to check these links and to answer to them yourself!
 
 Ongoing:
+# [http://www.cfd-online.com/Forums/openfoam-post-processing/156982-fieldaverage-function-object-does-not-average-over-all-time.html#post556089]
 # Objective for... uhm... sometime in August 2015 - Finish wrapping up the pending topics here: [http://www.cfd-online.com/Forums/openfoam-installation/102534-discussion-restructuring-installation-page-openfoamwiki-net.html]
 #* [http://openfoamwiki.net/index.php/User:Wyldckat#List_of_pages_I_have_yet_to_finish_writing]
 #** [http://openfoamwiki.net/index.php/Installation/Linux/OpenFOAM-2.1.1#Building_Code_Documentation]
@@ -60,7 +61,6 @@ The ones below require some considerable time put into them:
 
 ===== TO-DO - General questions to answer =====
 
-# [http://www.cfd-online.com/Forums/openfoam-post-processing/156982-fieldaverage-function-object-does-not-average-over-all-time.html#post556089]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/156721-non-uniform-velocity-profile-utility.html]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/153657-scalartransportfoam-issue-dynamic-meshes.html#post550196]
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/154315-wallheatflux-rhocentralfoam.html#post550303]
