@@ -33,6 +33,8 @@ These will take some considerable time to do.
 
 # [http://www.openfoam.org/mantisbt/view.php?id=1826]
 # [http://www.openfoam.org/mantisbt/view.php?id=1767]
+# [http://www.openfoam.org/mantisbt/view.php?id=1681]
+#* [http://www.cfd-online.com/Forums/openfoam-solving/152404-actuator-disks-orientation-issue.html]
 # [http://www.openfoam.org/mantisbt/view.php?id=1692]
 # [http://www.openfoam.org/mantisbt/view.php?id=741]
 #* AMI instabilities?
@@ -44,8 +46,7 @@ These will take some considerable time to do.
 # [http://www.openfoam.org/mantisbt/view.php?id=1026]
 # [http://www.openfoam.org/mantisbt/view.php?id=725]
 # [http://www.openfoam.org/mantisbt/view.php?id=1645]
-# [http://www.openfoam.org/mantisbt/view.php?id=1681]
-#* [http://www.cfd-online.com/Forums/openfoam-solving/152404-actuator-disks-orientation-issue.html]
+# [http://www.openfoam.org/mantisbt/view.php?id=1682]
 
 
 = Feature requests =
