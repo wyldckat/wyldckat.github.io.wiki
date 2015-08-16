@@ -60,7 +60,6 @@ The ones below require some considerable time put into them:
 
 ===== TO-DO - General questions to answer =====
 
-# [http://www.cfd-online.com/Forums/openfoam-pre-processing/141527-how-define-velocity-circular-inlet-file.html#post558253]
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/119210-what-does-postprocessing-swak-code-do-2.html#post558230]
 # [http://www.cfd-online.com/Forums/openfoam-paraview/116922-plot-cp-airfoils-2.html#post557255]
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/156982-fieldaverage-function-object-does-not-average-over-all-time.html#post556089]
