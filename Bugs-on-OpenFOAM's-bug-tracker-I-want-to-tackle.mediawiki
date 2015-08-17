@@ -49,10 +49,12 @@ These will take some considerable time to do.
 # [http://www.openfoam.org/mantisbt/view.php?id=1645]
 # [http://www.openfoam.org/mantisbt/view.php?id=1682]
 # [http://www.openfoam.org/mantisbt/view.php?id=897]
+# [http://www.openfoam.org/mantisbt/view.php?id=1431]
 
 
 = Feature requests =
 
+# [http://www.openfoam.org/mantisbt/view.php?id=1215]
 # [http://www.openfoam.org/mantisbt/view.php?id=347]
 #* Actually, this is just needs some code clean up and making a pull request for the contribution request.
 # [http://www.openfoam.org/mantisbt/view.php?id=1428]
