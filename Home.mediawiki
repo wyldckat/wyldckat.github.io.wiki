@@ -60,7 +60,6 @@ The ones below require some considerable time put into them:
 
 ===== TO-DO - General questions to answer =====
 
-# [http://www.cfd-online.com/Forums/openfoam-paraview/50662-paraview-greek-symbols.html#post550884]
 # [http://www.cfd-online.com/Forums/openfoam/133470-openfoam-tutorial-problems-heatexchanger.html#post550831]
 # [http://www.cfd-online.com/Forums/openfoam-solving/128112-problems-surfacescalafield.html#post552393]
 #* Possible bug
