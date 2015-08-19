@@ -60,7 +60,8 @@ The ones below require some considerable time put into them:
 
 ===== TO-DO - General questions to answer =====
 
-# [http://www.cfd-online.com/Forums/openfoam/133470-openfoam-tutorial-problems-heatexchanger.html#post550831]
+# [http://www.cfd-online.com/Forums/openfoam/133470-openfoam-tutorial-problems-heatexchanger.html#post560124]
+#* Still haven't figured out how to fix the planeWall2D case for 2.3.x...
 # [http://www.cfd-online.com/Forums/openfoam-solving/128112-problems-surfacescalafield.html#post552393]
 #* Possible bug
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/157077-porousinterfoam-permeable-wall-bc-should-used.html#post555973]
