@@ -18,6 +18,8 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * Please feel free to check these links and to answer to them yourself!
 
 Ongoing:
+# [http://www.cfd-online.com/Forums/openfoam/133470-openfoam-tutorial-problems-heatexchanger.html#post560124]
+#* Still haven't figured out how to fix the planeWall2D case for 2.3.x...
 # Objective for... uhm... sometime in August 2015 - Finish wrapping up the pending topics here: [http://www.cfd-online.com/Forums/openfoam-installation/102534-discussion-restructuring-installation-page-openfoamwiki-net.html]
 #* [http://openfoamwiki.net/index.php/User:Wyldckat#List_of_pages_I_have_yet_to_finish_writing]
 #** [http://openfoamwiki.net/index.php/Installation/Linux/OpenFOAM-2.1.1#Building_Code_Documentation]
@@ -60,8 +62,6 @@ The ones below require some considerable time put into them:
 
 ===== TO-DO - General questions to answer =====
 
-# [http://www.cfd-online.com/Forums/openfoam/133470-openfoam-tutorial-problems-heatexchanger.html#post560124]
-#* Still haven't figured out how to fix the planeWall2D case for 2.3.x...
 # [http://www.cfd-online.com/Forums/openfoam-solving/128112-problems-surfacescalafield.html#post552393]
 #* Possible bug
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/157077-porousinterfoam-permeable-wall-bc-should-used.html#post555973]
