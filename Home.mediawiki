@@ -25,7 +25,6 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * Please feel free to check these links and to answer to them yourself!
 
 Ongoing:
-# [http://www.cfd-online.com/Forums/openfoam-solving/154868-janaf-warning-printstack-error-simulating-coal-gasification-coalchemistryfoam.html#post552618]
 # [http://www.cfd-online.com/Forums/openfoam/133470-openfoam-tutorial-problems-heatexchanger.html#post560124]
 #* Still haven't figured out how to fix the planeWall2D case for 2.3.x...
 # Objective for... uhm... sometime in August 2015 - Finish wrapping up the pending topics here: [http://www.cfd-online.com/Forums/openfoam-installation/102534-discussion-restructuring-installation-page-openfoamwiki-net.html]
@@ -78,11 +77,7 @@ The ones below require some considerable time put into them:
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/152522-filter-problem-unalloclabellist.html#post546841]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/152937-interface-reconstruction-point-value-access.html#post546798]
 #* and the post after that
-# [http://www.cfd-online.com/Forums/openfoam-bugs/153082-thermalbaffle1d-showing-bad-behavior.html#post546783]
-#* [http://www.cfd-online.com/Forums/openfoam-bugs/153680-possible-bug-fvdom-when-odd-number-ntheta-used.html]
-# [http://www.cfd-online.com/Forums/openfoam-post-processing/92515-execflowfunctionobjects-unknown-field-problem.html#post547698]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/144714-problem-implementing-non-linear-sgs-model-2.html#post547495]
-# [http://www.cfd-online.com/Forums/hardware/153046-hpc-server-amd-40-million-cells-how-cores-do-i-need-where-i-can-buy.html#post547872]
 # [http://www.cfd-online.com/Forums/openfoam-paraview/86971-generation-streamlines-possible-have-area-source-seed-type.html]
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/131044-oscillating-cylinder-dynamic-mesh-5.html#post540115]
 #* [http://www.cfd-online.com/Forums/openfoam-pre-processing/131044-oscillating-cylinder-dynamic-mesh-5.html#post540325]
