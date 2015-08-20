@@ -25,6 +25,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * Please feel free to check these links and to answer to them yourself!
 
 Ongoing:
+# [http://www.cfd-online.com/Forums/openfoam-solving/154868-janaf-warning-printstack-error-simulating-coal-gasification-coalchemistryfoam.html#post552618]
 # [http://www.cfd-online.com/Forums/openfoam/133470-openfoam-tutorial-problems-heatexchanger.html#post560124]
 #* Still haven't figured out how to fix the planeWall2D case for 2.3.x...
 # Objective for... uhm... sometime in August 2015 - Finish wrapping up the pending topics here: [http://www.cfd-online.com/Forums/openfoam-installation/102534-discussion-restructuring-installation-page-openfoamwiki-net.html]
@@ -74,7 +75,6 @@ The ones below require some considerable time put into them:
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/141321-immersed-boundary-method-openfoam-3-1-ext-2.html#post542911]
 #* [http://www.cfd-online.com/Forums/openfoam-programming-development/141321-immersed-boundary-method-openfoam-3-1-ext-2.html#post557134]
 # [http://www.cfd-online.com/Forums/openfoam/146697-getting-started-openfoam.html#post551996]
-# [http://www.cfd-online.com/Forums/openfoam-solving/154868-janaf-warning-printstack-error-simulating-coal-gasification-coalchemistryfoam.html#post552618]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/152522-filter-problem-unalloclabellist.html#post546841]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/152937-interface-reconstruction-point-value-access.html#post546798]
 #* and the post after that
