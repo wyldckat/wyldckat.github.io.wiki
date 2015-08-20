@@ -12,12 +12,20 @@ By the way, if you want to know some of the neat tricks I write about on the for
 '''Will be on vacation for the most part of August. Will try to answer as many questions as possible and to clean up my looooong backlog :(.'''
 
 
+==== vtkPOFFReader ====
+
+# [https://github.com/7islands/vtkPOFFReader/pull/9]
+#* Need to review the code and split the test cases from the source code.
+# [http://www.cfd-online.com/Forums/openfoam-paraview/61047-native-paraview-reader-bugs-14.html#post552781]
+
+
 ==== Threads and posts I still want to answer to: ====
 
 '''Notes''':
 * Please feel free to check these links and to answer to them yourself!
 
 Ongoing:
+# [http://www.cfd-online.com/Forums/openfoam-programming-development/157276-fvc-laplacian-rauf-p_rgh-versus-fvm-laplacian-rauf-p_rgh.html]
 # [http://www.cfd-online.com/Forums/openfoam/133470-openfoam-tutorial-problems-heatexchanger.html#post560124]
 #* Still haven't figured out how to fix the planeWall2D case for 2.3.x...
 # Objective for... uhm... sometime in August 2015 - Finish wrapping up the pending topics here: [http://www.cfd-online.com/Forums/openfoam-installation/102534-discussion-restructuring-installation-page-openfoamwiki-net.html]
@@ -67,10 +75,6 @@ The ones below require some considerable time put into them:
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/141321-immersed-boundary-method-openfoam-3-1-ext-2.html#post542911]
 #* [http://www.cfd-online.com/Forums/openfoam-programming-development/141321-immersed-boundary-method-openfoam-3-1-ext-2.html#post557134]
 # [http://www.cfd-online.com/Forums/openfoam/146697-getting-started-openfoam.html#post551996]
-# [https://github.com/7islands/vtkPOFFReader/pull/9]
-#* Need to review the code and split the test cases from the source code.
-# [http://www.cfd-online.com/Forums/openfoam-paraview/61047-native-paraview-reader-bugs-14.html#post552781]
-# [http://www.cfd-online.com/Forums/openfoam-programming-development/157276-fvc-laplacian-rauf-p_rgh-versus-fvm-laplacian-rauf-p_rgh.html]
 # [http://www.cfd-online.com/Forums/openfoam-solving/154868-janaf-warning-printstack-error-simulating-coal-gasification-coalchemistryfoam.html#post552618]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/152522-filter-problem-unalloclabellist.html#post546841]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/152937-interface-reconstruction-point-value-access.html#post546798]
