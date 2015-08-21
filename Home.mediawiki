@@ -129,8 +129,6 @@ The ones below require some considerable time put into them:
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/152522-filter-problem-unalloclabellist.html]
 # [http://www.cfd-online.com/Forums/openfoam-solving/152063-cyclicami-what-each-transform-type.html#post550518]
 # [http://www.cfd-online.com/Forums/openfoam-solving/157302-case-running-parallel-gives-error-whereby-running-serial-works.html]
-# [http://www.cfd-online.com/Forums/openfoam-post-processing/119210-what-does-postprocessing-swak-code-do-2.html#post559985]
-#* [http://www.cfd-online.com/Forums/openfoam-post-processing/153863-calculating-mass-flow-rate-multiphase-flows.html]
 
 These will take considerable time/effort to handle:
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/144714-problem-implementing-non-linear-sgs-model-2.html#post530905]
