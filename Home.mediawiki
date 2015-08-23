@@ -36,6 +36,8 @@ TODO...
 
 [[Category:Installing OpenFOAM - Other Details]]
 </pre>
+# Notes for ParaView:
+#* http://www.cfd-online.com/Forums/openfoam-installation/136504-paraview-not-found-when-installing-openfoam-ubuntu-14-04-a.html#post495256
 
 
 ===== TO-DO - Installation related threads =====
