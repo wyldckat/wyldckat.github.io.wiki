@@ -9,7 +9,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 === Availability to answer questions on the CFD-Online forum ===
 
-'''Will be on vacation for the most part of August. Will try to answer as many questions as possible and to clean up my looooong backlog :(.'''
+'''Didn't manage to clean up my to-do list before the end of my vacations :( Don't expect answers from me before the 29th of August.'''
 
 
 ==== vtkPOFFReader ====
