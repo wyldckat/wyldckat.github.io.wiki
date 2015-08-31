@@ -71,6 +71,7 @@ The ones below require some considerable time put into them:
 
 ===== TO-DO - General questions to answer =====
 
+# [http://www.cfd-online.com/Forums/openfoam-pre-processing/156892-sourcesproperties-openfoam-create-swirl.html#post561703]
 # [http://www.cfd-online.com/Forums/openfoam-solving/153893-rotordisksource-actuator-disc.html#post549095]
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/156892-sourcesproperties-openfoam-create-swirl.html#post560574]
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/116371-sampledict-controldict-2.html#post560248]
