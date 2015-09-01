@@ -25,6 +25,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * Please feel free to check these links and to answer to them yourself!
 
 Ongoing:
+# [http://www.cfd-online.com/Forums/openfoam-pre-processing/156892-sourcesproperties-openfoam-create-swirl.html#post561703]
 # [http://www.cfd-online.com/Forums/openfoam/133470-openfoam-tutorial-problems-heatexchanger.html#post560124]
 #* Still haven't figured out how to fix the planeWall2D case for 2.3.x...
 # Objective for... uhm... sometime in August 2015 - Finish wrapping up the pending topics here: [http://www.cfd-online.com/Forums/openfoam-installation/102534-discussion-restructuring-installation-page-openfoamwiki-net.html]
@@ -43,6 +44,7 @@ TODO...
 ===== TO-DO - Installation related threads =====
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/157974-problem-installing-swak4foam.html]
+** Also pretty sure this needs to be updated: http://openfoamwiki.net/index.php/Installation/swak4Foam/Downloading#swak4Foam_development_version_for_OpenFOAM_2.x_and_foam-extend_3.x
 
 * Request via PM was made to add instructions for Ubuntu 14.04 in https://openfoamwiki.net/index.php/Installation/Linux/OpenFOAM-1.6-ext/Ubuntu
 ** The person was already able to install it and provided the following details:
@@ -81,7 +83,6 @@ The ones below require some considerable time put into them:
 
 ===== TO-DO - General questions to answer =====
 
-# [http://www.cfd-online.com/Forums/openfoam-pre-processing/156892-sourcesproperties-openfoam-create-swirl.html#post561703]
 # [http://www.cfd-online.com/Forums/openfoam-solving/153893-rotordisksource-actuator-disc.html#post549095]
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/156892-sourcesproperties-openfoam-create-swirl.html#post560574]
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/116371-sampledict-controldict-2.html#post560248]
