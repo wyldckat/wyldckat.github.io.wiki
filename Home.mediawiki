@@ -44,6 +44,16 @@ TODO...
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/157974-problem-installing-swak4foam.html]
 
+* Request via PM was made to add instructions for Ubuntu 14.04 in https://openfoamwiki.net/index.php/Installation/Linux/OpenFOAM-1.6-ext/Ubuntu
+** The person was already able to install it and provided the following details:
+
+  Most of the process is alright but with some small changes are needed, namely:
+
+  - when installing necessary packages in step 2, "binutils-dev" is now called "libiberty-dev"
+
+  - in Stage 3 of ThirdParty AllMake (called in as part of 13), the I got an error with the installation of the rpm package related to the access tot he rpm database of Ubuntu. I think this might be specific of my computer (missing package?). It was solved converting the .rpm's into .deb's (with alien) and then installing with dpkg, which might be a more general solution.
+
+
 * [http://www.cfd-online.com/Forums/openfoam-installation/150640-dakota-6-1-installation-ubuntu-14-04-a.html#post554523]
 ** Dakota on Ubuntu...
 
