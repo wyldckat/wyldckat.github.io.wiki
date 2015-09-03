@@ -54,6 +54,7 @@ TODO...
 
   - in Stage 3 of ThirdParty AllMake (called in as part of 13), the I got an error with the installation of the rpm package related to the access tot he rpm database of Ubuntu. I think this might be specific of my computer (missing package?). It was solved converting the .rpm's into .deb's (with alien) and then installing with dpkg, which might be a more general solution.
 
+* foam-extend, issues with libccmio 32-bit: [http://www.cfd-online.com/Forums/openfoam-installation/158667-problem-when-installing-foam-extend-1-6-a.html#post562068]
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/150640-dakota-6-1-installation-ubuntu-14-04-a.html#post554523]
 ** Dakota on Ubuntu...
