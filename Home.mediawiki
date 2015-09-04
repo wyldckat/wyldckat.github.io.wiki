@@ -45,15 +45,6 @@ TODO...
 * [http://www.cfd-online.com/Forums/openfoam-installation/157974-problem-installing-swak4foam.html]
 ** Also pretty sure this needs to be updated: http://openfoamwiki.net/index.php/Installation/swak4Foam/Downloading#swak4Foam_development_version_for_OpenFOAM_2.x_and_foam-extend_3.x
 
-* Request via PM was made to add instructions for Ubuntu 14.04 in https://openfoamwiki.net/index.php/Installation/Linux/OpenFOAM-1.6-ext/Ubuntu
-** The [http://www.cfd-online.com/Forums/members/nacholarrabide.html person] was already able to install it and provided the following details:
-
-  Most of the process is alright but with some small changes are needed, namely:
-
-  - when installing necessary packages in step 2, "binutils-dev" is now called "libiberty-dev"
-
-  - in Stage 3 of ThirdParty AllMake (called in as part of 13), the I got an error with the installation of the rpm package related to the access tot he rpm database of Ubuntu. I think this might be specific of my computer (missing package?). It was solved converting the .rpm's into .deb's (with alien) and then installing with dpkg, which might be a more general solution.
-
 * foam-extend, issues with libccmio 32-bit: [http://www.cfd-online.com/Forums/openfoam-installation/158667-problem-when-installing-foam-extend-1-6-a.html#post562068]
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/150640-dakota-6-1-installation-ubuntu-14-04-a.html#post554523]
