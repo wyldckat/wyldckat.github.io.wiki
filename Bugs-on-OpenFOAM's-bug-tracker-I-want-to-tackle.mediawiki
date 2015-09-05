@@ -7,6 +7,9 @@ The following is a list of interesting bugs I want to try and have a look into t
 
 * Ensure the user time is working: https://github.com/OpenFOAM/OpenFOAM-dev/commit/54af0e335999df303eae8f71e0854c4287e4f270
 
+# [http://www.openfoam.org/mantisbt/view.php?id=1681]
+#* [http://www.cfd-online.com/Forums/openfoam-solving/152404-actuator-disks-orientation-issue.html]
+#* [http://www.openfoam.org/mantisbt/view.php?id=1847]
 
 * [http://www.openfoam.org/mantisbt/view.php?id=1530]
 
@@ -31,9 +34,6 @@ The following is a list of interesting bugs I want to try and have a look into t
 
 These will take some considerable time to do.
 
-# [http://www.openfoam.org/mantisbt/view.php?id=1681]
-#* [http://www.cfd-online.com/Forums/openfoam-solving/152404-actuator-disks-orientation-issue.html]
-#* [http://www.openfoam.org/mantisbt/view.php?id=1847]
 # [http://www.openfoam.org/mantisbt/view.php?id=1416]
 # [http://www.openfoam.org/mantisbt/view.php?id=1767]
 # [http://www.openfoam.org/mantisbt/view.php?id=1692]
