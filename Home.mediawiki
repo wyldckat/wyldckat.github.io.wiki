@@ -66,6 +66,7 @@ The ones below require some considerable time put into them:
 * [http://www.cfd-online.com/Forums/openfoam-installation/147526-howto-optimize-openfoam-core-i7-cpu-using-extended-instruction-set.html#post529700]
 ** [http://en.wikipedia.org/wiki/Advanced_Vector_Extensions#Operating_system_support]
 ** AVX support is more complicated than expected...
+*** Then again: https://software.intel.com/en-us/articles/using-avx-without-writing-avx-code
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/144476-foamyhexmeshtools-openfoam-2-3-0-a.html]
 ** I'm curious about this one...
