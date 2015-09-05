@@ -33,6 +33,7 @@ These will take some considerable time to do.
 
 # [http://www.openfoam.org/mantisbt/view.php?id=1681]
 #* [http://www.cfd-online.com/Forums/openfoam-solving/152404-actuator-disks-orientation-issue.html]
+#* [http://www.openfoam.org/mantisbt/view.php?id=1847]
 # [http://www.openfoam.org/mantisbt/view.php?id=1416]
 # [http://www.openfoam.org/mantisbt/view.php?id=1767]
 # [http://www.openfoam.org/mantisbt/view.php?id=1692]
