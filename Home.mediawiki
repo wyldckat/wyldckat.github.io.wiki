@@ -9,7 +9,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 === Availability to answer questions on the CFD-Online forum ===
 
-'''Didn't manage to clean up my to-do list before the end of my vacations :( Don't expect answers from me before the 5th of September.'''
+'''Don't expect answers from me before the 12th or 19th of September, I'm not sure how my upcoming weeks will go...'''
 
 
 ==== vtkPOFFReader ====
@@ -25,7 +25,6 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * Please feel free to check these links and to answer to them yourself!
 
 Ongoing:
-# [http://www.cfd-online.com/Forums/openfoam-solving/158865-hronturekfsi3-foam-extend3-1-a.html]
 # [http://www.cfd-online.com/Forums/openfoam/133470-openfoam-tutorial-problems-heatexchanger.html#post560124]
 #* Still haven't figured out how to fix the planeWall2D case for 2.3.x...
 # Objective for... uhm... sometime in August 2015 - Finish wrapping up the pending topics here: [http://www.cfd-online.com/Forums/openfoam-installation/102534-discussion-restructuring-installation-page-openfoamwiki-net.html]
@@ -47,6 +46,7 @@ TODO...
 ** Also pretty sure this needs to be updated: http://openfoamwiki.net/index.php/Installation/swak4Foam/Downloading#swak4Foam_development_version_for_OpenFOAM_2.x_and_foam-extend_3.x
 
 * foam-extend, issues with libccmio 32-bit: [http://www.cfd-online.com/Forums/openfoam-installation/158667-problem-when-installing-foam-extend-1-6-a.html#post562068]
+** It's a pretty annoying issue to fix...
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/150640-dakota-6-1-installation-ubuntu-14-04-a.html#post554523]
 ** Dakota on Ubuntu...
