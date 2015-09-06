@@ -34,6 +34,7 @@ These will take some considerable time to do.
 
 # [http://www.openfoam.org/mantisbt/view.php?id=1681]
 #* 210 degrees seems a possible candidate as well.
+# [http://www.openfoam.org/mantisbt/view.php?id=1847]
 # [http://www.openfoam.org/mantisbt/view.php?id=1416]
 # [http://www.openfoam.org/mantisbt/view.php?id=1692]
 # [http://www.openfoam.org/mantisbt/view.php?id=741]
