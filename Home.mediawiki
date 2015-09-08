@@ -51,6 +51,13 @@ TODO...
 * [http://www.cfd-online.com/Forums/openfoam-installation/150640-dakota-6-1-installation-ubuntu-14-04-a.html#post554523]
 ** Dakota on Ubuntu...
 
+* foam-extend 3.2 takes a long time to build
+** http://voices.canonical.com/jussi.pakkanen/2012/10/01/building-cc-what-really-happens-and-why-does-it-take-so-long/
+** http://stackoverflow.com/questions/373142/what-techniques-can-be-used-to-speed-up-c-compilation-times
+** https://gcc.gnu.org/onlinedocs/gcc/Precompiled-Headers.html
+*** -include headerFile.H
+** http://stackoverflow.com/questions/12437955/gcc-and-precompiled-headers
+
 * [http://www.cfd-online.com/Forums/openfoam/85702-installing-discretizer-2.html#post548809]
 <code>
 for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=require_relative '"$b"'=" $c; done; done
