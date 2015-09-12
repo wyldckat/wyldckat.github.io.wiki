@@ -25,7 +25,6 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * Please feel free to check these links and to answer to them yourself!
 
 Ongoing:
-# [http://www.cfd-online.com/Forums/openfoam-solving/158865-hronturekfsi3-foam-extend3-1-a.html#post563584]
 # [http://www.cfd-online.com/Forums/openfoam/133470-openfoam-tutorial-problems-heatexchanger.html#post560124]
 #* Still haven't figured out how to fix the planeWall2D case for 2.3.x...
 # Objective for... uhm... sometime in August 2015 - Finish wrapping up the pending topics here: [http://www.cfd-online.com/Forums/openfoam-installation/102534-discussion-restructuring-installation-page-openfoamwiki-net.html]
@@ -51,13 +50,6 @@ TODO...
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/150640-dakota-6-1-installation-ubuntu-14-04-a.html#post554523]
 ** Dakota on Ubuntu...
-
-* foam-extend 3.2 takes a long time to build
-** http://voices.canonical.com/jussi.pakkanen/2012/10/01/building-cc-what-really-happens-and-why-does-it-take-so-long/
-** http://stackoverflow.com/questions/373142/what-techniques-can-be-used-to-speed-up-c-compilation-times
-** https://gcc.gnu.org/onlinedocs/gcc/Precompiled-Headers.html
-*** -include headerFile.H
-** http://stackoverflow.com/questions/12437955/gcc-and-precompiled-headers
 
 * [http://www.cfd-online.com/Forums/openfoam/85702-installing-discretizer-2.html#post548809]
 <code>
