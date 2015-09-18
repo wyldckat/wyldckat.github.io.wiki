@@ -24,6 +24,8 @@ The following is a list of interesting bugs I want to try and have a look into t
     2- There are a lot of mappings that need to be done in several places!!!
 ```
 
+* Need to re-check this: http://www.openfoam.org/mantisbt/view.php?id=154
+
 
 = Bugs that need preliminary diagnosis =
 
