@@ -24,7 +24,6 @@ The following is a list of interesting bugs I want to try and have a look into t
     2- There are a lot of mappings that need to be done in several places!!!
 ```
 
-* Need to re-check this: http://www.openfoam.org/mantisbt/view.php?id=154
 
 
 = Bugs that need preliminary diagnosis =
@@ -36,6 +35,7 @@ These will take some considerable time to do.
 # [http://www.openfoam.org/mantisbt/view.php?id=1847]
 # [http://www.openfoam.org/mantisbt/view.php?id=1416]
 # [http://www.openfoam.org/mantisbt/view.php?id=1692]
+#* Seems related: http://www.openfoam.org/mantisbt/view.php?id=154
 # [http://www.openfoam.org/mantisbt/view.php?id=741]
 #* AMI instabilities?
 # [http://www.openfoam.org/mantisbt/view.php?id=1400]
