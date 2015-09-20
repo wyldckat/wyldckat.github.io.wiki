@@ -25,6 +25,9 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * Please feel free to check these links and to answer to them yourself!
 
 Ongoing:
+# [http://www.cfd-online.com/Forums/openfoam-programming-development/144714-problem-implementing-non-linear-sgs-model-2.html#post547495]
+#* [http://www.cfd-online.com/Forums/openfoam-programming-development/144714-problem-implementing-non-linear-sgs-model-2.html#post530905]
+#** requires adapting the source code to OpenFOAM 2.3
 # [http://www.cfd-online.com/Forums/openfoam/133470-openfoam-tutorial-problems-heatexchanger.html#post560124]
 #* Still haven't figured out how to fix the planeWall2D case for 2.3.x...
 #* Need to delete the field files that are present in the 0 folder, because they are not needed. Only the ones in the region folder are needed.
@@ -80,7 +83,6 @@ The ones below require some considerable time put into them:
 #* [http://www.cfd-online.com/Forums/openfoam-post-processing/115953-probes-sensors-runtime.html#post559621]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/141321-immersed-boundary-method-openfoam-3-1-ext-2.html#post542911]
 #* [http://www.cfd-online.com/Forums/openfoam-programming-development/141321-immersed-boundary-method-openfoam-3-1-ext-2.html#post557134]
-# [http://www.cfd-online.com/Forums/openfoam-programming-development/144714-problem-implementing-non-linear-sgs-model-2.html#post547495]
 # [http://www.cfd-online.com/Forums/openfoam-paraview/86971-generation-streamlines-possible-have-area-source-seed-type.html]
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/115303-how-can-see-cp-values-2.html#post544276]
 #* [http://www.cfd-online.com/Forums/openfoam-programming-development/152639-access-field-variables-groovybc.html#post545103]
@@ -130,8 +132,6 @@ The ones below require some considerable time put into them:
 # [http://www.cfd-online.com/Forums/openfoam-solving/157302-case-running-parallel-gives-error-whereby-running-serial-works.html]
 
 These will take considerable time/effort to handle:
-# [http://www.cfd-online.com/Forums/openfoam-programming-development/144714-problem-implementing-non-linear-sgs-model-2.html#post530905]
-#* requires adapting the source code to OpenFOAM 2.3
 # [http://www.cfd-online.com/Forums/openfoam-solving/95697-problem-using-ami-13.html#post540052]
 #* Testing how the AMI patch mesh can be morphed
 # [http://www.cfd-online.com/Forums/openfoam-solving/140463-misterious-red-boxes.html#post506517]
