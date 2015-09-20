@@ -118,7 +118,6 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 # [http://www.cfd-online.com/Forums/openfoam-solving/122998-parallel-performance-large-case-2.html#post533476]
 # [http://www.cfd-online.com/Forums/openfoam/131488-immersed-boundary-cylinder-tutorial-using-icoibfoam-application.html#post533256]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/151145-can-someone-explain-io-openfoam.html#post540136]
-# [http://www.cfd-online.com/Forums/openfoam-programming-development/140504-modify-reactingfoam-order-make-steady-state-solver.html#post541070]
 # [http://www.cfd-online.com/Forums/openfoam-solving/139356-acmi-patch.html#post544865]
 #* ACMI: this needs being looked into, since restarting the simulation seems to solve part of the problem...
 
