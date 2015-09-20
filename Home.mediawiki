@@ -25,6 +25,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * Please feel free to check these links and to answer to them yourself!
 
 Ongoing:
+# [http://www.cfd-online.com/Forums/openfoam-meshing-other/61709-problem-converting-fluent-mesh-2.html#post564808]
 # [http://www.cfd-online.com/Forums/openfoam/133470-openfoam-tutorial-problems-heatexchanger.html#post560124]
 #* Still haven't figured out how to fix the planeWall2D case for 2.3.x...
 #* Need to delete the field files that are present in the 0 folder, because they are not needed. Only the ones in the region folder are needed.
@@ -117,7 +118,6 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/149242-few-questions-k-w-sst-model-les.html#post533642]
 # [http://www.cfd-online.com/Forums/openfoam-solving/122998-parallel-performance-large-case-2.html#post533476]
 # [http://www.cfd-online.com/Forums/openfoam/131488-immersed-boundary-cylinder-tutorial-using-icoibfoam-application.html#post533256]
-# [http://www.cfd-online.com/Forums/openfoam-programming-development/151145-can-someone-explain-io-openfoam.html#post540136]
 # [http://www.cfd-online.com/Forums/openfoam-solving/139356-acmi-patch.html#post544865]
 #* ACMI: this needs being looked into, since restarting the simulation seems to solve part of the problem...
 
