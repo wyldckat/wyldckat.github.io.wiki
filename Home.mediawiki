@@ -76,9 +76,6 @@ The ones below require some considerable time put into them:
 
 ===== TO-DO - General questions to answer =====
 
-# [http://www.cfd-online.com/Forums/openfoam/149277-map-openfoam-forum-understanding-where-post-your-questions.html#post563130]
-#* Waiting an answer from the admins...
-# [http://www.cfd-online.com/Forums/openfoam-programming-development/157754-problems-running-custom-solver-unknown-psicombustionmodel.html#post562822]
 # [http://www.cfd-online.com/Forums/openfoam-solving/153893-rotordisksource-actuator-disc.html#post549095]
 # [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/70694-snappyhexmesh-how-set-up-avoid-skewfaces.html#post562232]
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/116371-sampledict-controldict-2.html#post560248]
