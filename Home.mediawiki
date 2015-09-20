@@ -80,7 +80,6 @@ The ones below require some considerable time put into them:
 #* [http://www.cfd-online.com/Forums/openfoam-post-processing/115953-probes-sensors-runtime.html#post559621]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/141321-immersed-boundary-method-openfoam-3-1-ext-2.html#post542911]
 #* [http://www.cfd-online.com/Forums/openfoam-programming-development/141321-immersed-boundary-method-openfoam-3-1-ext-2.html#post557134]
-# [http://www.cfd-online.com/Forums/openfoam-programming-development/152522-filter-problem-unalloclabellist.html#post546841]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/152937-interface-reconstruction-point-value-access.html#post546798]
 #* and the post after that
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/144714-problem-implementing-non-linear-sgs-model-2.html#post547495]
