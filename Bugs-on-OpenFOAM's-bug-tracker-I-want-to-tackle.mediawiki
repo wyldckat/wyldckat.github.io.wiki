@@ -85,3 +85,6 @@ These will take some considerable time to do.
 #* File driver?!
 # [http://www.openfoam.org/mantisbt/view.php?id=1677]
 #* Related to [http://www.openfoam.org/mantisbt/view.php?id=1567]
+* [http://www.openfoam.org/mantisbt/view.php?id=321]
+** Instructions on what to do on git rebuild options...
+** "rmdepall" and "rmoall" might come in handy...

@@ -158,8 +158,6 @@ These will take considerable time/effort to handle:
 
 ==== Wiki related TODO's ====
 
-* [http://openfoamwiki.net/index.php/HowTo_setting_up_dynamic_mesh_cases]
-** Need to recover more of the missing data...
 
 * FAQ needed, but I still need to reproduce the error to get more details: [http://www.cfd-online.com/Forums/openfoam-installation/157138-having-problems-installing-openfoam-2-2-2-ubuntu-14-04-a.html#post556509]
 
@@ -225,9 +223,6 @@ This threads and posts are those that I would like to answer to, but I won't be 
 
 * [http://www.cfd-online.com/Forums/openfoam/105508-how-get-slice-out-my-foam-results.html#post422776]
 
-* [http://www.openfoam.org/mantisbt/view.php?id=321]
-** Instructions on what to do on git rebuild options...
-** "rmdepall" and "rmoall" might come in handy...
 
 
 === Repositories that need to be updated/checked on each major version ===
