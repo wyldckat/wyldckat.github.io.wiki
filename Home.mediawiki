@@ -80,7 +80,6 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 #* [http://www.cfd-online.com/Forums/openfoam-post-processing/115953-probes-sensors-runtime.html#post559621]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/141321-immersed-boundary-method-openfoam-3-1-ext-2.html#post542911]
 #* [http://www.cfd-online.com/Forums/openfoam-programming-development/141321-immersed-boundary-method-openfoam-3-1-ext-2.html#post557134]
-# [http://www.cfd-online.com/Forums/openfoam-paraview/86971-generation-streamlines-possible-have-area-source-seed-type.html]
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/115303-how-can-see-cp-values-2.html#post544276]
 #* [http://www.cfd-online.com/Forums/openfoam-programming-development/152639-access-field-variables-groovybc.html#post545103]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/152197-myprocno-problem.html#post544830]
@@ -158,7 +157,6 @@ These will take considerable time/effort to handle:
 
 ==== Wiki related TODO's ====
 
-
 * FAQ needed, but I still need to reproduce the error to get more details: [http://www.cfd-online.com/Forums/openfoam-installation/157138-having-problems-installing-openfoam-2-2-2-ubuntu-14-04-a.html#post556509]
 
 * Need to create a wiki page that explains how to clean up after the build is complete, so that the user can save space.
@@ -167,9 +165,6 @@ These will take considerable time/effort to handle:
 ** Needs updating
 ** [http://www.cfd-online.com/Forums/openfoam-post-processing/91473-tecplot-360-2011-r2-preview-openfoam-data-loader-available-evaluation-2.html#post493166]
 *** Instructions can be found there, and there is some additional info regarding how to open in Tecplot.
-
-* Page dedicated to detail several possibilities for residual plotting
-** http://www.cfd-online.com/Forums/openfoam-solving/64146-tutorial-how-plot-residuals-5.html#post495916
 
 * These should be added somewhere on the wiki:
 ** http://www.cfd-online.com/Forums/openfoam-bugs/144722-error-dsmccloud-collisions-dsmcfoam.html#post520807
