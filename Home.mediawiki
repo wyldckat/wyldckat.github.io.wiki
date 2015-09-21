@@ -25,6 +25,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * Please feel free to check these links and to answer to them yourself!
 
 Ongoing:
+# [http://www.cfd-online.com/Forums/openfoam-programming-development/147921-how-detect-if-pimple-has-converged-inside-fvoption.html#post545279]
 # [http://www.cfd-online.com/Forums/openfoam/133470-openfoam-tutorial-problems-heatexchanger.html#post560124]
 #* Still haven't figured out how to fix the planeWall2D case for 2.3.x...
 #* Need to delete the field files that are present in the 0 folder, because they are not needed. Only the ones in the region folder are needed.
@@ -80,7 +81,6 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 #* [http://www.cfd-online.com/Forums/openfoam-post-processing/115953-probes-sensors-runtime.html#post559621]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/141321-immersed-boundary-method-openfoam-3-1-ext-2.html#post542911]
 #* [http://www.cfd-online.com/Forums/openfoam-programming-development/141321-immersed-boundary-method-openfoam-3-1-ext-2.html#post557134]
-# [http://www.cfd-online.com/Forums/openfoam-programming-development/147921-how-detect-if-pimple-has-converged-inside-fvoption.html#post545279]
 # [http://www.cfd-online.com/Forums/openfoam-paraview/152130-importing-aproximated-flow-fields-via-rom-back-into-paraview-view-mesh.html#post546200]
 # [http://www.cfd-online.com/Forums/main/151654-hpc-dying-mpi-killing.html#post542827]
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/150642-simulationtype-laminar-but-rasproperties-file-included.html#post543015]
