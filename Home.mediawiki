@@ -25,7 +25,6 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * Please feel free to check these links and to answer to them yourself!
 
 Ongoing:
-# [http://www.cfd-online.com/Forums/openfoam-programming-development/152197-parcel-parallel-myprocno-problem.html]
 # [http://www.cfd-online.com/Forums/openfoam/133470-openfoam-tutorial-problems-heatexchanger.html#post560124]
 #* Still haven't figured out how to fix the planeWall2D case for 2.3.x...
 #* Need to delete the field files that are present in the 0 folder, because they are not needed. Only the ones in the region folder are needed.
