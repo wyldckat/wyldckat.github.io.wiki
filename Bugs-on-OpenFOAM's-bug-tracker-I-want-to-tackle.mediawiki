@@ -3,6 +3,9 @@ The following is a list of interesting bugs I want to try and have a look into t
 
 = Mental Notes =
 
+# [http://www.openfoam.org/mantisbt/view.php?id=1227]
+#* Ongoing...
+
 * Commit 7ac96f1f979f8e158300f54b6561e792ef4033df in 2.3.x might have fixed one of the sampling problems...
 
 * Ensure the user time is working: https://github.com/OpenFOAM/OpenFOAM-dev/commit/54af0e335999df303eae8f71e0854c4287e4f270
@@ -54,7 +57,6 @@ These will take some considerable time to do.
 = Feature requests =
 
 # [http://www.openfoam.org/mantisbt/view.php?id=1232]
-# [http://www.openfoam.org/mantisbt/view.php?id=1227]
 # [http://www.openfoam.org/mantisbt/view.php?id=1215]
 # [http://www.openfoam.org/mantisbt/view.php?id=347]
 #* Actually, this is just needs some code clean up and making a pull request for the contribution request.
