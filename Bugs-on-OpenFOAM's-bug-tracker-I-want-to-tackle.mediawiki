@@ -6,12 +6,11 @@ The following is a list of interesting bugs I want to try and have a look into t
 # [http://www.openfoam.org/mantisbt/view.php?id=1227]
 #* The following utilities can be updated as well:
 
-    ./scalarField/pPrime2/pPrime2.C - untested yet
     ./wall/wallGradU/wallGradU.C
-    ./stressField/stressComponents/stressComponents.C
-    ./turbulence/createTurbulenceFields/createTurbulenceFields.C
     ./miscellaneous/temporalInterpolate/temporalInterpolate.C
-    ./miscellaneous/wdot/wdot.C
+    ./scalarField/pPrime2/pPrime2.C - untested yet
+    ./stressField/stressComponents/stressComponents.C - needs compressible option
+    ./turbulence/createTurbulenceFields/createTurbulenceFields.C - needs compressible option
 
 
 * Commit 7ac96f1f979f8e158300f54b6561e792ef4033df in 2.3.x might have fixed one of the sampling problems...
