@@ -8,7 +8,7 @@ The following is a list of interesting bugs I want to try and have a look into t
 
     ./wall/wallGradU/wallGradU.C
     ./miscellaneous/temporalInterpolate/temporalInterpolate.C
-    ./scalarField/pPrime2/pPrime2.C - untested yet
+    ./scalarField/pPrime2/pPrime2.C
     ./stressField/stressComponents/stressComponents.C - needs compressible option
     ./turbulence/createTurbulenceFields/createTurbulenceFields.C - needs compressible option
 
