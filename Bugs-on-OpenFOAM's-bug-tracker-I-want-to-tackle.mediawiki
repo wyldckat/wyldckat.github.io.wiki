@@ -6,11 +6,10 @@ The following is a list of interesting bugs I want to try and have a look into t
 # [http://www.openfoam.org/mantisbt/view.php?id=1227]
 #* The following utilities can be updated as well:
 
-    ./scalarField/pPrime2/pPrime2.C
+    ./scalarField/pPrime2/pPrime2.C - untested yet
     ./wall/wallGradU/wallGradU.C
     ./stressField/stressComponents/stressComponents.C
     ./turbulence/createTurbulenceFields/createTurbulenceFields.C
-    ./miscellaneous/postChannel/postChannel.C
     ./miscellaneous/temporalInterpolate/temporalInterpolate.C
     ./miscellaneous/wdot/wdot.C
 
