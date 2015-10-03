@@ -47,6 +47,8 @@ The ones below require some considerable time put into them and I'll only be abl
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/157974-problem-installing-swak4foam.html]
 ** Also pretty sure this needs to be updated: http://openfoamwiki.net/index.php/Installation/swak4Foam/Downloading#swak4Foam_development_version_for_OpenFOAM_2.x_and_foam-extend_3.x
+** [http://www.cfd-online.com/Forums/openfoam-installation/160121-swak4foam-openfoam-2-4-0-a.html]
+*** Seriously need to add instructions for Python and otehr stuff...
 
 * foam-extend, issues with libccmio 32-bit: [http://www.cfd-online.com/Forums/openfoam-installation/158667-problem-when-installing-foam-extend-1-6-a.html#post562068]
 ** It's a pretty annoying issue to fix... but essentially the problem is related to there being no rules for 32-bit on Linux...
