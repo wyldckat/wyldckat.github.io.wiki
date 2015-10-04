@@ -79,7 +79,6 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 ===== TO-DO - General questions to answer =====
 
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/115303-how-can-see-cp-values-2.html#post566232]
-# [http://www.cfd-online.com/Forums/openfoam-programming-development/152639-access-field-variables-groovybc.html#post565766]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/158458-colliding-coal-cloud-coalcollidingchemistryfoam.html#post565763]
 # [http://www.cfd-online.com/Forums/engrid/128987-exporting-mesh-openfoam-chtmultiregion-case.html#post566145]
 # [http://www.cfd-online.com/Forums/openfoam-meshing-blockmesh/70798-blockmesh-double-grading-5.html#post565513]
