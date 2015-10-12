@@ -42,7 +42,6 @@ These will take some considerable time to do.
 # [http://www.openfoam.org/mantisbt/view.php?id=1681]
 #* 210 degrees seems a possible candidate as well.
 # [http://www.openfoam.org/mantisbt/view.php?id=1847]
-# [http://www.openfoam.org/mantisbt/view.php?id=1416]
 # [http://www.openfoam.org/mantisbt/view.php?id=1692]
 #* Seems related: http://www.openfoam.org/mantisbt/view.php?id=154
 # [http://www.openfoam.org/mantisbt/view.php?id=741]
@@ -51,7 +50,6 @@ These will take some considerable time to do.
 # [http://www.openfoam.org/mantisbt/view.php?id=1324]
 #* [http://www.openfoam.org/mantisbt/view.php?id=1335]
 #* ACMI problems with non-zero fixed values
-# [http://www.openfoam.org/mantisbt/view.php?id=1023]
 # [http://www.openfoam.org/mantisbt/view.php?id=1026]
 # [http://www.openfoam.org/mantisbt/view.php?id=725]
 # [http://www.openfoam.org/mantisbt/view.php?id=1645]
