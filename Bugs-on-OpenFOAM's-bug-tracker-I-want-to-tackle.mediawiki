@@ -3,9 +3,6 @@ The following is a list of interesting bugs I want to try and have a look into t
 
 = Mental Notes =
 
-* [https://github.com/OpenFOAM/OpenFOAM-2.2.x/blob/master/src/finiteVolume/fvMatrices/fvMatrix/fvMatrixSolve.C#L145]
-** Need to double check if it still has the issue of not telling us that something is amiss...
-
 # [http://www.openfoam.org/mantisbt/view.php?id=1227]
 #* The following utilities can be updated as well:
 
