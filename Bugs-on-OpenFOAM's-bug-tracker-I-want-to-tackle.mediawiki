@@ -39,11 +39,11 @@ The following is a list of interesting bugs I want to try and have a look into t
 
 These will take some considerable time to do.
 
+# [http://www.openfoam.org/mantisbt/view.php?id=741]
+#* AMI instabilities?
 # [http://www.openfoam.org/mantisbt/view.php?id=1847]
 # [http://www.openfoam.org/mantisbt/view.php?id=1692]
 #* Seems related: http://www.openfoam.org/mantisbt/view.php?id=154
-# [http://www.openfoam.org/mantisbt/view.php?id=741]
-#* AMI instabilities?
 # [http://www.openfoam.org/mantisbt/view.php?id=1400]
 # [http://www.openfoam.org/mantisbt/view.php?id=1324]
 #* [http://www.openfoam.org/mantisbt/view.php?id=1335]
