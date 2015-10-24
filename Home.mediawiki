@@ -78,12 +78,8 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 
 ===== TO-DO - General questions to answer =====
 
-# [http://www.cfd-online.com/Forums/openfoam-installation/161085-set-up-python-path-python-paraview-compiled-openfoam.html]
-# [http://www.cfd-online.com/Forums/openfoam-solving/161179-interdymfoam-parallel-issue-3-1-x-ext.html#post569581]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/161000-convective-term-heat-equation-rotating-solids.html]
 # [http://www.cfd-online.com/Forums/openfoam/98792-problems-pyfoam-2.html#post569120]
-# [http://www.cfd-online.com/Forums/openfoam-solving/160983-velocity-components-residuals-missing-when-running-interdymfoam.html#post569016]
-# [http://www.cfd-online.com/Forums/openfoam-programming-development/141321-immersed-boundary-method-openfoam-3-1-ext-3.html]
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/116371-sampledict-controldict-2.html#post560248]
 #* [http://www.cfd-online.com/Forums/openfoam-post-processing/115953-probes-sensors-runtime.html#post559621]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/141321-immersed-boundary-method-openfoam-3-1-ext-2.html#post542911]
@@ -111,8 +107,6 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 # [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/85322-controlling-y-values-snappyhexmesh-3.html#post523737]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/145815-different-mesh-fields-error.html]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/143825-how-exploit-sgs-kinetic-energy-smagorinsky-model-les.html#post523857]
-# [http://www.cfd-online.com/Forums/openfoam-programming-development/145761-flameletfoam.html#post524908]
-# [http://www.cfd-online.com/Forums/openfoam/103931-open-mpi-fork-error.html#post524573]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/145864-how-locate-bug.html#post524469]
 # [http://www.cfd-online.com/Forums/openfoam-solving/146639-weird-results-mrf-simulation-stirred-tank-steady-state-k-w-sst-model.html#post525996]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/139956-applying-schaeffer-frictional-stress.html]
