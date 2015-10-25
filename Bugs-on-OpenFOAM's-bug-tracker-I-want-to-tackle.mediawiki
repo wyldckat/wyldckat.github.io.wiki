@@ -3,8 +3,11 @@ The following is a list of interesting bugs I want to try and have a look into t
 
 = Mental Notes =
 
-# [http://www.openfoam.org/mantisbt/view.php?id=1227]
-#* The following utilities can be updated as well:
+# [http://www.openfoam.org/mantisbt/view.php?id=1875]
+# [http://www.openfoam.org/mantisbt/view.php?id=1864]
+
+* [http://www.openfoam.org/mantisbt/view.php?id=1227]
+** The following utilities can be updated as well:
 
     ./stressField/stressComponents/stressComponents.C - needs compressible option
     ./turbulence/createTurbulenceFields/createTurbulenceFields.C - needs compressible option
