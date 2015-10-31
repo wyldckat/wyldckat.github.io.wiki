@@ -7,11 +7,6 @@ The following is a list of interesting bugs I want to try and have a look into t
 
 https://github.com/OpenFOAM/OpenFOAM-dev/blob/master/applications/utilities/mesh/manipulation/subsetMesh/Make/options
 
-"cellSelection" folder no longer exists.
-
-How it appeared: https://github.com/OpenCFD/OpenFOAM-history/commit/cbf30e0fbc02f197edd1b748def201ae64c3a740
-How it almost disappeared again: https://github.com/OpenCFD/OpenFOAM-history/commit/e2f9873aebd07d62ac1207f319fb9be0df73c1c0
-
 
 Bug fix for STL in VTK and ParaView 4.4.0
 
