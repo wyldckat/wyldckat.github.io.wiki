@@ -53,8 +53,12 @@ The ones below require some considerable time put into them and I'll only be abl
 ** [http://www.cfd-online.com/Forums/openfoam-installation/160121-swak4foam-openfoam-2-4-0-a.html]
 *** Seriously need to add instructions for Python and other stuff...
 
+* [http://www.cfd-online.com/Forums/openfoam-installation/98792-problems-installing-pyfoam-2.html#post570900]
+** VTK 6.1 via EPEL on CentOS 7
+
 * foam-extend, issues with libccmio 32-bit: [http://www.cfd-online.com/Forums/openfoam-installation/158667-problem-when-installing-foam-extend-1-6-a.html#post562068]
 ** It's a pretty annoying issue to fix... but essentially the problem is related to there being no rules for 32-bit on Linux...
+** Mac patches has stuff for i386???
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/150640-dakota-6-1-installation-ubuntu-14-04-a.html#post554523]
 ** Dakota on Ubuntu...
