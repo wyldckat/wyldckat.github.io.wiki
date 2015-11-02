@@ -9,7 +9,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 === Availability to answer questions on the CFD-Online forum ===
 
-'''Don't expect answers from me before the 1st of November 2015.'''
+'''Don't expect answers from me before the 7th of November 2015.'''
 
 
 ==== vtkPOFFReader ====
@@ -17,6 +17,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 # [https://github.com/7islands/vtkPOFFReader/pull/9]
 #* Need to review the code and split the test cases from the source code.
 # [http://www.cfd-online.com/Forums/openfoam-paraview/61047-native-paraview-reader-bugs-14.html#post552781]
+# [http://sourceforge.net/p/openfoam-extend/ticketsfoamextendrelease/290/]
 
 
 ==== Threads and posts I still want to answer to: ====
