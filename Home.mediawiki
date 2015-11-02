@@ -86,6 +86,7 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 
 ===== TO-DO - General questions to answer =====
 
+# [http://www.cfd-online.com/Forums/openfoam-programming-development/161898-using-boxes-partition-constant-regions-computing.html#post571385]
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/116371-sampledict-controldict-2.html#post560248]
 #* [http://www.cfd-online.com/Forums/openfoam-post-processing/115953-probes-sensors-runtime.html#post559621]
 # [http://www.cfd-online.com/Forums/openfoam/146796-dice-openfoam-gui-project.html#post543082]
