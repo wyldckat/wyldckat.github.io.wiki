@@ -47,6 +47,8 @@ TODO...
 
 ===== TO-DO - Installation related threads =====
 
+# [http://www.cfd-online.com/Forums/openfoam-installation/162189-openfoam-3-0-0-installation-source-code.html#post572368]
+#* Need to added new copy-paste-adapt instructions for 3.0.0...
 # [http://www.cfd-online.com/Forums/openfoam-installation/162283-openfoam-3-0-0-installation-problems-using-mpiicpc.html]
 # [http://www.cfd-online.com/Forums/openfoam-installation/162312-building-openfoam-3-0-c-11-features.html]
 
