@@ -90,7 +90,11 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 # [http://www.cfd-online.com/Forums/openfoam-solving/85412-artificial-high-velocities-interface-using-interfoam-2.html#post572176]
 # [http://www.cfd-online.com/Forums/openfoam-solving/158865-hronturekfsi3-foam-extend3-1-a-2.html#post572026]
 # [http://www.cfd-online.com/Forums/paraview/104951-python-shell-button-diabled.html#post571955]
+# [http://www.cfd-online.com/Forums/openfoam-programming-development/117941-runtimemodifiable.html#post571713]
+#* Related: [http://www.cfd-online.com/Forums/openfoam-programming-development/142003-how-make-dictionary-run-time-modifiable.html#post571708]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/161898-using-boxes-partition-constant-regions-computing.html#post571385]
+# [http://www.cfd-online.com/Forums/openfoam/141821-tabulated-thermophysicalproperties-library.html#post571641]
+#* Adapting code from psiThermo to rhoThermo...
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/116371-sampledict-controldict-2.html#post560248]
 #* [http://www.cfd-online.com/Forums/openfoam-post-processing/115953-probes-sensors-runtime.html#post559621]
 # [http://www.cfd-online.com/Forums/openfoam/146796-dice-openfoam-gui-project.html#post543082]
