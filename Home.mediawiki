@@ -9,7 +9,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 === Availability to answer questions on the CFD-Online forum ===
 
-'''Don't expect answers from me before the 8th of November 2015.'''
+'''Don't expect answers from me before the 14th of November 2015.'''
 
 
 ==== vtkPOFFReader ====
@@ -43,7 +43,6 @@ TODO...
 
 # [http://www.cfd-online.com/Forums/openfoam-installation/162189-openfoam-3-0-0-installation-source-code.html#post572368]
 #* Need to added new copy-paste-adapt instructions for 3.0.0...
-#* Needs to be checked afterwards: [http://www.cfd-online.com/Forums/openfoam-installation/162236-removed-qt-thirdparty-3-0-disables-paraview-rhel6.html#post572420]
 # [http://www.cfd-online.com/Forums/openfoam-installation/162283-openfoam-3-0-0-installation-problems-using-mpiicpc.html]
 
 The ones below require some considerable time put into them and I'll only be able to address them when I get inspired to do so:
@@ -86,7 +85,6 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 ===== TO-DO - General questions to answer =====
 
 # [http://www.cfd-online.com/Forums/openfoam-solving/85412-artificial-high-velocities-interface-using-interfoam-2.html#post572176]
-# [http://www.cfd-online.com/Forums/paraview/104951-python-shell-button-diabled.html#post571955]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/117941-runtimemodifiable.html#post571713]
 #* Related: [http://www.cfd-online.com/Forums/openfoam-programming-development/142003-how-make-dictionary-run-time-modifiable.html#post571708]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/161898-using-boxes-partition-constant-regions-computing.html#post571385]
