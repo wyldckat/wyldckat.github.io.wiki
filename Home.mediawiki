@@ -45,7 +45,6 @@ TODO...
 #* Need to added new copy-paste-adapt instructions for 3.0.0...
 #* Needs to be checked afterwards: [http://www.cfd-online.com/Forums/openfoam-installation/162236-removed-qt-thirdparty-3-0-disables-paraview-rhel6.html#post572420]
 # [http://www.cfd-online.com/Forums/openfoam-installation/162283-openfoam-3-0-0-installation-problems-using-mpiicpc.html]
-# [http://www.cfd-online.com/Forums/openfoam-installation/162312-building-openfoam-3-0-c-11-features.html]
 
 The ones below require some considerable time put into them and I'll only be able to address them when I get inspired to do so:
 
