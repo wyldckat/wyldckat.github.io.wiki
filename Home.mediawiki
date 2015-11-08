@@ -43,6 +43,7 @@ TODO...
 
 # [http://www.cfd-online.com/Forums/openfoam-installation/162189-openfoam-3-0-0-installation-source-code.html#post572368]
 #* Need to added new copy-paste-adapt instructions for 3.0.0...
+#** Still missing CentOS 5.11 and 7.1: https://openfoamwiki.net/index.php/Installation/Linux/OpenFOAM-3.0.0/CentOS_SL_RHEL
 # [http://www.cfd-online.com/Forums/openfoam-installation/162283-openfoam-3-0-0-installation-problems-using-mpiicpc.html]
 
 The ones below require some considerable time put into them and I'll only be able to address them when I get inspired to do so:
