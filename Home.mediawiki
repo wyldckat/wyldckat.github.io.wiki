@@ -26,12 +26,6 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * Please feel free to check these links and to answer to them yourself!
 
 Ongoing:
-# [http://www.cfd-online.com/Forums/openfoam/126792-error-during-reconstructing-lagarangian-fields.html#post519560]
-#* [http://www.cfd-online.com/Forums/openfoam/126792-error-during-reconstructing-lagarangian-fields.html#post500607]
-#* Bug report for icoUncoupledKinematicParcelDyMFoam and... maybe this is already fixed in -dev...
-# [http://www.cfd-online.com/Forums/openfoam/133470-openfoam-tutorial-problems-heatexchanger.html#post560124]
-#* Still haven't figured out how to fix the planeWall2D case for 2.3.x...
-#* Need to delete the field files that are present in the 0 folder, because they are not needed. Only the ones in the region folder are needed.
 # Objective for... uhm... sometime in August 2015 - Finish wrapping up the pending topics here: [http://www.cfd-online.com/Forums/openfoam-installation/102534-discussion-restructuring-installation-page-openfoamwiki-net.html]
 #* [http://openfoamwiki.net/index.php/User:Wyldckat#List_of_pages_I_have_yet_to_finish_writing]
 #** [http://openfoamwiki.net/index.php/Installation/Linux/OpenFOAM-2.1.1#Building_Code_Documentation]
@@ -49,6 +43,7 @@ TODO...
 
 # [http://www.cfd-online.com/Forums/openfoam-installation/162189-openfoam-3-0-0-installation-source-code.html#post572368]
 #* Need to added new copy-paste-adapt instructions for 3.0.0...
+#* Needs to be checked afterwards: [http://www.cfd-online.com/Forums/openfoam-installation/162236-removed-qt-thirdparty-3-0-disables-paraview-rhel6.html#post572420]
 # [http://www.cfd-online.com/Forums/openfoam-installation/162283-openfoam-3-0-0-installation-problems-using-mpiicpc.html]
 # [http://www.cfd-online.com/Forums/openfoam-installation/162312-building-openfoam-3-0-c-11-features.html]
 
@@ -98,8 +93,14 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/117941-runtimemodifiable.html#post571713]
 #* Related: [http://www.cfd-online.com/Forums/openfoam-programming-development/142003-how-make-dictionary-run-time-modifiable.html#post571708]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/161898-using-boxes-partition-constant-regions-computing.html#post571385]
+# [http://www.cfd-online.com/Forums/openfoam/126792-error-during-reconstructing-lagarangian-fields.html#post519560]
+#* [http://www.cfd-online.com/Forums/openfoam/126792-error-during-reconstructing-lagarangian-fields.html#post500607]
+#* Bug report for icoUncoupledKinematicParcelDyMFoam and... maybe this is already fixed in -dev...
 # [http://www.cfd-online.com/Forums/openfoam/141821-tabulated-thermophysicalproperties-library.html#post571641]
 #* Adapting code from psiThermo to rhoThermo...
+# [http://www.cfd-online.com/Forums/openfoam/133470-openfoam-tutorial-problems-heatexchanger.html#post560124]
+#* Still haven't figured out how to fix the planeWall2D case for 2.3.x...
+#* Need to delete the field files that are present in the 0 folder, because they are not needed. Only the ones in the region folder are needed.
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/116371-sampledict-controldict-2.html#post560248]
 #* [http://www.cfd-online.com/Forums/openfoam-post-processing/115953-probes-sensors-runtime.html#post559621]
 # [http://www.cfd-online.com/Forums/openfoam/146796-dice-openfoam-gui-project.html#post543082]
