@@ -85,6 +85,10 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 
 ===== TO-DO - General questions to answer =====
 
+# [http://www.cfd-online.com/Forums/openfoam-solving/71473-some-problems-about-boundary-conditions-openfoam-2.html#post572622]
+# [http://www.cfd-online.com/Forums/openfoam-meshing/162267-shm-not-snapping-some-surfaces.html#post572581]
+# [http://www.cfd-online.com/Forums/openfoam-programming-development/161000-convective-term-heat-equation-rotating-solids.html#post572647]
+# [http://www.cfd-online.com/Forums/openfoam-paraview/152130-importing-aproximated-flow-fields-via-rom-back-into-paraview-view-mesh.html#post572658]
 # [http://www.cfd-online.com/Forums/openfoam-solving/85412-artificial-high-velocities-interface-using-interfoam-2.html#post572176]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/117941-runtimemodifiable.html#post571713]
 #* Related: [http://www.cfd-online.com/Forums/openfoam-programming-development/142003-how-make-dictionary-run-time-modifiable.html#post571708]
