@@ -41,6 +41,9 @@ TODO...
 
 ===== TO-DO - Installation related threads =====
 
+# Have to add to all installation instructions pages on where people can post questions and other stuff related to the
+installation instructions. A template is probably best suited for such a thing.
+#* Also need to add the wget alias to more places... probably a template as well would help...
 # [http://www.cfd-online.com/Forums/openfoam-installation/152775-openfoam-2-3-1-installation-suse-linux-enterprise-12-a.html#post572538]
 # [http://www.cfd-online.com/Forums/openfoam-installation/162189-openfoam-3-0-0-installation-source-code.html#post572368]
 #* Need to added new copy-paste-adapt instructions for 3.0.0...
