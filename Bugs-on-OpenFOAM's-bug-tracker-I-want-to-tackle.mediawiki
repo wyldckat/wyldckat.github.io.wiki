@@ -18,6 +18,9 @@ AMI: Patch target sum(weights) min/max/average = 0.969379, 1.00121, 0.999945
 ```
 ** v2/v1:
 ```
+AMI: Creating addressing and weights between 18496 source faces and 18720 target faces
+AMI: Patch source sum(weights) min/max/average = 0.984261, 1.01509, 1.00007
+AMI: Patch target sum(weights) min/max/average = 0.969379, 1.00121, 0.999945
 ```
 
 
