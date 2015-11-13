@@ -4,11 +4,11 @@ The following is a list of interesting bugs I want to try and have a look into t
 = Mental Notes =
 
 * [http://www.openfoam.org/mantisbt/view.php?id=1479]
-** v3
+** dev
 ```
-AMI: Creating addressing and weights between 20196 source faces and 20412 target faces
-AMI: Patch source sum(weights) min/max/average = 0.504506, 1.00581, 0.975813
-AMI: Patch target sum(weights) min/max/average = 0, 1.0012, 0.966063
+AMI: Creating addressing and weights between 18496 source faces and 18720 target faces
+AMI: Patch source sum(weights) min/max/average = 0.984261, 1.01509, 1.00007
+AMI: Patch target sum(weights) min/max/average = 0.969379, 1.00121, 0.999945
 ```
 ** history:
 ```
@@ -22,7 +22,12 @@ AMI: Creating addressing and weights between 18496 source faces and 18720 target
 AMI: Patch source sum(weights) min/max/average = 0.984261, 1.01509, 1.00007
 AMI: Patch target sum(weights) min/max/average = 0.969379, 1.00121, 0.999945
 ```
-
+** v3
+```
+AMI: Creating addressing and weights between 20196 source faces and 20412 target faces
+AMI: Patch source sum(weights) min/max/average = 0.504506, 1.00581, 0.975813
+AMI: Patch target sum(weights) min/max/average = 0, 1.0012, 0.966063
+```
 
 
 * [http://www.openfoam.org/mantisbt/view.php?id=1227]
