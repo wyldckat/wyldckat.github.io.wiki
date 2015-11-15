@@ -27,7 +27,6 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 Ongoing:
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/161000-convective-term-heat-equation-rotating-solids.html#post572647]
-# [http://www.cfd-online.com/Forums/openfoam-meshing-blockmesh/142005-about-blockmesh.html#post572587]
 # Objective for... uhm... sometime in August 2015 - Finish wrapping up the pending topics here: [http://www.cfd-online.com/Forums/openfoam-installation/102534-discussion-restructuring-installation-page-openfoamwiki-net.html]
 #* [http://openfoamwiki.net/index.php/User:Wyldckat#List_of_pages_I_have_yet_to_finish_writing]
 #** [http://openfoamwiki.net/index.php/Installation/Linux/OpenFOAM-2.1.1#Building_Code_Documentation]
