@@ -88,13 +88,11 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 # [http://openfoamwiki.net/index.php/Profiling]
 #* Move to a How to or a Tip or the Programmer's Guide?
 # [http://www.cfd-online.com/Forums/openfoam-solving/158865-hronturekfsi3-foam-extend3-1-a-2.html#post572585]
-# [http://www.cfd-online.com/Forums/openfoam-solving/71473-some-problems-about-boundary-conditions-openfoam-2.html#post572622]
 # [http://www.cfd-online.com/Forums/openfoam-meshing/162267-shm-not-snapping-some-surfaces.html#post572581]
 #* [http://www.cfd-online.com/Forums/openfoam-meshing/162267-shm-not-snapping-some-surfaces.html#post572767]
 # [http://www.cfd-online.com/Forums/openfoam-solving/158865-hronturekfsi3-foam-extend3-1-a-2.html#post572585]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/161000-convective-term-heat-equation-rotating-solids.html#post572647]
 # [http://www.cfd-online.com/Forums/openfoam-meshing-blockmesh/142005-about-blockmesh.html#post572587]
-# [http://www.cfd-online.com/Forums/openfoam-paraview/152130-importing-aproximated-flow-fields-via-rom-back-into-paraview-view-mesh.html#post572658]
 # [http://www.cfd-online.com/Forums/openfoam-solving/85412-artificial-high-velocities-interface-using-interfoam-2.html#post572176]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/117941-runtimemodifiable.html#post571713]
 #* Related: [http://www.cfd-online.com/Forums/openfoam-programming-development/142003-how-make-dictionary-run-time-modifiable.html#post571708]
