@@ -99,6 +99,8 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 # [http://www.cfd-online.com/Forums/openfoam/133470-openfoam-tutorial-problems-heatexchanger.html#post560124]
 #* Still haven't figured out how to fix the planeWall2D case for 2.3.x...
 #* Need to delete the field files that are present in the 0 folder, because they are not needed. Only the ones in the region folder are needed.
+# [http://sourceforge.net/p/foam-extend/foam-extend-3.2/ci/aaf37ce513f1fce0d0198279d4fa0ca1f8ec3230/]
+#* Need to add details to here: [http://openfoamwiki.net/index.php/HowTo_debugging#Other_locations_to_turn_on_the_built-in_debug_flags]
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/116371-sampledict-controldict-2.html#post560248]
 #* [http://www.cfd-online.com/Forums/openfoam-post-processing/115953-probes-sensors-runtime.html#post559621]
 # [http://www.cfd-online.com/Forums/openfoam/146796-dice-openfoam-gui-project.html#post543082]
