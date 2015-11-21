@@ -83,6 +83,7 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 
 ===== TO-DO - General questions to answer =====
 
+# [http://www.cfd-online.com/Forums/openfoam-solving/158865-hronturekfsi3-foam-extend3-1-a-2.html#post574028]
 # [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/157814-snappyhexmesh-using-all-my-ram-not-finalising.html]
 #* [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/131185-error-snappyhexmesh-multiple-outside-loops.html#post573614]
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/124938-error-thermophysical-properties-chtmultiregionfoam-2.html#post573736]
@@ -90,6 +91,15 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 # [http://www.cfd-online.com/Forums/openfoam-solving/85412-artificial-high-velocities-interface-using-interfoam-2.html#post572176]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/117941-runtimemodifiable.html#post571713]
 #* Related: [http://www.cfd-online.com/Forums/openfoam-programming-development/142003-how-make-dictionary-run-time-modifiable.html#post571708]
+# [http://www.cfd-online.com/Forums/openfoam-programming-development/157898-solver-evaporation-condensation-modeling-2.html#post574179]
+# [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/162267-shm-not-snapping-some-surfaces.html#post574139]
+# [http://www.cfd-online.com/Forums/openfoam-post-processing/115303-how-can-see-cp-values-3.html#post574094]
+# [http://www.cfd-online.com/Forums/openfoam-solving/158664-stubborn-epsilonm-residual.html#post574016]
+# [http://www.cfd-online.com/Forums/openfoam-pre-processing/124938-error-thermophysical-properties-chtmultiregionfoam-2.html#post573938]
+# [http://www.cfd-online.com/Forums/openfoam-solving/162650-foam-extend-3-2-pstream-mpi_abort-invoked.html#post573757]
+#* Add to wiki...
+# [http://www.cfd-online.com/Forums/openfoam-meshing-utilities/113863-when-can-stitchmesh-used-2.html#post573847]
+#* Missing tolerance dict, although the right step is to contribute this...
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/161898-using-boxes-partition-constant-regions-computing.html#post571385]
 # [http://www.cfd-online.com/Forums/openfoam/126792-error-during-reconstructing-lagarangian-fields.html#post519560]
 #* [http://www.cfd-online.com/Forums/openfoam/126792-error-during-reconstructing-lagarangian-fields.html#post500607]
