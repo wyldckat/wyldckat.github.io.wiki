@@ -3,6 +3,8 @@ The following is a list of interesting bugs I want to try and have a look into t
 
 = Mental Notes =
 
+# [http://www.cfd-online.com/Forums/openfoam-solving/162270-writeformat-timeformat-functions-subdict-controldict.html#post574134]
+#* [http://www.openfoam.org/mantisbt/view.php?id=1921]
 
 * [http://www.openfoam.org/mantisbt/view.php?id=1227]
 ** The following utilities can be updated as well:
@@ -18,31 +20,12 @@ The following is a list of interesting bugs I want to try and have a look into t
 
 * Ensure the user time is working: https://github.com/OpenFOAM/OpenFOAM-dev/commit/54af0e335999df303eae8f71e0854c4287e4f270
 
-* [http://www.openfoam.org/mantisbt/view.php?id=1530]
-```
-    OK, I did a bit of looking into this and here's what I've seen so far:
-
-    1- The tutorial "multiphase/interDyMFoam/ras/floatingObject" can be used for testing this, since it has the field "pointDisplacement", which is critical for the proper operation of the simulation.
-        Side note: Never forget that coding without unit tests is... well... not safe :)
-
-        Steps:
-          decomposePar
-
-          #change core count
-
-          redistributePar
-
-    2- There are a lot of mappings that need to be done in several places!!!
-```
-
 
 
 = Bugs that need preliminary diagnosis =
 
 These will take some considerable time to do.
 
-# [http://www.cfd-online.com/Forums/openfoam-solving/162270-writeformat-timeformat-functions-subdict-controldict.html#post574134]
-#* [http://www.openfoam.org/mantisbt/view.php?id=1921]
 # [http://www.openfoam.org/mantisbt/view.php?id=1885]
 # [http://www.openfoam.org/mantisbt/view.php?id=741]
 #* AMI instabilities?
@@ -103,3 +86,19 @@ These will take some considerable time to do.
 #** The problem is that the dependency files can become outdated as well, because they might refer to no longer existing files...
 # [https://github.com/Unsupported-Contrib-OpenFOAM/Unsupported-Contrib-OpenFOAM-2.3.x/pull/3]
 #* Will require validating...
+* [http://www.openfoam.org/mantisbt/view.php?id=1530]
+```
+    OK, I did a bit of looking into this and here's what I've seen so far:
+
+    1- The tutorial "multiphase/interDyMFoam/ras/floatingObject" can be used for testing this, since it has the field "pointDisplacement", which is critical for the proper operation of the simulation.
+        Side note: Never forget that coding without unit tests is... well... not safe :)
+
+        Steps:
+          decomposePar
+
+          #change core count
+
+          redistributePar
+
+    2- There are a lot of mappings that need to be done in several places!!!
+```
