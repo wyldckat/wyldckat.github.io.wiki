@@ -83,7 +83,6 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 
 ===== TO-DO - General questions to answer =====
 
-# [http://www.cfd-online.com/Forums/openfoam-solving/158865-hronturekfsi3-foam-extend3-1-a-2.html#post574028]
 # [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/157814-snappyhexmesh-using-all-my-ram-not-finalising.html]
 #* [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/131185-error-snappyhexmesh-multiple-outside-loops.html#post573614]
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/124938-error-thermophysical-properties-chtmultiregionfoam-2.html#post573736]
