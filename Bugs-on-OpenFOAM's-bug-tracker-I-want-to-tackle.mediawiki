@@ -3,9 +3,6 @@ The following is a list of interesting bugs I want to try and have a look into t
 
 = Mental Notes =
 
-# [http://www.cfd-online.com/Forums/openfoam-solving/162270-writeformat-timeformat-functions-subdict-controldict.html#post574134]
-#* [http://www.openfoam.org/mantisbt/view.php?id=1921]
-
 * [http://www.openfoam.org/mantisbt/view.php?id=1227]
 ** The following utilities can be updated as well:
 
