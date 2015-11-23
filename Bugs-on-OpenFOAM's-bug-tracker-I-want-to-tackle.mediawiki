@@ -83,7 +83,7 @@ These will take some considerable time to do.
 #** The problem is that the dependency files can become outdated as well, because they might refer to no longer existing files...
 # [https://github.com/Unsupported-Contrib-OpenFOAM/Unsupported-Contrib-OpenFOAM-2.3.x/pull/3]
 #* Will require validating...
-* [http://www.openfoam.org/mantisbt/view.php?id=1530]
+#* [http://www.openfoam.org/mantisbt/view.php?id=1530]
 ```
     OK, I did a bit of looking into this and here's what I've seen so far:
 
@@ -99,3 +99,5 @@ These will take some considerable time to do.
 
     2- There are a lot of mappings that need to be done in several places!!!
 ```
+# [http://www.cfd-online.com/Forums/openfoam-installation/162866-openfoam-using-environment-modules-hpc.html#post574413]
+#* modules load/unload support?
