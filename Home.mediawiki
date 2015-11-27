@@ -83,6 +83,8 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 
 ===== TO-DO - General questions to answer =====
 
+# [http://www.cfd-online.com/Forums/openfoam-solving/162111-about-moving-immersed-boundary-tutorial-icodymibfoam-movingcylinderinchannelico.html#post574924]
+#* I'm curious... I gotta look into "immersedBoundaryFvPatchField".
 # [http://www.cfd-online.com/Forums/openfoam-solving/160678-icouncoupledkinematicparcelfoam-getting-sigsegv-after-adding-particle.html#post573653]
 # [http://www.cfd-online.com/Forums/openfoam-solving/85412-artificial-high-velocities-interface-using-interfoam-2.html#post572176]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/117941-runtimemodifiable.html#post571713]
@@ -94,6 +96,8 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/124938-error-thermophysical-properties-chtmultiregionfoam-2.html#post573938]
 # [http://www.cfd-online.com/Forums/openfoam-solving/162650-foam-extend-3-2-pstream-mpi_abort-invoked.html#post573757]
 #* Add to wiki...
+# [http://www.cfd-online.com/Forums/openfoam-programming-development/85450-acoustic-solver-openfoam-4.html#post575061]
+#* Add to wiki
 # [http://www.cfd-online.com/Forums/openfoam-meshing-utilities/113863-when-can-stitchmesh-used-2.html#post573847]
 #* Missing tolerance dict, although the right step is to contribute this...
 # [http://www.cfd-online.com/Forums/openfoam-solving/160678-icouncoupledkinematicparcelfoam-getting-sigsegv-after-adding-particle.html#post573653]
