@@ -83,8 +83,6 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 
 ===== TO-DO - General questions to answer =====
 
-# [http://www.cfd-online.com/Forums/openfoam-solving/162650-foam-extend-3-2-pstream-mpi_abort-invoked.html#post573757]
-#* Add to wiki...
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/85450-acoustic-solver-openfoam-4.html#post575061]
 #* Add to wiki
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/117941-runtimemodifiable.html#post571713]
