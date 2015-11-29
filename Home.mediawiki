@@ -83,8 +83,6 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 
 ===== TO-DO - General questions to answer =====
 
-# [http://www.cfd-online.com/Forums/openfoam-programming-development/85450-acoustic-solver-openfoam-4.html#post575061]
-#* Add to wiki
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/117941-runtimemodifiable.html#post571713]
 #* Related: [http://www.cfd-online.com/Forums/openfoam-programming-development/142003-how-make-dictionary-run-time-modifiable.html#post571708]
 # [http://www.cfd-online.com/Forums/openfoam-solving/85412-artificial-high-velocities-interface-using-interfoam-2.html#post572176]
@@ -101,8 +99,6 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 # [http://www.cfd-online.com/Forums/openfoam/126792-error-during-reconstructing-lagarangian-fields.html#post519560]
 #* [http://www.cfd-online.com/Forums/openfoam/126792-error-during-reconstructing-lagarangian-fields.html#post500607]
 #* Bug report for icoUncoupledKinematicParcelDyMFoam and... maybe this is already fixed in -dev...
-# [http://www.cfd-online.com/Forums/openfoam/141821-tabulated-thermophysicalproperties-library.html#post571641]
-#* Adapting code from psiThermo to rhoThermo...
 # [http://www.cfd-online.com/Forums/openfoam/133470-openfoam-tutorial-problems-heatexchanger.html#post560124]
 #* Still haven't figured out how to fix the planeWall2D case for 2.3.x...
 #* Need to delete the field files that are present in the 0 folder, because they are not needed. Only the ones in the region folder are needed.
