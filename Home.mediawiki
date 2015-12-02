@@ -83,6 +83,8 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 
 ===== TO-DO - General questions to answer =====
 
+# [http://www.cfd-online.com/Forums/openfoam/146697-getting-started-openfoam.html#post575890]
+#* Needs an update...
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/162748-cyclicami-issues.html]
 # [http://www.cfd-online.com/Forums/openfoam-solving/85412-artificial-high-velocities-interface-using-interfoam-2.html#post572176]
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/124938-error-thermophysical-properties-chtmultiregionfoam-2.html#post573938]
