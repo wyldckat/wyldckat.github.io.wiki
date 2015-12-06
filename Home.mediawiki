@@ -86,6 +86,7 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 
 ===== TO-DO - General questions to answer =====
 
+# [http://www.cfd-online.com/Forums/openfoam-pre-processing/163499-there-bug-createpatch.html]
 # [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/131185-error-snappyhexmesh-multiple-outside-loops-3.html#post576324]
 # [http://www.cfd-online.com/Forums/openfoam-solving/162111-about-moving-immersed-boundary-tutorial-icodymibfoam-movingcylinderinchannelico.html#post576202]
 # [http://www.cfd-online.com/Forums/openfoam/146697-getting-started-openfoam.html#post575890]
