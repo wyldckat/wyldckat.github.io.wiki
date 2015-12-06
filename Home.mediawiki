@@ -9,7 +9,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 === Availability to answer questions on the CFD-Online forum ===
 
-'''Don't expect answers from me before the 5th of December 2015.'''
+'''Currently on vacation until the end of 8th of December 2015. Will try to answer posts on the forum.'''
 
 
 ==== vtkPOFFReader ====
@@ -41,8 +41,8 @@ TODO...
 
 ===== TO-DO - Installation related threads =====
 
-* [http://www.cfd-online.com/Forums/openfoam-meshing-utilities/163578-cfmesh-installation-errors-supercomputer.html#post575981]
-** Needs ICC 15...
+* [http://www.cfd-online.com/Forums/openfoam-installation-windows-mac/114265-patches-compile-openfoam-2-2-mac-os-x-7.html#post576293]
+* [http://www.cfd-online.com/Forums/openfoam-installation/163170-openfoam-2-3-1-opensuse-leap-42-1-a.html#post576120]
 
 The ones below require some considerable time put into them and I'll only be able to address them when I get inspired to do so:
 
@@ -86,6 +86,8 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 
 ===== TO-DO - General questions to answer =====
 
+# [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/131185-error-snappyhexmesh-multiple-outside-loops-3.html#post576324]
+# [http://www.cfd-online.com/Forums/openfoam-solving/162111-about-moving-immersed-boundary-tutorial-icodymibfoam-movingcylinderinchannelico.html#post576202]
 # [http://www.cfd-online.com/Forums/openfoam/146697-getting-started-openfoam.html#post575890]
 #* Needs an update...
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/162748-cyclicami-issues.html]
