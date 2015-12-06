@@ -94,8 +94,6 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 # [http://www.cfd-online.com/Forums/openfoam-meshing-utilities/113863-when-can-stitchmesh-used-2.html#post573847]
 #* Missing tolerance dict, although the right step is to contribute this...
 # [http://www.cfd-online.com/Forums/openfoam-solving/160678-icouncoupledkinematicparcelfoam-getting-sigsegv-after-adding-particle.html#post573653]
-# [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/131185-error-snappyhexmesh-multiple-outside-loops.html#post573614]
-# [http://www.cfd-online.com/Forums/openfoam-programming-development/161898-using-boxes-partition-constant-regions-computing.html#post571385]
 # [http://www.cfd-online.com/Forums/openfoam/126792-error-during-reconstructing-lagarangian-fields.html#post519560]
 #* [http://www.cfd-online.com/Forums/openfoam/126792-error-during-reconstructing-lagarangian-fields.html#post500607]
 #* Bug report for icoUncoupledKinematicParcelDyMFoam and... maybe this is already fixed in -dev...
