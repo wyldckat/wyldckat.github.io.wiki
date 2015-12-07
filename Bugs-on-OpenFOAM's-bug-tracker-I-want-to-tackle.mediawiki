@@ -10,10 +10,7 @@ The following is a list of interesting bugs I want to try and have a look into t
     ./turbulence/createTurbulenceFields/createTurbulenceFields.C - needs compressible option
     Need to confirm if wallHeatFlux already supports compressible option or not...
 
-
 * Commit 7ac96f1f979f8e158300f54b6561e792ef4033df in 2.3.x might have fixed one of the sampling problems...
-
-* checkMesh should have AMI checking...
 
 * Ensure the user time is working: https://github.com/OpenFOAM/OpenFOAM-dev/commit/54af0e335999df303eae8f71e0854c4287e4f270
 
@@ -23,6 +20,7 @@ The following is a list of interesting bugs I want to try and have a look into t
 
 These will take some considerable time to do.
 
+# [http://www.openfoam.org/mantisbt/view.php?id=1936]
 # [http://www.openfoam.org/mantisbt/view.php?id=1885]
 # [http://www.openfoam.org/mantisbt/view.php?id=741]
 #* AMI instabilities?
@@ -41,6 +39,7 @@ These will take some considerable time to do.
 # [http://www.openfoam.org/mantisbt/view.php?id=1431]
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/156277-libsampling-dym-solver-exporting-vtk-patch-problem-update-geometry.html#post567310]
 #* Sampling problem that it's in some versions of OpenFOAM...
+
 
 = Feature requests =
 
@@ -101,3 +100,4 @@ These will take some considerable time to do.
 ```
 # [http://www.cfd-online.com/Forums/openfoam-installation/162866-openfoam-using-environment-modules-hpc.html#post574413]
 #* modules load/unload support?
+# checkMesh should have AMI checking...
