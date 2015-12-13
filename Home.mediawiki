@@ -41,6 +41,8 @@ TODO...
 
 ===== TO-DO - Installation related threads =====
 
+* [http://www.cfd-online.com/Forums/openfoam-installation/161389-foam-extend-install-broke-paraview-2.html#post577365]
+** Need to test building foam-extend 3.2 with openSUSE 42.1
 
 The ones below require some considerable time put into them and I'll only be able to address them when I get inspired to do so:
 
