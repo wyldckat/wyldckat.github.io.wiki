@@ -101,3 +101,4 @@ These will take some considerable time to do.
 # [http://www.cfd-online.com/Forums/openfoam-installation/162866-openfoam-using-environment-modules-hpc.html#post574413]
 #* modules load/unload support?
 # checkMesh should have AMI checking...
+# yPlus with stress based calculation

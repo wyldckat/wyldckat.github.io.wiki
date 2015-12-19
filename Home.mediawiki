@@ -96,6 +96,8 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 #* [http://www.cfd-online.com/Forums/openfoam-post-processing/164249-areaaverage-pressure-along-streamwise-direction.html#post577820]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/163903-fieldaverage-fails-continue-averaging-fields.html#post576870]
 #* Bug that needs to be isolated and fixed...
+# [http://www.cfd-online.com/Forums/openfoam-solving/114271-parallel-performance-chtmultiregionfoam.html#post577906]
+#* Weird performance drop with chtMultiRegion solvers.
 # [http://www.cfd-online.com/Forums/openfoam/146697-getting-started-openfoam.html#post575890]
 #* Needs an update...
 # [http://www.cfd-online.com/Forums/openfoam-solving/85412-artificial-high-velocities-interface-using-interfoam-2.html#post572176]
