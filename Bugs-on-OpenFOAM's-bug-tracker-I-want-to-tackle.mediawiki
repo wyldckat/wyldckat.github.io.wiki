@@ -5,6 +5,10 @@ The following is a list of interesting bugs I want to try and have a look into t
 
 # [http://www.openfoam.org/mantisbt/view.php?id=1944]
 #* Need to do the checks from http://www.openfoam.org/mantisbt/view.php?id=1944#c5755
+# https://github.com/OpenFOAM/OpenFOAM-3.0.x/blob/version-3.0.0/src/finiteVolume/fields/fvPatchFields/derived/externalCoupledMixed/externalCoupledMixedFvPatchField.H
+#* http://foam.sourceforge.net/docs/cpp/a00699.html
+#* Missing verbatim entries
+# nonuniformTransformCyclic and cyclicSlip seem misleading.... are they simply aliases and if so, why?
 
 
 * [http://www.openfoam.org/mantisbt/view.php?id=1227]
