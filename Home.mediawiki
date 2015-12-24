@@ -41,6 +41,9 @@ TODO...
 
 ===== TO-DO - Installation related threads =====
 
+* [http://www.cfd-online.com/Forums/openfoam-installation/164312-parafoam-paraview-mesa-11-0-4-a.html#post578329]
+** CentOS headless pvserver
+
 The ones below require some considerable time put into them and I'll only be able to address them when I get inspired to do so:
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/162762-oofem3-0-0-compilation-errors-intel-mpi-compiler-boost-1-59-0-a.html]
@@ -87,6 +90,9 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 # [http://www.cfd-online.com/Forums/openfoam-solving/71473-some-problems-about-boundary-conditions-openfoam-2.html#post577539]
 # [http://www.cfd-online.com/Forums/openfoam-solving/158865-hronturekfsi3-foam-extend3-1-a-2.html#post577513]
 # [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/131185-error-snappyhexmesh-multiple-outside-loops-3.html#post576780]
+# [http://www.cfd-online.com/Forums/openfoam-news-announcements-other/143248-porous-multiphase-toolbox-openfoam.html#post578576]
+# [http://www.cfd-online.com/Forums/paraview/139451-error-while-reading-vtk-files-paraview.html#post578303]
+# []
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/118267-pressuretools-postprocessing-function-objects-2-2-0-a-2.html#post577903]
 #* [http://www.cfd-online.com/Forums/openfoam-post-processing/164249-areaaverage-pressure-along-streamwise-direction.html#post577820]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/163903-fieldaverage-fails-continue-averaging-fields.html#post576870]
