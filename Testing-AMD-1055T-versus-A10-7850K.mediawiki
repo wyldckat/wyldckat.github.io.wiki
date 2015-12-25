@@ -83,13 +83,29 @@ So, ''what gives''? Well, if you take a look at the cache L1 and L2 levels, you'
 * the 1055T has 6 cache regions, one per core;
 * the A10-7850K has 2 or 4 cache regions, depending on the type or use scenario, which equates to having 2 cores sharing the same cache region in most situations.
 
-Well, this essentially means that the A10-7850K employs a technique similar to Intel's [https://en.wikipedia.org/wiki/Hyper-threading HyperThreading], where not all features have dedicated implementations for each core. Mind you that Intel's HT has it's pros and cons, so much that goes to the extreme with their Xeon Phi in having 4 threads per core: [https://en.wikipedia.org/wiki/Xeon_Phi].
+Well, this essentially means that the A10-7850K employs a technique similar to Intel's [https://en.wikipedia.org/wiki/Hyper-threading HyperThreading] (HT), where not all features have dedicated implementations for each core. Mind you that Intel's HT has it's pros and cons, so much that goes to the extreme with their Xeon Phi in having [https://en.wikipedia.org/wiki/Xeon_Phi 4 threads per core], instead of just 2 per core.
+
+The pros and cons of such a strategy are usually these:
+* Pros:
+** Fewer transistors needed when sharing integrated components, such as cache.
+** Tasks are essentially scheduled and executed simultaneously whenever possible.
+* Cons:
+** Nearly impossible for each independent core to be able to perform its own mathematical operation on its own.
+
+In HyperThreading, this usually means that the CPU is only able to output at a max of 30% more equivalent cumulative frequency, based on its maximum stock frequency. So if we assume the same goes for the A10-7850K, the math results in:
+* 2 cores at 3700MHz have an equivalent 7400MHz cumulative frequency;
+* which boosted in 30% with the duplicated core components, equates to 9620 MHz...
+* OK, if we do the opposite math, 10452 * 1.10 = 11497 MHz, which means the 4 cores in the A10-7850K deliver around 55% boost over the base 2 cores.
 
 
 = Performance tests =
 
-* AMD Phenom 1055T
-** Building OpenFOAM 3.0.x (ThirdParty-3.0.x already built) on Ubuntu 12.04 (GCC 4.6.3):
+
+== Building OpenFOAM 3.0.x ==
+
+Building OpenFOAM 3.0.x (commit `195caf7479b2`), with ThirdParty-3.0.x already built:
+
+* AMD Phenom 1055T - Ubuntu 12.04 (GCC 4.6.3):
 
     ~/OpenFOAM/OpenFOAM-3.0.x$ time ./Allwmake -j > log.make 2>&1
 
@@ -98,8 +114,7 @@ Well, this essentially means that the A10-7850K employs a technique similar to I
     sys   9m18.259s
 
 
-* AMD A10-7850K x4
-** Building OpenFOAM 3.0.x (ThirdParty-3.0.x already built) on Ubuntu 15.10 (GCC 5.2.1):
+* AMD A10-7850K x4 - Ubuntu 15.10 (GCC 5.2.1):
 
     ~/OpenFOAM/OpenFOAM-3.0.x$ time ./Allwmake -j > log.make 2>&1
 
