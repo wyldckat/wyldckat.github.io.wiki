@@ -6,9 +6,9 @@ Ever since AMD launched their A10-7850K APU back in mid January 2014, I've been 
 
 Only around Christmas (25th of December), did I finally manage to build the new machine and transfer things around, but I also did some tests to see how well each machine performs. Note: I essentially simply changed the motherboard, CPU, RAM and PSU, while keeping a remaining barebones of the old machine.
 
-In the [[#CPU_Specifications|CPU Specifications]] chapter I outline the specs for each machine build and what I expect that each one should perform. In the section [[#Estimated_performances|Estimated performances]] are my estimated performances, based on online benchmark values and each one of the machines' specs... which is where you will see why I chose the A10-7850K for my personal home computer.
+In the [[Testing-AMD-1055T-versus-A10-7850K#CPU_Specifications|CPU Specifications]] chapter I outline the specs for each machine build and what I expect that each one should perform. In the section [[Testing-AMD-1055T-versus-A10-7850K#Estimated_performances|Estimated performances]] are my estimated performances, based on online benchmark values and each one of the machines' specs... which is where you will see why I chose the A10-7850K for my personal home computer.
 
-In the chapter [[#Performance_tests|Performance tests]] are the actual performance results.
+In the chapter [[Testing-AMD-1055T-versus-A10-7850K#Performance_tests|Performance tests]] are the actual performance results.
 
 
 = CPU Specifications =
@@ -78,7 +78,7 @@ Specs:
 
     real  50m48.133s
     user  236m13.122s
-    sys 9m18.259s
+    sys   9m18.259s
 
 
 * AMD A10-7850K x4
