@@ -79,8 +79,11 @@ This seems to simply that the two CPUs should have nearly the same performance. 
 
 In other words, the A10-7850K should be theoretically almost 50% faster, not just roughly 10% faster.
 
-Finding 
+So, ''what gives''? Well, if you take a look at the cache L1 and L2 levels, you'll notice that:
+* the 1055T has 6 cache regions, one per core;
+* the A10-7850K has 2 or 4 cache regions, depending on the type or use scenario, which equates to having 2 cores sharing the same cache region in most situations.
 
+Well, this essentially means that the A10-7850K employs a technique similar to Intel's [https://en.wikipedia.org/wiki/Hyper-threading HyperThreading], where not all features have dedicated implementations for each core. Mind you that Intel's HT has it's pros and cons, so much that goes to the extreme with their Xeon Phi in having 4 threads per core: [https://en.wikipedia.org/wiki/Xeon_Phi].
 
 
 = Performance tests =
