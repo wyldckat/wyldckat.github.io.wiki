@@ -2,14 +2,80 @@
 
 TODO
 
-= AMD Phenom 1055T x6 =
+
+= CPU Specifications =
+
+== AMD Phenom 1055T ==
+
+Reference pages:
+* http://www.amd.com/en-us/products/processors/desktop/phenom-ii
+* http://www.cpu-world.com/CPUs/K10/AMD-Phenom%20II%20X6%201055T%20-%20HDT55TFBK6DGR%20%28HDT55TFBGRBOX%29.html
+
+Specs:
+* 6 cores
+* L1 cache:
+** 6 x 64 KB 2-way set associative instruction caches
+** 6 x 64 KB 2-way set associative data caches
+* L2 cache: 3MB
+** 6 x 512 KB 16-way set associative exclusive caches
+* L3 cache: 6MB
+** Shared 6 MB 48-way set associative cache
+* TDP: 125W
+* Lithography: 45nm SOI 
+* Frequency (not overclocked):
+** Max: 2800 MHz (when using all 6 cores)
+** Min: 800 MHz
+* 2 memory communication channels
+* 6 GB RAM DDR2 (3 modules, 1 unpaired) at 800 MHz
+** 512 MB shared with integrated GPU in motherboard
 
 
-Building OpenFOAM 3.0.x (ThirdParty-3.0.x already built) on Ubuntu 12.04:
+
+== AMD A10-7850K x4 ==
+
+Reference pages:
+* http://www.amd.com/en-us/products/processors/desktop/a-series-apu
+* http://www.cpu-world.com/CPUs/Bulldozer/AMD-A10-Series%20A10-7850K.html
+
+Specs:
+* 4 cores + 8 GPU stream cores (8*64 = 512 Shaders total)
+** Note: has AVX and HSA support
+* L1 cache:
+** 2 x 96 KB 3-way set associative shared instruction caches
+** 4 x 16 KB 4-way set associative data caches
+* L2 cache: 4 MB
+** 2 x 2 MB 16-way set associative shared caches
+* TDP: 95W
+* Lithography: 28nm SHP
+* CPU Frequency (not overclocked):
+** Max: 3700 MHz (when using all 4 cores)
+** Min: 1700 MHz
+* GPU Frequency (not overclocked): 720 MHz
+* 2 memory communication channels
+* 16 GB RAM DDR3 (2 modules) at 2133 MHz
+** 2048 MB shared with the integrated GPU in CPU die
+
+
+
+
+= Performance tests =
+
+* AMD Phenom 1055T
+** Building OpenFOAM 3.0.x (ThirdParty-3.0.x already built) on Ubuntu 12.04 (GCC 4.6.3):
 
     ~/OpenFOAM/OpenFOAM-3.0.x$ time ./Allwmake -j > log.make 2>&1
 
     real  50m48.133s
     user  236m13.122s
     sys 9m18.259s
+
+
+* AMD A10-7850K x4
+** Building OpenFOAM 3.0.x (ThirdParty-3.0.x already built) on Ubuntu 15.10 (GCC 5.2.1):
+
+    ~/OpenFOAM/OpenFOAM-3.0.x$ time ./Allwmake -j > log.make 2>&1
+
+    real  63m52.444s
+    user  217m52.936s
+    sys   6m25.872s
 
