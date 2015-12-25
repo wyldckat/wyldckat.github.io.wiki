@@ -39,7 +39,7 @@ Specs:
 
 
 
-== AMD A10-7850K x4 ==
+== AMD A10-7850K ==
 
 Reference pages:
 * http://www.amd.com/en-us/products/processors/desktop/a-series-apu
@@ -66,6 +66,20 @@ Specs:
 
 == Estimated performances ==
 
+If we compare the two CPU indexes here: http://www.cpubenchmark.net/cpu_list.php - we get the following numbers:
+* AMD Phenom 1055T: 5059
+* AMD A10-7850K: 5568
+
+This seems to simply that the two CPUs should have nearly the same performance. Nonetheless, when I do the math I usually do based on [http://www.cfd-online.com/Forums/blogs/wyldckat/2567-collection-links-posts-where-i-try-correlate-hardware-performance-cfd.html lithography scaling and other details], I get different estimates:
+* AMD Phenom 1055T:
+** 45nm to 28nm implies that the 1055T would have 2800 MHz as an equivalent frequency downscaled to 1742 MHz.
+** Which times 6, would be equivalent to roughly 10452 MHz cumulative frequency.
+* AMD A10-7850K:
+** Has 3700 MHz at 28 nm, therefore the 4 cores should result in a rough equivalent of 14800 MHz cumulative frequency.
+
+In other words, the A10-7850K should be theoretically almost 50% faster, not just roughly 10% faster.
+
+Finding 
 
 
 
