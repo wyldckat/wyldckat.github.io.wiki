@@ -5,7 +5,7 @@ TODO
 = AMD Phenom 1055T x6 =
 
 
-Building OpenFOAM 3.0.x (ThirdPart-3.0.x already built) on Ubuntu 12.04:
+Building OpenFOAM 3.0.x (ThirdParty-3.0.x already built) on Ubuntu 12.04:
 
     ~/OpenFOAM/OpenFOAM-3.0.x$ time ./Allwmake -j > log.make 2>&1
 
