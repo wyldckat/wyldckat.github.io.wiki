@@ -1,6 +1,7 @@
 = Introduction =
 
-TODO
+Back in 2011 I posted the following on my blog at CFD-Online: [http://www.cfd-online.com/Forums/blogs/wyldckat/923-build-times-openfoam-2-0-x-code-ubuntu-10-10-its-gcc-4-4-5.html Build times for OpenFOAM 2.0.x code with Ubuntu 10.10 with its gcc 4.4.5]
+This was when I had bought my AMD Phenom 1055T earlier that year and was happily treading along with a neat and low cost 6 core CPU.
 
 
 = CPU Specifications =
