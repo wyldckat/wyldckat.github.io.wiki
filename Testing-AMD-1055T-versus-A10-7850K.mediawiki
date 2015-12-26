@@ -114,11 +114,17 @@ But it's not all a ''sea of roses'':
 # The A10-7850K using the maximum stock clock for DDR3 RAM interface, is only at 2133MHz.
 # The A10-7850K can only use this feature if an [https://en.wikipedia.org/wiki/Heterogeneous_System_Architecture HSA] compiler is used, along with updated/adapted source code can use the HSA features.
 
+Therefore, I have two main reasons for purchasing the A10-7850K:
+# It has got a [http://www.videocardbenchmark.net/gpu_list.php videocard benchmark index] of 1005, versus 84 on the integrated Radeon HD 3200 the motherboard for the 1055T had.
+#* Which means I can play with higher fidelity (3/5-year old) games.
+# I can try and build HSA support into OpenFOAM and check how it compares to the [http://openfoamwiki.net/index.php/GPGPU GPGPU implementations] :)
+
+
 
 = Performance tests =
 
 
-== Building OpenFOAM 3.0.x ==
+== Building OpenFOAM 3.0.x source code ==
 
 Building OpenFOAM 3.0.x (commit `195caf7479b2`), with ThirdParty-3.0.x already built:
 
@@ -144,3 +150,6 @@ There are a few details at hand here:
 # Nonetheless, even though the A10-7850K took longer to build in ''real'' time, but it took lesser time in ''user'' and ''sys'' timings, making it more efficient than the 1055T.
 # Both builds are slower than the 36 minutes it took to build [http://www.cfd-online.com/Forums/blogs/wyldckat/923-build-times-openfoam-2-0-x-code-ubuntu-10-10-its-gcc-4-4-5.html OpenFOAM 2.0.x back in 2011], but the base code is now considerably larger and more template based, which requires more processing by the compiler to properly compile and optimize things.
 
+== OpenFOAM 2D Cavity tutorial with 300 kcell ==
+
+TODO
