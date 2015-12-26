@@ -204,8 +204,11 @@ Summary of results:
 ** 2 cores: 223 s
 ** 4 cores: 220 s
 
-Well, it's consistent! Did the same performance ratios as in the 300 kcell case.
+Well, it's consistent! Did the same performance ratios as in the 300 kcell case. It was not possible to test with the 1055T machine in this case, because it was not operational at the time of this test and writing.
 
-Tested with 2x2 and 1x4, instead of 4x1 decompositions and the results were the same with the 4 cores, no improvement... well, actually, it was a bit slower, around 230 s.
+Also tested with 2x2 and 1x4, instead of 4x1 decompositions and the results were the same with the 4 cores, no improvement... well, actually, it was a bit slower, around 230 s.
 
-Therefore, for hard-core CFD mathematics, the x86_64 processing units in A10-7850K act as Intel's HT technology, where only the ''real'' cores really count.
+== Conclusions ==
+
+# For hard-core CFD mathematics, the x86_64 processing units in A10-7850K act as Intel's HT technology, where only the ''real'' cores really count.
+# The RAM was very likely limiting the capabilities on the 1055T processor, therefore further tests should be conducted, although I don't have the hardware to do it myself.
