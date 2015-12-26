@@ -176,4 +176,13 @@ Summary of results:
 ** 2 cores: 82 s
 ** 4 cores: 78 s
 
-Very curious results, aren't they?
+Very curious results, aren't they? Well, there are several details at play here:
+# Where the 1055T 6 cores left off at 118 s, the A10-7850K picked up with a single core at 117 s. Reasons:
+## RAM speed matters: 800 MHz vs 2133 MHz equates to nearly 2.7 times faster memory access.
+##* Although keep in mind that the unbalanced RAM distribution in the machine with the 1055T CPU might also have influenced the result.
+## 5 to 10% performance boost can be expected from the differences in GCC versions.
+# The 1055T had a very hard time scaling up with the core count. This can easily have been due to a bottleneck from the RAM interface, either due to the 800 MHz speed or the unbalanced memory module pairing.
+# A10-7850K did 1.4 times faster with 2 cores than 1 core.
+## But using 4 cores was only marginally better, so much that it's within a plausable margin of error.
+
+Conclusion? Well... if the RAM is the bottleneck here, then another test should be conducted, namely using more cells.
