@@ -156,8 +156,8 @@ There are a few details at hand here:
 The case used is shared here: https://github.com/wyldckat/wyldckat.github.io/tree/1055T-vs-7850K
 * The case folder: [https://github.com/wyldckat/wyldckat.github.io/tree/1055T-vs-7850K/cavity300k cavity300k]
 * The log files for each run:
-** [https://github.com/wyldckat/wyldckat.github.io/tree/1055T-vs-7850K/1055T On the 1055T]
-** [https://github.com/wyldckat/wyldckat.github.io/tree/1055T-vs-7850K/A10-7850K On the A10-7850K]
+** [https://github.com/wyldckat/wyldckat.github.io/tree/1055T-vs-7850K/logs300k/1055T On the 1055T]
+** [https://github.com/wyldckat/wyldckat.github.io/tree/1055T-vs-7850K/logs300k/A10-7850K On the A10-7850K]
 
 The total number of cells is 550*550*1 = 302500 cells. The decomposition method was `simple` and only over X, out of simplicity.
 
@@ -186,3 +186,24 @@ Very curious results, aren't they? Well, there are several details at play here:
 ## But using 4 cores was only marginally better, so much that it's within a plausable margin of error.
 
 Conclusion? Well... if the RAM is the bottleneck here, then another test should be conducted, namely using more cells.
+
+
+== OpenFOAM 2D Cavity tutorial with 1 Mcell ==
+
+The case used is shared here: https://github.com/wyldckat/wyldckat.github.io/tree/1055T-vs-7850K
+* The case folder: [https://github.com/wyldckat/wyldckat.github.io/tree/1055T-vs-7850K/cavity1M cavity1M]
+* The log files for each run [https://github.com/wyldckat/wyldckat.github.io/tree/1055T-vs-7850K/logs1M/A10-7850K on the A10-7850K]
+
+The total number of cells is 1000*1000*1 = 1000000 cells. The decomposition method was `simple` and only over X, out of simplicity.
+
+Summary of results:
+* A10-7850K:
+** 1 core: 318 s
+** 2 cores: 223 s
+** 4 cores: 220 s
+
+Well, it's consistent! Did the same performance ratios as in the 300 kcell case.
+
+So, one last test, where we change the decomposition for 4 cores to be 2-by-2, instead of 4-by-1:
+* A10-7850K:
+** 4 cores:  s
