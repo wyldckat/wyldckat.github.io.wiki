@@ -153,6 +153,19 @@ There are a few details at hand here:
 
 == OpenFOAM 2D Cavity tutorial with 300 kcell ==
 
+The case used is shared here: https://github.com/wyldckat/wyldckat.github.io/tree/1055T-vs-7850K
+* The case folder: [https://github.com/wyldckat/wyldckat.github.io/tree/1055T-vs-7850K/cavity300k cavity300k]
+* The log files for each run:
+** [https://github.com/wyldckat/wyldckat.github.io/tree/1055T-vs-7850K/1055T On the 1055T]
+** [https://github.com/wyldckat/wyldckat.github.io/tree/1055T-vs-7850K/A10-7850K On the A10-7850K]
+
+The total number of cells is 550*550*1 = 302500 cells. The decomposition method was `simple` and only over X, out of simplicity.
+
+Edit the script `DoALap` to set the desired number of cores and then run it like this:
+
+    ./DoALap
+
+Summary of results:
 * 1055T:
 ** 1 core: 203 s
 ** 2 cores: 151 s
@@ -162,3 +175,5 @@ There are a few details at hand here:
 ** 1 core: 117 s
 ** 2 cores: 82 s
 ** 4 cores: 78 s
+
+Very curious results, aren't they?
