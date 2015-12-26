@@ -97,6 +97,23 @@ In HyperThreading, this usually means that the CPU is only able to output at a m
 * which boosted in 30% with the duplicated core components, equates to 9620 MHz...
 * OK, if we do the opposite math, 10452 * 1.10 = 11497 MHz, which means the 4 cores in the A10-7850K deliver around 55% boost over the base 2 cores.
 
+OK, so far so good, the A10-7850K as a conventional x86_64 [https://en.wikipedia.org/wiki/Simultaneous_multithreading Simultaneous multithreading (SMT)] processing unit is probably only around 10% faster than the 1055T, so this seems like a somewhat bad upgrade. Well, no quite. Here's why:
+* Remember how CUDA has all the buzz nowadays of being the go-to compilation methodology for employing NVidia GPUs for number crunching?
+* Well AMD/ATI cards have better number crunching capabilities than NVidia, so much that Bitcoin mining had made AMD/ATI cards more expensive some time ago, because they were the ''best bang for your buck'' when it came to bitcoin mining: [https://en.bitcoin.it/wiki/Non-specialized_hardware_comparison Non-specialized hardware comparison] - Note: this was before the [https://en.bitcoin.it/wiki/ASIC ASIC] became the comercial miners.
+** For example, the AMD Radeon HD 6990 outputs around 800 to 860 Mhash/s, while the comparatively the NVidia GTX 680 outputs around 110 to 120 Mhash/s.
+** More details: [https://en.bitcoin.it/wiki/Why_a_GPU_mines_faster_than_a_CPU Why a GPU mines faster than a CPU]
+
+Now, bitcoin mining asside, leads me to the following calculation:
+* GPU at 720 MHz with 512 shaders results in an equivalent cumulative frequency of 512 * 720 = 368640 MHz
+* Comparing with the 1055T, this is roughly 35 times more potential mathematical power, but mathematical only.
+
+This essentially equates to the key advantage here that the A10-7850K has got, namely that it is practically sporting a massive oversized [https://en.wikipedia.org/wiki/Floating-point_unit Floating Point Unit], which can access the same RAM space as the CPU. This essentially removes one of the largest bottlenecks in GPGPU cards: the transfer of data between the card and the main RAM on the motherboard.
+
+But it's not all a ''sea of roses'':
+# Today's GPU cards have GDDR5 RAM at 7000MHz.
+# The A10-7850K using the maximum stock clock for DDR3 RAM interface, is only at 2133MHz.
+# The A10-7850K can only use this feature if an [https://en.wikipedia.org/wiki/Heterogeneous_System_Architecture HSA] compiler is used, along with updated/adapted source code can use the HSA features.
+
 
 = Performance tests =
 
