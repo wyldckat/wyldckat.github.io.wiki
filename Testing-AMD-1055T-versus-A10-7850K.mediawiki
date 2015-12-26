@@ -184,6 +184,8 @@ Very curious results, aren't they? Well, there are several details at play here:
 # The 1055T had a very hard time scaling up with the core count. This can easily have been due to a bottleneck from the RAM interface, either due to the 800 MHz speed or the unbalanced memory module pairing.
 # A10-7850K did 1.4 times faster with 2 cores than 1 core.
 ## But using 4 cores was only marginally better, so much that it's within a plausable margin of error.
+# The A10-7850K with 2 cores was rougly 1.4 times the performance of the 1055T with 6 cores.
+#* Which ironically is essentially the initial estimation made a previous section [[Testing-AMD-1055T-versus-A10-7850K#Estimated_performances|Estimated performances]].
 
 Conclusion? Well... if the RAM is the bottleneck here, then another test should be conducted, namely using more cells.
 
@@ -204,6 +206,6 @@ Summary of results:
 
 Well, it's consistent! Did the same performance ratios as in the 300 kcell case.
 
-So, one last test, where we change the decomposition for 4 cores to be 2-by-2, instead of 4-by-1:
-* A10-7850K:
-** 4 cores:  s
+Tested with 2x2 and 1x4, instead of 4x1 decompositions and the results were the same with the 4 cores, no improvement... well, actually, it was a bit slower, around 230 s.
+
+Therefore, for hard-core CFD mathematics, the x86_64 processing units in A10-7850K act as Intel's HT technology, where only the ''real'' cores really count.
