@@ -77,7 +77,7 @@ This seems to simply that the two CPUs should have nearly the same performance. 
 * AMD A10-7850K:
 ** Has 3700 MHz at 28 nm, therefore the 4 cores should result in a rough equivalent of 14800 MHz cumulative frequency.
 
-In other words, the A10-7850K should be theoretically almost 50% faster, not just roughly 10% faster.
+In other words, the A10-7850K should be theoretically almost 50% faster, not just roughly 10% faster: 14800/10452 ~= 1.42
 
 So, ''what gives''? Well, if you take a look at the cache L1 and L2 levels, you'll notice that:
 * the 1055T has 6 cache regions, one per core;
@@ -200,6 +200,7 @@ Very curious results, aren't they? Well, there are several details at play here:
 ## But using 4 cores was only marginally better, so much that it's within a plausable margin of error.
 # The A10-7850K with 2 cores was rougly 1.4 times the performance of the 1055T with 6 cores.
 #* Which ironically is essentially the initial estimation made a previous section [[Testing-AMD-1055T-versus-A10-7850K#Estimated_performances|Estimated performances]].
+# Assuming the two machines were operating at top speed, the performance ratio between them is 118/78 = 1.51
 
 Conclusion? Well... if the RAM is the bottleneck here, then another test should be conducted, namely using more cells.
 
