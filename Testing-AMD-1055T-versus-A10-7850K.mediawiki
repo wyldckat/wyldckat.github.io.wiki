@@ -151,6 +151,20 @@ There are a few details at hand here:
 # Both builds are slower than the 36 minutes it took to build [http://www.cfd-online.com/Forums/blogs/wyldckat/923-build-times-openfoam-2-0-x-code-ubuntu-10-10-its-gcc-4-4-5.html OpenFOAM 2.0.x back in 2011], but the base code is now considerably larger and more template based, which requires more processing by the compiler to properly compile and optimize things.
 
 
+=== 4 versus 2 cores ===
+
+The next day I tested building OpenFOAM-dev with only 2 cores on the A10-7850K and I got this:
+
+    $ time ./Allwmake -j 2 > log.make 2>&1
+
+    real   95m43.559s
+    user   177m2.468s
+    sys    5m9.592s
+
+Which is we do the math gets us: 96 / 64 = 1.5 is essentailly the estimated ratio, based on the aforementioned ''2 cores at 3700MHz have an equivalent 7400MHz cumulative frequency'' and ''if we do the opposite math, 10452 * 1.10 = 11497 MHz, which means the 4 cores in the A10-7850K deliver around 55% boost over the base 2 cores.''
+
+
+
 == OpenFOAM 2D Cavity tutorial with 300 kcell ==
 
 The case used is shared here: https://github.com/wyldckat/wyldckat.github.io/tree/1055T-vs-7850K
