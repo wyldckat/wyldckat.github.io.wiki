@@ -200,7 +200,7 @@ Very curious results, aren't they? Well, there are several details at play here:
 ## But using 4 cores was only marginally better, so much that it's within a plausable margin of error.
 # The A10-7850K with 2 cores was rougly 1.4 times the performance of the 1055T with 6 cores.
 #* Which ironically is essentially the initial estimation made a previous section [[Testing-AMD-1055T-versus-A10-7850K#Estimated_performances|Estimated performances]].
-# Assuming the two machines were operating at top speed, the performance ratio between them is 118/78 = 1.51
+# Assuming the two machines were operating at top speed with all cores, the performance ratio between them is 118/78 = 1.51
 
 Conclusion? Well... if the RAM is the bottleneck here, then another test should be conducted, namely using more cells.
 
@@ -226,4 +226,9 @@ Also tested with 2x2 and 1x4, instead of 4x1 decompositions and the results were
 == Conclusions ==
 
 # For hard-core CFD mathematics, the x86_64 processing units in A10-7850K act as Intel's HT technology, where only the ''real'' cores really count.
+## This means that the 2 extra cores simply work as schedulers for mathematical operations, which is why there is a slight performance increase when using all 4 cores.
+## In addition, keep in mind that when using only 2 cores, there should be a performance boost from the turbo technology that these CPUs have got.
 # The RAM was very likely limiting the capabilities on the 1055T processor, therefore further tests should be conducted, although I don't have the hardware to do it myself.
+# Using primarily x86_64 instructions, namely while compiling, there are two ratios that are well accounted for between the estimates and the building runs:
+## A10-7850K will compile roughly 50% faster when using the 4 cores instead of just 2. This is on-par with the estimate made based on the performance indexes from cpubenchmark.net and the estimated cumulative frequency.
+## 
