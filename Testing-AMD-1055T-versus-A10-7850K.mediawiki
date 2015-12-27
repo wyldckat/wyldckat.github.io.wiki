@@ -227,8 +227,10 @@ Also tested with 2x2 and 1x4, instead of 4x1 decompositions and the results were
 
 # For hard-core CFD mathematics, the x86_64 processing units in A10-7850K act as Intel's HT technology, where only the ''real'' cores really count.
 ## This means that the 2 extra cores simply work as schedulers for mathematical operations, which is why there is a slight performance increase when using all 4 cores.
-## In addition, keep in mind that when using only 2 cores, there should be a performance boost from the turbo technology that these CPUs have got.
+## In addition, keep in mind that when using only 2 cores, there should be a performance boost from the turbo technology that these CPUs have got. Which according to the page at [http://www.cpu-world.com/CPUs/Bulldozer/AMD-A10-Series%20A10-7850K.html cpu-world.com for the A10-7850K], means that 2 cores will operate at 3900MHz, which equates to 3900/3700 = 1.054, so roughly 5% more performance.
+##* In other words, the 82s with 2 cores should have been 86s, resulting in a speed up of 86/78 = 1.10 when using the 4 cores versus 2 cores at 3700MHz. Which is within the usual HT technology performance boost that can be observed in many situations.
 # The RAM was very likely limiting the capabilities on the 1055T processor, therefore further tests should be conducted, although I don't have the hardware to do it myself.
-# Using primarily x86_64 instructions, namely while compiling, there are two ratios that are well accounted for between the estimates and the building runs:
+# Using primarily x86_64 instructions, there are two ratios that are well accounted for between the estimates and the runs:
 ## A10-7850K will compile roughly 50% faster when using the 4 cores instead of just 2. This is on-par with the estimate made based on the performance indexes from cpubenchmark.net and the estimated cumulative frequency.
-## 
+## The ''A10-7850K should be theoretically almost 50% faster, not just roughly 10% faster: 14800/10452 ~= 1.42'', which was reflected in the ''performance ratio between them is 118/78 = 1.51'' when running `icoFoam` in parallel.
+##* The discrepancy can be accounted for with the low performing memory installed in the machine with the 1055T CPU.
