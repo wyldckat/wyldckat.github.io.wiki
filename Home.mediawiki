@@ -93,6 +93,7 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 # [http://www.cfd-online.com/Forums/openfoam-solving/158865-hronturekfsi3-foam-extend3-1-a-2.html#post577513]
 # [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/131185-error-snappyhexmesh-multiple-outside-loops-3.html#post576780]
 # [http://www.cfd-online.com/Forums/openfoam-meshing/82210-importing-multiple-meshes-2.html#post578714]
+#* Need to diagnose what happened with the shared case.
 # [http://www.cfd-online.com/Forums/openfoam-news-announcements-other/143248-porous-multiphase-toolbox-openfoam.html#post578576]
 # [http://www.cfd-online.com/Forums/paraview/139451-error-while-reading-vtk-files-paraview.html#post578303]
 # [http://www.cfd-online.com/Forums/openfoam-meshing/164309-refinemesh-problems-strange-cells-cuts-were-added.html#post578336]
