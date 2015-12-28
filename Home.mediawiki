@@ -86,8 +86,6 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 
 ===== TO-DO - General questions to answer =====
 
-# [http://www.cfd-online.com/Forums/openfoam-meshing/82210-importing-multiple-meshes-2.html#post578714]
-#* Need to diagnose what happened with the shared case.
 # [http://www.cfd-online.com/Forums/openfoam/105601-transient-simplefoam.html#post577547]
 # [http://www.cfd-online.com/Forums/openfoam-solving/71473-some-problems-about-boundary-conditions-openfoam-2.html#post577539]
 # [http://www.cfd-online.com/Forums/openfoam-solving/158865-hronturekfsi3-foam-extend3-1-a-2.html#post577513]
