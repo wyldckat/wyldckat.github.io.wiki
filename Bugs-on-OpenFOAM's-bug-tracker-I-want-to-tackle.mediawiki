@@ -16,7 +16,7 @@ The following is a list of interesting bugs I want to try and have a look into t
 
     ./stressField/stressComponents/stressComponents.C - needs compressible option
     ./turbulence/createTurbulenceFields/createTurbulenceFields.C - needs compressible option
-    Need to confirm if wallHeatFlux already supports compressible option or not...
+    ./postProcessing/wall/wallHeatFlux/wallHeatFlux.C - needs (in)compressible option
 
 * Commit 7ac96f1f979f8e158300f54b6561e792ef4033df in 2.3.x might have fixed one of the sampling problems...
 
