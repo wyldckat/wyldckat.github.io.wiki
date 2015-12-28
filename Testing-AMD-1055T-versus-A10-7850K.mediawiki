@@ -234,3 +234,5 @@ Also tested with 2x2 and 1x4, instead of 4x1 decompositions and the results were
 ## A10-7850K will compile roughly 50% faster when using the 4 cores instead of just 2. This is on-par with the estimate made based on the performance indexes from cpubenchmark.net and the estimated cumulative frequency.
 ## The ''A10-7850K should be theoretically almost 50% faster, not just roughly 10% faster: 14800/10452 ~= 1.42'', which was reflected in the ''performance ratio between them is 118/78 = 1.51'' when running `icoFoam` in parallel.
 ##* The discrepancy can be accounted for with the low performing memory installed in the machine with the 1055T CPU.
+# Actually, there is another factor that should be accounted for: the number of memory channels. It's possible that only having 2 memory channels in both CPUs is why they are bottlenecking so much after the 2 core count.
+#* A test needs to be made where only memory copying is done, in order to assess the speed at which it is able to copy memory from one 1GB array to another 1GB array, since this will give us the ratio of performance that affects these CPUs.
