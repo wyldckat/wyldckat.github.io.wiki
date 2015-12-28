@@ -17,6 +17,7 @@ The following is a list of interesting bugs I want to try and have a look into t
     ./stressField/stressComponents/stressComponents.C - needs compressible option
     ./turbulence/createTurbulenceFields/createTurbulenceFields.C - needs compressible option
     ./postProcessing/wall/wallHeatFlux/wallHeatFlux.C - needs (in)compressible option
+*** [http://www.cfd-online.com/Forums/openfoam-post-processing/101972-wallheatflux-utility-incompressible-case-3.html#post578772]
 
 * Commit 7ac96f1f979f8e158300f54b6561e792ef4033df in 2.3.x might have fixed one of the sampling problems...
 

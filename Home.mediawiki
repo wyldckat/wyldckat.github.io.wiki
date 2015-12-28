@@ -41,9 +41,6 @@ TODO...
 
 ===== TO-DO - Installation related threads =====
 
-* [http://openfoamwiki.net/index.php/Installation/Linux/OpenFOAM-dev/Ubuntu#Ubuntu_14.04]
-** binutils-dev needs to be installed for ParaView/XML...
-
 * [http://www.cfd-online.com/Forums/openfoam-installation/164312-parafoam-paraview-mesa-11-0-4-a.html#post578329]
 ** CentOS headless pvserver
 
