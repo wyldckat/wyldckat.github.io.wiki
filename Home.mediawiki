@@ -9,7 +9,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 === Availability to answer questions on the CFD-Online forum ===
 
-'''Don't expect answers from me before the 26th of December 2015.'''
+'''Don't expect answers from me before the 30th of December 2015.'''
 
 
 ==== vtkPOFFReader ====
