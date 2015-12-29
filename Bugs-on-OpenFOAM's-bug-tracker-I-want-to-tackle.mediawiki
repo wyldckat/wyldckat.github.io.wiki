@@ -107,3 +107,4 @@ These will take some considerable time to do.
 #* modules load/unload support?
 # checkMesh should have AMI checking...
 # yPlus with stress based calculation
+# Flex 2.6.0: [http://www.cfd-online.com/Forums/openfoam-installation/164682-installation-issues-flex-2-6-0-inelegant-solution.html#post578983]
