@@ -26,6 +26,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * Please feel free to check these links and to answer to them yourself!
 
 Ongoing:
+# [http://www.cfd-online.com/Forums/openfoam-news-announcements-other/143248-porous-multiphase-toolbox-openfoam.html#post578576]
 # Objective for... uhm... sometime in late December 2015 - Finish wrapping up the pending topics here: [http://www.cfd-online.com/Forums/openfoam-installation/102534-discussion-restructuring-installation-page-openfoamwiki-net.html]
 #* [http://openfoamwiki.net/index.php/User:Wyldckat#List_of_pages_I_have_yet_to_finish_writing]
 #** [http://openfoamwiki.net/index.php/Installation/Linux/OpenFOAM-2.1.1#Building_Code_Documentation]
@@ -87,7 +88,6 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 ===== TO-DO - General questions to answer =====
 
 # [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/131185-error-snappyhexmesh-multiple-outside-loops-3.html#post576780]
-# [http://www.cfd-online.com/Forums/openfoam-news-announcements-other/143248-porous-multiphase-toolbox-openfoam.html#post578576]
 # [http://www.cfd-online.com/Forums/paraview/139451-error-while-reading-vtk-files-paraview.html#post578303]
 # [http://www.cfd-online.com/Forums/openfoam-meshing/164309-refinemesh-problems-strange-cells-cuts-were-added.html#post578336]
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/148378-what-difference-between-sloshingtank3d-sloshingtank3d3dof.html#post578352]
