@@ -86,6 +86,10 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 
 ===== TO-DO - General questions to answer =====
 
+# [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/162267-shm-not-snapping-some-surfaces.html#post579453]
+#* Not sure if an answer is needed...
+# [http://www.cfd-online.com/Forums/openfoam-solving/160678-icouncoupledkinematicparcelfoam-getting-sigsegv-after-adding-particle.html#post579450]
+#* I've seen this question somewhere else...
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/118267-pressuretools-postprocessing-function-objects-2-2-0-a-2.html#post577903]
 #* [http://www.cfd-online.com/Forums/openfoam-post-processing/164249-areaaverage-pressure-along-streamwise-direction.html#post577820]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/163903-fieldaverage-fails-continue-averaging-fields.html#post576870]
