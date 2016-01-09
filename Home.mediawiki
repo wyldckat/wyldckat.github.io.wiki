@@ -9,7 +9,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 === Availability to answer questions on the CFD-Online forum ===
 
-'''Don't expect answers from me before the 10th of January 2016. Sorry, but having some hardware issues, so I haven't been as active as I wanted in the forum.'''
+'''Don't expect answers from me before the 10th of January 2016.'''
 
 
 ==== vtkPOFFReader ====
@@ -162,6 +162,7 @@ These will take considerable time/effort to handle:
 * FAQ needed, but I still need to reproduce the error to get more details: [http://www.cfd-online.com/Forums/openfoam-installation/157138-having-problems-installing-openfoam-2-2-2-ubuntu-14-04-a.html#post556509]
 
 * Need to create a wiki page that explains how to clean up after the build is complete, so that the user can save space.
+** And additional details on how to have a compact installation, if need be: [http://www.cfd-online.com/Forums/openfoam-installation/160122-minimize-disk-requirements.html#post566357]
 
 * [http://openfoamwiki.net/index.php/Tecplot]
 ** Needs updating
