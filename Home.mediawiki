@@ -88,9 +88,6 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 
 # [http://www.cfd-online.com/Forums/openfoam-meshing/164309-refinemesh-problems-strange-cells-cuts-were-added.html#post579600]
 #* The refineMesh with manual directions certainly would come in handy here...
-# [http://www.cfd-online.com/Forums/openfoam/110125-how-create-case-karman-vortex-using-openfoam.html#post579685]
-# [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/162267-shm-not-snapping-some-surfaces.html#post579453]
-#* Not sure if an answer is needed...
 # [http://www.cfd-online.com/Forums/openfoam-solving/160678-icouncoupledkinematicparcelfoam-getting-sigsegv-after-adding-particle.html#post579450]
 #* I've seen this question somewhere else...
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/118267-pressuretools-postprocessing-function-objects-2-2-0-a-2.html#post577903]
