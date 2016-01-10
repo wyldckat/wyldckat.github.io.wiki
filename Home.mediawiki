@@ -9,7 +9,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 === Availability to answer questions on the CFD-Online forum ===
 
-'''Don't expect answers from me before the 10th of January 2016.'''
+'''Don't expect answers from me before the 16th of January 2016.'''
 
 
 ==== vtkPOFFReader ====
@@ -43,6 +43,10 @@ TODO...
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/164312-parafoam-paraview-mesa-11-0-4-a.html#post578329]
 ** CentOS headless pvserver
+
+* swak4Foam 0.3.2 with OpenFOAM 2.4.0: [http://www.cfd-online.com/Forums/openfoam-installation/164985-swak4foam-0-3-2-installation-problem-ubuntu-15-04-openfoam-2-4-0-a.html#post580343]
+* swak4Foam int64 inconsistency problems: [http://www.cfd-online.com/Forums/openfoam-installation/163210-swak4foam-openfoam-3-0-x.html]
+
 
 The ones below require some considerable time put into them and I'll only be able to address them when I get inspired to do so:
 
