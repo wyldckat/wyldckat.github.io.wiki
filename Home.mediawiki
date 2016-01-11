@@ -47,6 +47,25 @@ TODO...
 * swak4Foam 0.3.2 with OpenFOAM 2.4.0: [http://www.cfd-online.com/Forums/openfoam-installation/164985-swak4foam-0-3-2-installation-problem-ubuntu-15-04-openfoam-2-4-0-a.html#post580343]
 * swak4Foam int64 inconsistency problems: [http://www.cfd-online.com/Forums/openfoam-installation/163210-swak4foam-openfoam-3-0-x.html]
 
+* swak4Foam bugs:
+** Typo: "If you use aggessive optimization (O3 or so) and experience strange crahes while running with grovvyBC etc set SWAK_COMPILE_LEXER_OPTION to something like -O1"
+** Dependency problem in swakLagrangianParser:
+```
+In file included from CloudValueExpressionDriver.C:37:0:
+CloudValueExpressionDriver.H:65:45: fatal error: CloudValueExpressionParser.tab.hh: No such file or directory
+compilation terminated.
+/home/lubuntu/OpenFOAM/OpenFOAM-3.0.x/wmake/rules/General/transform:8: recipe for target 'Make/linux64GccDPInt32Opt/CloudValueExpressionDriver.o' failed
+make: *** [Make/linux64GccDPInt32Opt/CloudValueExpressionDriver.o] Error 1
+make: *** Waiting for unfinished jobs....
+In file included from CloudValuePluginFunction.C:38:0:
+CloudValueExpressionDriver.H:65:45: fatal error: CloudValueExpressionParser.tab.hh: No such file or directory
+compilation terminated.
+/home/lubuntu/OpenFOAM/OpenFOAM-3.0.x/wmake/rules/General/transform:8: recipe for target 'Make/linux64GccDPInt32Opt/CloudValuePluginFunction.o' failed
+make: *** [Make/linux64GccDPInt32Opt/CloudValuePluginFunction.o] Error 1
+-e 
+```
+
+
 
 The ones below require some considerable time put into them and I'll only be able to address them when I get inspired to do so:
 
