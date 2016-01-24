@@ -9,7 +9,7 @@ Anyway, this was all nice and dandy, until I needed the bare-bone terminals that
 The following posts are the main precursors to fix this problem:
 * https://blog.samat.org/2010/11/09/High-resolution-text-console-with-uvesafb-and-Debian/
 * http://forums.linuxmint.com/viewtopic.php?f=42&t=168108
-
+* http://askubuntu.com/a/98570 - 2nd comment
 
 = Steps =
 
@@ -31,15 +31,22 @@ I'm assuming here you have the same resolution as I have, namely 32-bit colour w
   options uvesafb mode_option=1920x1080-32 scroll=ywrap
 
 5. Change the following lines in the file <tt>/etc/default/grub</tt>:
+  GRUB_CMDLINE_LINUX_DEFAULT="quiet splash"
   #GRUB_TERMINAL=console
   #GRUB_GFXMODE=640x480
 
 to this:
+  GRUB_CMDLINE_LINUX_DEFAULT=""
   GRUB_TERMINAL=console
   GRUB_GFXMODE=1024x768
+
+'''Note''': The change to <tt>GRUB_CMDLINE_LINUX_DEFAULT</tt> is optional.
 
 6. Now let's update the boot image and grub:
   sudo update-initramfs -u
   sudo update-grub2
 
-7. Reboot and if all goes well, Ctrl+Alt+F1-6 will work as intended. It might take a few seconds for the monitor to re-adapt to the new rendering display.
+7. Disable plymouth daemon, otherwise it will want to complain to Canonical about "how things cashed":
+  sudo mv /etc/init/plymouth.conf /etc/init/plymouth.conf.disabled
+
+8. Reboot and if all goes well, Ctrl+Alt+F1-6 will work as intended. It might take a few seconds for the monitor to re-adapt to the new rendering display.
