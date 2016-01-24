@@ -28,10 +28,7 @@ At one point in my trial and error, I had it in the file <tt>/etc/default/grub</
 
 I'm assuming here you have the same resolution as I have, namely 32-bit colour with 1920x1080 resolution.
 
-4. Create the file <tt>/etc/modprobe.d/uvesafb.conf</tt> and place the following code inside it:
-  options uvesafb mode_option=1920x1080-32 scroll=ywrap
-
-5. Change the following lines in the file <tt>/etc/default/grub</tt>:
+4. Change the following lines in the file <tt>/etc/default/grub</tt>:
   GRUB_CMDLINE_LINUX_DEFAULT="quiet splash"
   #GRUB_TERMINAL=console
   #GRUB_GFXMODE=640x480
@@ -43,11 +40,19 @@ to this:
 
 '''Note''': The change to <tt>GRUB_CMDLINE_LINUX_DEFAULT</tt> is optional.
 
-6. Now let's update the boot image and grub:
+5. Now let's update the boot image and grub:
   sudo update-initramfs -u
   sudo update-grub2
 
-7. Disable plymouth daemon, otherwise it will want to complain to Canonical about "how things cashed":
+6. Disable plymouth daemon, otherwise it will want to complain to Canonical about "how things cashed":
   sudo mv /etc/init/plymouth.conf /etc/init/plymouth.conf.disabled
 
-8. Reboot and if all goes well, Ctrl+Alt+F1-6 will work as intended. It might take a few seconds for the monitor to re-adapt to the new rendering display.
+7. Reboot and if all goes well, Ctrl+Alt+F1-6 will work as intended. It might take a few seconds for the monitor to re-adapt to the new rendering display.
+
+8. If the following command:
+  dmesg | grep "mode switch failed"
+
+gives you one or more lines like this:
+  uvesafb: mode switch failed (eax=0x34f, err=0). Trying again with default timings.
+
+''meh''... disregard and assume it's only a warning. I tried a lot of stuff and nothing removed this crazy issue.
