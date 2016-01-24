@@ -1,0 +1,45 @@
+= Description =
+Recently with the new machine I assembled with an AMD A10-7850K (which has a fairly powerful integrated GPU), I'm using Ubuntu 15.10 x86_64 and the AMD/ATI fglrx drivers, because I want to have ''good graphics''.
+
+Anyway, this was all nice and dandy, until I needed the bare-bone terminals that are accessible via Ctrl+Alt+F1-6. It was always black or a shade of dark grey. After a lot of Googling and testing, I finally managed to figure it out.
+
+
+= References =
+
+The following posts are the main precursors to fix this problem:
+* https://blog.samat.org/2010/11/09/High-resolution-text-console-with-uvesafb-and-Debian/
+* http://forums.linuxmint.com/viewtopic.php?f=42&t=168108
+
+
+= Steps =
+
+1. Make sure you have properly removed any other hacks you tried, by running:
+  grep vga /proc/cmdline
+  grep -ir vga /etc/modprobe.d/
+
+At one point in my trial and error, I had it in the file <tt>/etc/default/grub</tt>.
+
+2. Install <tt>v86d</tt>, so that we can use <tt>uvesafb</tt>:
+  sudo apt-get install v86d
+
+3. Edit the file <tt>/etc/initramfs-tools/modules</tt> and add this line:
+  uvesafb mode_option=1920x1080-32 mtrr=3 scroll=ywrap
+
+I'm assuming here you have the same resolution as I have, namely 32-bit colour with 1920x1080 resolution.
+
+4. Create the file <tt>/etc/modprobe.d/uvesafb.conf</tt> and place the following code inside it:
+  options uvesafb mode_option=1920x1080-32 scroll=ywrap
+
+5. Change the following lines in the file <tt>/etc/default/grub</tt>:
+  #GRUB_TERMINAL=console
+  #GRUB_GFXMODE=640x480
+
+to this:
+  GRUB_TERMINAL=console
+  GRUB_GFXMODE=1024x768
+
+6. Now let's update the boot image and grub:
+  sudo update-initramfs -u
+  sudo update-grub2
+
+7. Reboot and if all goes well, Ctrl+Alt+F1-6 will work as intended. It might take a few seconds for the monitor to re-adapt to the new rendering display.
