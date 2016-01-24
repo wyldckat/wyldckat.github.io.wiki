@@ -10,6 +10,7 @@ The following posts are the main precursors to fix this problem:
 * https://blog.samat.org/2010/11/09/High-resolution-text-console-with-uvesafb-and-Debian/
 * http://forums.linuxmint.com/viewtopic.php?f=42&t=168108
 * http://askubuntu.com/a/98570 - 2nd comment
+* https://idyllictux.wordpress.com/tag/fglrx-2/ - might come in handy later on or to someone else, since it's pretty much this exact topic as well
 
 = Steps =
 
