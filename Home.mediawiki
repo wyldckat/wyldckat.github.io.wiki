@@ -9,7 +9,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 === Availability to answer questions on the CFD-Online forum ===
 
-'''Don't expect answers from me before the 30th of January 2016. Sorry, couldn't answer any questions on the 16th and 17th of January 2016, and only very few on the 24th :('''
+'''Don't expect answers from me before the 31st of January 2016.'''
 
 
 ==== vtkPOFFReader ====
@@ -51,6 +51,7 @@ TODO...
 
 * swak4Foam 0.3.2 with OpenFOAM 2.4.0: [http://www.cfd-online.com/Forums/openfoam-installation/164985-swak4foam-0-3-2-installation-problem-ubuntu-15-04-openfoam-2-4-0-a.html#post580343]
 * swak4Foam int64 inconsistency problems: [http://www.cfd-online.com/Forums/openfoam-installation/163210-swak4foam-openfoam-3-0-x.html]
+** Already being solved...
 
 * swak4Foam bugs:
 ** Typo: "If you use aggessive optimization (O3 or so) and experience strange crahes while running with grovvyBC etc set SWAK_COMPILE_LEXER_OPTION to something like -O1"
