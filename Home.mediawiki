@@ -41,6 +41,9 @@ TODO...
 
 ===== TO-DO - Installation related threads =====
 
+* [http://www.cfd-online.com/Forums/openfoam-installation/165949-openfoam-installation-centos-7-32-bits.html#post583031]
+** CentOS 7 32-bit is in AltArch Releases
+
 * [http://www.cfd-online.com/Forums/openfoam-installation/164312-parafoam-paraview-mesa-11-0-4-a.html#post578329]
 ** CentOS headless pvserver
 
