@@ -115,6 +115,9 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 
 # [http://www.cfd-online.com/Forums/openfoam-meshing/164309-refinemesh-problems-strange-cells-cuts-were-added.html#post579600]
 #* The refineMesh with manual directions certainly would come in handy here...
+# [http://www.cfd-online.com/Forums/openfoam-meshing-other/133730-problem-cyclic-boundaries-openfoam-2-3-mesh-import-icem.html#post582845]
+# [http://www.cfd-online.com/Forums/openfoam-solving/123373-chtmultiregionsimplefoam-2.html#post581797]
+# [http://www.cfd-online.com/Forums/openfoam-solving/162111-about-moving-immersed-boundary-tutorial-icodymibfoam-movingcylinderinchannelico.html#post581376]
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/118267-pressuretools-postprocessing-function-objects-2-2-0-a-2.html#post577903]
 #* [http://www.cfd-online.com/Forums/openfoam-post-processing/164249-areaaverage-pressure-along-streamwise-direction.html#post577820]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/163903-fieldaverage-fails-continue-averaging-fields.html#post576870]
