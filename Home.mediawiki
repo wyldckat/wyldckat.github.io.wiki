@@ -42,7 +42,10 @@ TODO...
 ===== TO-DO - Installation related threads =====
 
 
-* [http://www.cfd-online.com/Forums/openfoam-installation/165465-problems-installing-of2-2-2-besides-of3-0-1-a.html]
+* [http://www.cfd-online.com/Forums/openfoam-post-processing/68061-foamtotecplot360-5.html#post583226]
+** Need to add new branches for of24 and of30 and ofdev. There are some weird problems in building of30, mostly on the library side.
+
+* [https://openfoamwiki.net/index.php?title=Talk:Installation/Linux/OpenFOAM-dev/Ubuntu&offset=20160204020744&lqt_mustshow=103#ParaView_version_103]
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/164312-parafoam-paraview-mesa-11-0-4-a.html#post578329]
 ** CentOS headless pvserver
@@ -113,6 +116,9 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 
 ===== TO-DO - General questions to answer =====
 
+# [http://www.cfd-online.com/Forums/openfoam-pre-processing/95340-parallel-computing-decomposepar-2.html#post583220]
+# [http://www.cfd-online.com/Forums/openfoam-post-processing/165568-swak4foam-trouble-accessing-fields-within-expressionfield.html#post583193]
+# [http://www.cfd-online.com/Forums/openfoam-solving/165869-dynamic-mesh-case-based-interfoam-case.html#post583192]
 # [http://www.cfd-online.com/Forums/openfoam-solving/158865-hronturekfsi3-foam-extend3-1-a-3.html#post583886]
 # [http://www.cfd-online.com/Forums/openfoam-solving/89644-foam-error-printstack-3.html#post583755]
 # [http://www.cfd-online.com/Forums/openfoam-solving/111926-questions-dynamictopofvmesh-4.html#post583740]
