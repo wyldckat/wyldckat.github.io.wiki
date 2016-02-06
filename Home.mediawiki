@@ -117,6 +117,7 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 # [http://www.cfd-online.com/Forums/openfoam-solving/89644-foam-error-printstack-3.html#post583755]
 # [http://www.cfd-online.com/Forums/openfoam-solving/111926-questions-dynamictopofvmesh-4.html#post583740]
 #* I'm curious about this one...
+# [http://www.cfd-online.com/Forums/openfoam-solving/165749-problem-porous-media.html#post583493]
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/165981-k-omega-boundary-condition-changed-after-decomposepar.html#post583653]
 #* gotta show proof of what's being done...
 # [http://www.cfd-online.com/Forums/openfoam-meshing/164309-refinemesh-problems-strange-cells-cuts-were-added.html#post579600]
