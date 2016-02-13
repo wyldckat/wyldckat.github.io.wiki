@@ -11,7 +11,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 '''Don't expect answers from me before the 14th of February 2016.'''
 
-https://www.youtube.com/watch?v=c-pHlZ1cINo&feature=youtu.be&t=14m07s
+
 
 ==== vtkPOFFReader ====
 
