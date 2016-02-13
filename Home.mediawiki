@@ -12,7 +12,6 @@ By the way, if you want to know some of the neat tricks I write about on the for
 '''Don't expect answers from me before the 14th of February 2016.'''
 
 
-
 ==== vtkPOFFReader ====
 
 # [https://github.com/7islands/vtkPOFFReader/pull/9]
