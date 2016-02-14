@@ -9,7 +9,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 === Availability to answer questions on the CFD-Online forum ===
 
-'''Don't expect answers from me before the 14th of February 2016.'''
+'''Don't expect answers from me before the 20th of February 2016.'''
 
 
 ==== vtkPOFFReader ====
@@ -117,6 +117,7 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 
 ===== TO-DO - General questions to answer =====
 
+# [http://www.cfd-online.com/Forums/openfoam-solving/166667-problems-heat-transfer-cylinder-cartesian-coordinate-using-laplacianfoam.html]
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/95340-parallel-computing-decomposepar-2.html#post583220]
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/165568-swak4foam-trouble-accessing-fields-within-expressionfield.html#post583193]
 # [http://www.cfd-online.com/Forums/openfoam-solving/147292-simplefoam-floating-point-exception.html#post584827]
