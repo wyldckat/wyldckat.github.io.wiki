@@ -119,6 +119,7 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/95340-parallel-computing-decomposepar-2.html#post583220]
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/165568-swak4foam-trouble-accessing-fields-within-expressionfield.html#post583193]
+# [http://www.cfd-online.com/Forums/openfoam-solving/147292-simplefoam-floating-point-exception.html#post584827]
 # [http://www.cfd-online.com/Forums/openfoam-solving/165869-dynamic-mesh-case-based-interfoam-case.html#post583192]
 # [http://www.cfd-online.com/Forums/openfoam-solving/158865-hronturekfsi3-foam-extend3-1-a-3.html#post583886]
 # [http://www.cfd-online.com/Forums/openfoam-solving/89644-foam-error-printstack-3.html#post583755]
