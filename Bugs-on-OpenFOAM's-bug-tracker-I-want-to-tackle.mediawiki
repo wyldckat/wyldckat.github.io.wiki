@@ -5,6 +5,7 @@ The following is a list of interesting bugs I want to try and have a look into t
 
 # [http://www.openfoam.org/mantisbt/view.php?id=1998]
 #* We can use double: [http://www.vtk.org/wp-content/uploads/2015/04/file-formats.pdf]
+#* I almost have it... swap is still broken...
 
 # [http://www.openfoam.org/mantisbt/view.php?id=1232]
 #* Gotta remember what I thought about yesterday and if it made sense...
