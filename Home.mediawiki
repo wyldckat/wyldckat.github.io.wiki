@@ -122,7 +122,6 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 # [http://www.cfd-online.com/Forums/openfoam-solving/111926-questions-dynamictopofvmesh-4.html#post584405]
 # [http://www.cfd-online.com/Forums/openfoam-solving/158865-hronturekfsi3-foam-extend3-1-a-3.html#post585890]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/144474-cpu-time.html#post585902]
-# [http://www.cfd-online.com/Forums/openfoam-pre-processing/119090-laplacianfoam.html#post584560]
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/101972-wallheatflux-utility-incompressible-case-3.html#post584456]
 # [http://www.cfd-online.com/Forums/openfoam-meshing-other/133730-problem-cyclic-boundaries-openfoam-2-3-mesh-import-icem.html#post582845]
 # [http://www.cfd-online.com/Forums/openfoam-solving/123373-chtmultiregionsimplefoam-2.html#post581797]
