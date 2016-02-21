@@ -118,9 +118,7 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 ===== TO-DO - General questions to answer =====
 
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/166134-read-gravity-data-varying-time.html]
-# [http://www.cfd-online.com/Forums/openfoam-solving/166667-problems-heat-transfer-cylinder-cartesian-coordinate-using-laplacianfoam.html]
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/95340-parallel-computing-decomposepar-2.html#post583220]
-# [http://www.cfd-online.com/Forums/openfoam-solving/165869-dynamic-mesh-case-based-interfoam-case.html#post583192]
 # [http://www.cfd-online.com/Forums/openfoam-solving/111926-questions-dynamictopofvmesh-4.html#post584405]
 # [http://www.cfd-online.com/Forums/openfoam-solving/158865-hronturekfsi3-foam-extend3-1-a-3.html#post585890]
 # [http://www.cfd-online.com/Forums/openfoam-solving/165872-different-inlet-mediums-different-times.html#post585688]
