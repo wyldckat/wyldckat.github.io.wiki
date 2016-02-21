@@ -3,6 +3,9 @@ The following is a list of interesting bugs I want to try and have a look into t
 
 = Mental Notes =
 
+# [http://www.cfd-online.com/Forums/openfoam-meshing/164309-refinemesh-problems-strange-cells-cuts-were-added.html#post579600]
+#* The refineMesh with manual directions certainly would come in handy here...
+
 # [http://www.openfoam.org/mantisbt/view.php?id=1232]
 #* Gotta remember what I thought about yesterday and if it made sense...
 
