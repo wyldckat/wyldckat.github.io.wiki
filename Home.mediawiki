@@ -125,9 +125,11 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 # [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/61504-inside-outside-mesh-snappyhexmesh.html#post584611]
 # [http://www.cfd-online.com/Forums/openfoam-solving/165869-dynamic-mesh-case-based-interfoam-case.html#post583192]
 # [http://www.cfd-online.com/Forums/openfoam-solving/111926-questions-dynamictopofvmesh-4.html#post584405]
-# [http://www.cfd-online.com/Forums/openfoam-solving/158865-hronturekfsi3-foam-extend3-1-a-3.html#post583886]
+# [http://www.cfd-online.com/Forums/openfoam-solving/158865-hronturekfsi3-foam-extend3-1-a-3.html#post585890]
+# [http://www.cfd-online.com/Forums/openfoam-solving/165872-different-inlet-mediums-different-times.html#post585688]
 # [http://www.cfd-online.com/Forums/openfoam-solving/89644-foam-error-printstack-3.html#post583755]
 # [http://www.cfd-online.com/Forums/openfoam-solving/165749-problem-porous-media.html#post583493]
+# [http://www.cfd-online.com/Forums/openfoam-programming-development/144474-cpu-time.html#post585902]
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/165981-k-omega-boundary-condition-changed-after-decomposepar.html#post583653]
 #* gotta show proof of what's being done...
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/119090-laplacianfoam.html#post584560]
