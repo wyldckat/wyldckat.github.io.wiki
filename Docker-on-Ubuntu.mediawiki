@@ -59,9 +59,9 @@ No ParaView will be built... although I guess that a headless installation would
 
 From here: http://openfoamwiki.net/index.php/Installation/Linux/OpenFOAM-dev/Ubuntu - we only need to run <tt>apt-get</tt> like this:
 <bash>apt-get update
-apt-get install git-core build-essential binutils-dev flex bison zlib1g-dev \
+apt-get install wget cmake git-core build-essential binutils-dev flex bison zlib1g-dev \
 libreadline-dev libncurses-dev libopenmpi-dev openmpi-bin libboost-system-dev \
 libboost-thread-dev libgmp-dev libmpfr-dev
 </bash>
 
-then the rest is the usual building strategy.
+then the rest is the usual building strategy... well, with the exception that you don't need to download ParaView's source code, nor run <tt>makeParaView</tt>.
