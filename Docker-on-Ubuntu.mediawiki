@@ -12,43 +12,50 @@ This is simply a bunch of cheat sheet notes I've been collecting on using Docker
 = Installation =
 
 As root:
-<bash>wget -qO- https://get.docker.com/ | sh</bash>
+
+  wget -qO- https://get.docker.com/ | sh
 
 For not having to be root:
-<bash>sudo usermod -aG docker ofuser</bash>
+
+  sudo usermod -aG docker ofuser
 
 Log out then log back in.
 
 
 == Testing ==
 
-<bash>docker run hello-world</bash>
+  docker run hello-world
 
 
 = Installing containers =
 
 Install Ubuntu 15.10 as a container:
-<bash>docker run -it ubuntu:15.10 bash</bash>
+
+  docker run -it ubuntu:15.10 bash
 
 Install Ubuntu 14.04.4 as a container:
-<bash>docker run -it ubuntu:14.04.4 bash</bash>
+
+  docker run -it ubuntu:14.04.4 bash
 
 
 == Installing Ubuntu from Deb package ==
 
 This won't work:
-<bash>add-apt-repository http://www.openfoam.org/download/ubuntu</bash>
+
+  add-apt-repository http://www.openfoam.org/download/ubuntu
 
 Must use this:
-<bash>echo "deb http://www.openfoam.org/download/ubuntu $(lsb_release -cs) main" > /etc/apt/sources.list.d/openfoam.list</bash>
+
+  echo "deb http://www.openfoam.org/download/ubuntu $(lsb_release -cs) main" > /etc/apt/sources.list.d/openfoam.list
 
 Then:
-<bash>apt-get update
-apt-get install openfoam30
-</bash>
+
+  apt-get update
+  apt-get install openfoam30
 
 But doing the last one:
-<bash>apt-get install paraviewopenfoam44</bash>
+
+  apt-get install paraviewopenfoam44
 
 won't do you any good, given that there is usually no X in the containers.
 
@@ -58,10 +65,10 @@ won't do you any good, given that there is usually no X in the containers.
 No ParaView will be built... although I guess that a headless installation would be neat :)
 
 From here: http://openfoamwiki.net/index.php/Installation/Linux/OpenFOAM-dev/Ubuntu - we only need to run <tt>apt-get</tt> like this:
-<bash>apt-get update
-apt-get install wget cmake git-core build-essential binutils-dev flex bison zlib1g-dev \
-libreadline-dev libncurses-dev libopenmpi-dev openmpi-bin libboost-system-dev \
-libboost-thread-dev libgmp-dev libmpfr-dev
-</bash>
+
+  apt-get update
+  apt-get install wget cmake git-core build-essential binutils-dev flex bison zlib1g-dev \
+  libreadline-dev libncurses-dev libopenmpi-dev openmpi-bin libboost-system-dev \
+  libboost-thread-dev libgmp-dev libmpfr-dev
 
 then the rest is the usual building strategy... well, with the exception that you don't need to download ParaView's source code, nor run <tt>makeParaView</tt>.
