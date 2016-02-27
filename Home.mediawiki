@@ -51,6 +51,19 @@ TODO...
 * [http://www.cfd-online.com/Forums/openfoam-installation/164312-parafoam-paraview-mesa-11-0-4-a.html#post578329]
 ** CentOS headless pvserver
 
+* swak4Foam for OpenFOAM-dev: [http://www.cfd-online.com/Forums/openfoam-installation/166368-cannot-build-swak4foam-openfoam-dev.html#post586171]
+** This doesn't solve it:
+```
+Quick hack:
+[CODE]find Libraries/ -name "*.[CH]" -type f | xargs sed -i -e "s=DataEntry=Function1=g"
+mv Libraries/swak4FoamParsers/makeSwakDataEntry.C Libraries/swak4FoamParsers/makeSwakFunction1.C
+mv Libraries/swak4FoamParsers/swakDataEntry.C Libraries/swak4FoamParsers/swakFunction1.C
+mv Libraries/swak4FoamParsers/swakDataEntry.H Libraries/swak4FoamParsers/swakFunction1.H
+sed -i -e "s=DataEntry=Function1=g" Libraries/swak4FoamParsers/Make/files
+[/CODE]
+```
+
+
 * swak4Foam 0.3.2 with OpenFOAM 2.4.0: [http://www.cfd-online.com/Forums/openfoam-installation/164985-swak4foam-0-3-2-installation-problem-ubuntu-15-04-openfoam-2-4-0-a.html#post580343]
 * swak4Foam int64 inconsistency problems: [http://www.cfd-online.com/Forums/openfoam-installation/163210-swak4foam-openfoam-3-0-x.html]
 ** Already being solved...
