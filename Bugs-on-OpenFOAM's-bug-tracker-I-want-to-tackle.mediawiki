@@ -3,8 +3,6 @@ The following is a list of interesting bugs I want to try and have a look into t
 
 = Mental Notes =
 
-# collapseEdges needs -dict option for case "straightDuct" and mixerVessel
-
 # [http://www.openfoam.org/mantisbt/view.php?id=1232]
 #* Gotta remember what I thought about yesterday and if it made sense...
 
