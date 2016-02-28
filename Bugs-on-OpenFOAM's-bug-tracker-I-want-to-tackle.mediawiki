@@ -26,7 +26,8 @@ The following is a list of interesting bugs I want to try and have a look into t
     tutorials/multiphase/interFoam/ras/DTCHull
     tutorials/multiphase/interPhaseChangeDyMFoam/propeller
     tutorials/multiphase/potentialFreeSurfaceDyMFoam/oscillatingBox
-
+    
+** File removed: tutorials/incompressible/porousSimpleFoam/straightDuctImplicit/system/collapseDict
 ** Should the suffix be made standard as ".suffix" or "-suffix" or "_suffix" for log files?
 
 
