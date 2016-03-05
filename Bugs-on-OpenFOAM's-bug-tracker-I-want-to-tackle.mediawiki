@@ -3,33 +3,6 @@ The following is a list of interesting bugs I want to try and have a look into t
 
 = Mental Notes =
 
-* Sprucing up the tutorials folder and using collapseDict
-
-    tutorials/combustion/fireFoam/les/oppositeBurningPanels
-    tutorials/heatTransfer/chtMultiRegionFoam/multiRegionHeater
-    tutorials/heatTransfer/chtMultiRegionFoam/snappyMultiRegionHeater
-    tutorials/heatTransfer/chtMultiRegionSimpleFoam/heatExchanger
-    tutorials/heatTransfer/chtMultiRegionSimpleFoam/multiRegionHeaterRadiation
-    tutorials/incompressible/boundaryFoam/boundaryWallFunctionsProfile
-    tutorials/incompressible/porousSimpleFoam/straightDuctImplicit
-    tutorials/lagrangian/reactingParcelFilmFoam/cylinder
-    tutorials/lagrangian/reactingParcelFilmFoam/hotBoxes
-    tutorials/lagrangian/reactingParcelFilmFoam/rivuletPanel
-    tutorials/lagrangian/reactingParcelFilmFoam/splashPanel
-    tutorials/mesh/foamyHexMesh/blob
-    tutorials/mesh/foamyHexMesh/flange
-    tutorials/mesh/foamyHexMesh/mixerVessel
-    tutorials/mesh/foamyHexMesh/simpleShapes
-    tutorials/mesh/refineMesh/refineFieldDirs
-    tutorials/multiphase/interDyMFoam/ras/DTCHull
-    tutorials/multiphase/interFoam/les/nozzleFlow2D
-    tutorials/multiphase/interFoam/ras/DTCHull
-    tutorials/multiphase/interPhaseChangeDyMFoam/propeller
-    tutorials/multiphase/potentialFreeSurfaceDyMFoam/oscillatingBox
-    
-** File removed: tutorials/incompressible/porousSimpleFoam/straightDuctImplicit/system/collapseDict
-
-
 * [http://www.openfoam.org/mantisbt/view.php?id=1232]
 ** Gotta remember what I thought about yesterday and if it made sense...
 
