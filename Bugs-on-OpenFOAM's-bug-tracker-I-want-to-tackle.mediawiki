@@ -28,7 +28,6 @@ The following is a list of interesting bugs I want to try and have a look into t
     tutorials/multiphase/potentialFreeSurfaceDyMFoam/oscillatingBox
     
 ** File removed: tutorials/incompressible/porousSimpleFoam/straightDuctImplicit/system/collapseDict
-** Should the suffix be made standard as ".suffix" or "-suffix" or "_suffix" for log files?
 
 
 * [http://www.openfoam.org/mantisbt/view.php?id=1232]
