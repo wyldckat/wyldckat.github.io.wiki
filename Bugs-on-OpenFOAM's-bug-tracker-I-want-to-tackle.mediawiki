@@ -7,7 +7,6 @@ The following is a list of interesting bugs I want to try and have a look into t
 ** Gotta remember what I thought about yesterday and if it made sense...
 
 
-
 * [http://www.openfoam.org/mantisbt/view.php?id=1227]
 ** The following utilities can be updated as well:
 
@@ -25,7 +24,6 @@ The following is a list of interesting bugs I want to try and have a look into t
 These will take some considerable time to do.
 
 # [http://www.openfoam.org/mantisbt/view.php?id=1936]
-# [http://www.openfoam.org/mantisbt/view.php?id=1931]
 # [http://www.openfoam.org/mantisbt/view.php?id=1885]
 # [http://www.openfoam.org/mantisbt/view.php?id=741]
 #* AMI instabilities?
