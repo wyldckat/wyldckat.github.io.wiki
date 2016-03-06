@@ -42,14 +42,10 @@ These will take some considerable time to do.
 # [http://www.openfoam.org/mantisbt/view.php?id=1431]
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/156277-libsampling-dym-solver-exporting-vtk-patch-problem-update-geometry.html#post567310]
 #* Sampling problem that it's in some versions of OpenFOAM...
-# [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/131185-error-snappyhexmesh-multiple-outside-loops-3.html#post576780]
-#* Unable to reproduce so far. Either going to need a ton of RAM or something isn't right somewhere...
 
 
 = Feature requests =
 
-# [http://www.openfoam.org/mantisbt/view.php?id=1232]
-# [http://www.openfoam.org/mantisbt/view.php?id=1215]
 # [http://www.openfoam.org/mantisbt/view.php?id=347]
 #* Actually, this is just needs some code clean up and making a pull request for the contribution request.
 # [http://www.openfoam.org/mantisbt/view.php?id=1428]
