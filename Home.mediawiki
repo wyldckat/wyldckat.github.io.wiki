@@ -149,6 +149,7 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 #* Related: [http://www.cfd-online.com/Forums/openfoam-post-processing/63124-sampling-lagrangian-data.html#post584620]
 # [http://www.cfd-online.com/Forums/openfoam-solving/71473-some-problems-about-boundary-conditions-openfoam-2.html#post586698]
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/118267-pressuretools-postprocessing-function-objects-2-2-0-a-2.html#post577903]
+# [http://www.cfd-online.com/Forums/paraview/125120-paraview-streamline-length.html#post586903]
 #* [http://www.cfd-online.com/Forums/openfoam-post-processing/164249-areaaverage-pressure-along-streamwise-direction.html#post577820]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/163903-fieldaverage-fails-continue-averaging-fields.html#post576870]
 #* Bug that needs to be isolated and fixed...
