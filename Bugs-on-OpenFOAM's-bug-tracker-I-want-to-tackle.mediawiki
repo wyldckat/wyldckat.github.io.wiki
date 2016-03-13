@@ -3,6 +3,8 @@ The following is a list of interesting bugs I want to try and have a look into t
 
 = Mental Notes =
 
+* alphaContactAngleFvPatchScalarField - conflicting descriptions on Doxygen, since they are all bottled up in a single one...
+
 * [http://www.openfoam.org/mantisbt/view.php?id=1232]
 ** Gotta remember what I thought about yesterday and if it made sense...
 
