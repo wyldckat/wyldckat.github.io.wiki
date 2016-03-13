@@ -3,8 +3,6 @@ The following is a list of interesting bugs I want to try and have a look into t
 
 = Mental Notes =
 
-* Look for "warning: no matching file member found for" in the Doxygen build log, given that it reveals functions that have no declaration beyond friendly.
-
 * [http://www.openfoam.org/mantisbt/view.php?id=1232]
 ** Gotta remember what I thought about yesterday and if it made sense...
 
