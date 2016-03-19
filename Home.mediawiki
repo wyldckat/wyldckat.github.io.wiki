@@ -130,14 +130,18 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 ** I'm curious about this one...
 
 
-===== TO-DO - General questions to answer =====
+===== TO-DO - General questions I intended to answer =====
 
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/166134-read-gravity-data-varying-time.html]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/163251-adding-energy-equation-interfoam.html#post588544]
 # [http://www.cfd-online.com/Forums/openfoam-pre-processing/95340-parallel-computing-decomposepar-2.html#post583220]
 # [http://www.cfd-online.com/Forums/openfoam-solving/111926-questions-dynamictopofvmesh-4.html#post584405]
 # [http://www.cfd-online.com/Forums/openfoam-solving/158865-hronturekfsi3-foam-extend3-1-a-3.html#post585890]
+# [http://www.cfd-online.com/Forums/openfoam-solving/165872-different-inlet-mediums-different-times.html#post590248]
+# [http://www.cfd-online.com/Forums/openfoam-solving/148033-apparent-anomalies-acmi-interface.html#post590070]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/144474-cpu-time.html#post585902]
+# [http://www.cfd-online.com/Forums/openfoam-post-processing/161747-problem-foammeshtofluent-foamdatatofluent.html#post589910]
+# [http://www.cfd-online.com/Forums/openfoam-post-processing/117099-calcfvcgrad-2.html#post589505]
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/101972-wallheatflux-utility-incompressible-case-3.html#post584456]
 # [http://www.cfd-online.com/Forums/openfoam-meshing-other/133730-problem-cyclic-boundaries-openfoam-2-3-mesh-import-icem.html#post582845]
 # [http://www.cfd-online.com/Forums/openfoam-solving/123373-chtmultiregionsimplefoam-2.html#post581797]
