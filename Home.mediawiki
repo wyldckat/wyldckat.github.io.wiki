@@ -43,9 +43,6 @@ TODO...
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/167914-installing-swak4foam-openfoam-v3-0-a.html#post589256]
 
-* [https://openfoamwiki.net/index.php?title=Talk:Installation/Linux/OpenFOAM-dev/Ubuntu&offset=20160204020744&lqt_mustshow=103#ParaView_version_103]
-** Weird bug with ParaView and the version number...
-
 * [http://www.cfd-online.com/Forums/openfoam-installation/164312-parafoam-paraview-mesa-11-0-4-a.html#post578329]
 ** CentOS headless pvserver
 
@@ -60,11 +57,6 @@ mv Libraries/swak4FoamParsers/swakDataEntry.H Libraries/swak4FoamParsers/swakFun
 sed -i -e "s=DataEntry=Function1=g" Libraries/swak4FoamParsers/Make/files
 [/CODE]
 ```
-
-
-* swak4Foam 0.3.2 with OpenFOAM 2.4.0: [http://www.cfd-online.com/Forums/openfoam-installation/164985-swak4foam-0-3-2-installation-problem-ubuntu-15-04-openfoam-2-4-0-a.html#post580343]
-* swak4Foam int64 inconsistency problems: [http://www.cfd-online.com/Forums/openfoam-installation/163210-swak4foam-openfoam-3-0-x.html]
-** Already being solved...
 
 * swak4Foam bugs:
 ** Typo: "If you use aggessive optimization (O3 or so) and experience strange crahes while running with grovvyBC etc set SWAK_COMPILE_LEXER_OPTION to something like -O1"
@@ -110,8 +102,6 @@ The ones below require some considerable time put into them and I'll only be abl
 <code>
 for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=require_relative '"$b"'=" $c; done; done
 </code>
-* [http://www.cfd-online.com/Forums/openfoam-installation/157048-immersed-boundary-ext-3-1-installation-problem.html]
-** Need to re-update the wiki page, as soon as foam-extend 3.2 is officially released...
 
 * Interesting details on Xorg:
 ** https://pleiades.ucsc.edu/hyades/OpenGL_on_Nvidia_K20
@@ -139,9 +129,7 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/117099-calcfvcgrad-2.html#post589505]
 # [http://www.cfd-online.com/Forums/openfoam-meshing-other/133730-problem-cyclic-boundaries-openfoam-2-3-mesh-import-icem.html#post582845]
 # [http://www.cfd-online.com/Forums/openfoam-solving/123373-chtmultiregionsimplefoam-2.html#post581797]
-# [http://www.cfd-online.com/Forums/openfoam-solving/162111-about-moving-immersed-boundary-tutorial-icodymibfoam-movingcylinderinchannelico.html#post581376]
 # [http://www.cfd-online.com/Forums/openfoam-meshing-snappyhexmesh/89669-snappyhexmesh-feature-edge-3.html#post580970]
-# [http://www.cfd-online.com/Forums/openfoam-programming-development/165120-inherit-debug-value-derived-class.html#post580422]
 # [http://www.cfd-online.com/Forums/openfoam/80493-particle-number-concentration-openfoam-2.html#post580387]
 #* Related: [http://www.cfd-online.com/Forums/openfoam-post-processing/63124-sampling-lagrangian-data.html#post584620]
 # [http://www.cfd-online.com/Forums/openfoam-solving/71473-some-problems-about-boundary-conditions-openfoam-2.html#post586698]
