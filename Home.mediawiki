@@ -43,9 +43,6 @@ TODO...
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/167914-installing-swak4foam-openfoam-v3-0-a.html#post589256]
 
-* [http://www.cfd-online.com/Forums/openfoam-post-processing/68061-foamtotecplot360-5.html#post583226]
-** Need to add new branches for of30 and ofdev. There are some weird problems in building of30, mostly on the library side.
-
 * [https://openfoamwiki.net/index.php?title=Talk:Installation/Linux/OpenFOAM-dev/Ubuntu&offset=20160204020744&lqt_mustshow=103#ParaView_version_103]
 ** Weird bug with ParaView and the version number...
 
