@@ -121,7 +121,6 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 # [http://www.cfd-online.com/Forums/openfoam-solving/100325-problems-using-reconstructpar-case-involving-ami-2.html#post591883]
 # [http://www.cfd-online.com/Forums/openfoam/80493-particle-number-concentration-openfoam-2.html#post580387]
 #* Related: [http://www.cfd-online.com/Forums/openfoam-post-processing/63124-sampling-lagrangian-data.html#post584620]
-# [http://www.cfd-online.com/Forums/openfoam-solving/71473-some-problems-about-boundary-conditions-openfoam-2.html#post586698]
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/118267-pressuretools-postprocessing-function-objects-2-2-0-a-2.html#post577903]
 # [http://www.cfd-online.com/Forums/paraview/125120-paraview-streamline-length.html#post586903]
 #* [http://www.cfd-online.com/Forums/openfoam-post-processing/164249-areaaverage-pressure-along-streamwise-direction.html#post577820]
