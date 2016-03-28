@@ -119,7 +119,6 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 ===== TO-DO - General questions I intended to answer =====
 
 # [http://www.cfd-online.com/Forums/openfoam-solving/100325-problems-using-reconstructpar-case-involving-ami-2.html#post591883]
-# [http://www.cfd-online.com/Forums/openfoam-solving/148033-apparent-anomalies-acmi-interface.html#post590070]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/144474-cpu-time.html#post585902]
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/161747-problem-foammeshtofluent-foamdatatofluent.html#post589910]
 # [http://www.cfd-online.com/Forums/openfoam-meshing/141398-extrudemesh-snappyhexmesh-2d-wedge-mesh-2.html#post591603]
