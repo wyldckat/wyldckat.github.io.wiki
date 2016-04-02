@@ -43,6 +43,8 @@ TODO...
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/168893-openfoam-3-0-x-fedora-23-a.html]
 
+* [http://www.cfd-online.com/Forums/openfoam-installation/168262-openfoam-2-4-x-openfoam-3-0-x-opensuse-leap-42-1-a.html#post592591]
+
 * [http://www.cfd-online.com/Forums/openfoam-installation/167914-installing-swak4foam-openfoam-v3-0-a.html#post589256]
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/164312-parafoam-paraview-mesa-11-0-4-a.html#post578329]
@@ -120,9 +122,12 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 
 ===== TO-DO - General questions I intended to answer =====
 
+# [http://www.cfd-online.com/Forums/openfoam-solving/158865-hronturekfsi3-foam-extend3-1-a-4.html#post592791]
 # [http://www.cfd-online.com/Forums/openfoam-meshing/141398-extrudemesh-snappyhexmesh-2d-wedge-mesh-2.html#post592037]
 # [http://www.cfd-online.com/Forums/openfoam-solving/100325-problems-using-reconstructpar-case-involving-ami-2.html#post591883]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/153488-implement-simple-barotropic-relation-derive-density-field-pressure-field.html#post592174]
+# [http://www.cfd-online.com/Forums/openfoam-programming-development/168461-error-compiling-new-drag-model.html#post592492]
+# [http://www.cfd-online.com/Forums/openfoam-meshing/141398-extrudemesh-snappyhexmesh-2d-wedge-mesh-2.html#post592037]
 # [http://www.cfd-online.com/Forums/openfoam/80493-particle-number-concentration-openfoam-2.html#post580387]
 #* Related: [http://www.cfd-online.com/Forums/openfoam-post-processing/63124-sampling-lagrangian-data.html#post584620]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/163903-fieldaverage-fails-continue-averaging-fields.html#post576870]
