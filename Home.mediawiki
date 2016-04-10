@@ -41,11 +41,6 @@ TODO...
 
 ===== TO-DO - Installation related threads =====
 
-* [http://www.cfd-online.com/Forums/openfoam-installation/168893-openfoam-3-0-x-fedora-23-a.html]
-** [https://openfoamwiki.net/index.php/Installation/Linux/OpenFOAM-3.0.x/Fedora#Fedora_23]
-
-* [http://www.cfd-online.com/Forums/openfoam-installation/168262-openfoam-2-4-x-openfoam-3-0-x-opensuse-leap-42-1-a.html#post592591]
-
 * [http://www.cfd-online.com/Forums/openfoam-installation/167914-installing-swak4foam-openfoam-v3-0-a.html#post589256]
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/164312-parafoam-paraview-mesa-11-0-4-a.html#post578329]
