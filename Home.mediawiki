@@ -9,7 +9,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 === Availability to answer questions on the CFD-Online forum ===
 
-'''Don't expect answers from me before the 10th of April 2016.'''
+'''Don't expect answers from me before the 17th of April 2016.'''
 
 
 ==== vtkPOFFReader ====
@@ -123,7 +123,6 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 
 ===== TO-DO - General questions I intended to answer =====
 
-# [http://www.cfd-online.com/Forums/openfoam-programming-development/168461-error-compiling-new-drag-model.html#post592492]
 # [http://www.cfd-online.com/Forums/openfoam-meshing/141398-extrudemesh-snappyhexmesh-2d-wedge-mesh-2.html#post592037]
 # [http://www.cfd-online.com/Forums/openfoam-solving/100325-problems-using-reconstructpar-case-involving-ami-2.html#post591883]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/153488-implement-simple-barotropic-relation-derive-density-field-pressure-field.html#post592174]
