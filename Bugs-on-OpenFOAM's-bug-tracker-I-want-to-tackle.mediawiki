@@ -6,18 +6,6 @@ The following is a list of interesting bugs I want to try and have a look into t
 * [http://www.openfoam.org/mantisbt/view.php?id=1232]
 ** All that's missing is the ability to have a consistent environment?
 
-* orig to org
-<pre>tut
-find . -name *.orig | while read line; do lineB=${line%\.orig}; git mv $line $lineB.org; done
-find . -name "All*" -type f | while read line; do grep "\.orig" $line  && sed -i -e 's=\.orig=\.org=g' $line; done
-</pre>
-** Or:
-<pre>tut
-find . -name *.org -type d | while read line; do lineB=${line%\.org}; git mv $line $lineB.orig; done
-find . -name *.org -type f | while read line; do lineB=${line%\.org}; git mv $line $lineB.orig; done
-find . -name "All*" -type f | while read line; do grep "\.org\( \|$\)" $line  && sed -i -e 's=\.org\( \|$\)=\.orig\1=g' $line; done
-</pre>
-
 
 * [http://www.openfoam.org/mantisbt/view.php?id=1227]
 ** The following utilities can be updated as well:
@@ -63,7 +51,7 @@ These will take some considerable time to do.
 # [http://www.openfoam.org/mantisbt/view.php?id=1428]
 # [http://www.openfoam.org/mantisbt/view.php?id=1377]
 #* Same goes from some other applications that were reported as working to be able to do so, such as redistributeMesh?
-#* Added comment about fix available on OepnFOAM-history. Still need to check if it works.
+#* Added comment about fix available on OpenFOAM-history. Still need to check if it works.
 # [http://www.openfoam.org/mantisbt/view.php?id=1301]
 # [http://www.openfoam.org/mantisbt/view.php?id=1336]
 # [http://www.openfoam.org/mantisbt/view.php?id=1270]
