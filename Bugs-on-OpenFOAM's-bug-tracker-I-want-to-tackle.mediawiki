@@ -52,14 +52,14 @@ These will take some considerable time to do.
 
 = Feature requests =
 
+# [http://www.openfoam.org/mantisbt/view.php?id=1301]
+#* execFlowFunctionObjects to support multiphase stuff...
 # [http://www.openfoam.org/mantisbt/view.php?id=347]
 #* Actually, this is just needs some code clean up and making a pull request for the contribution request.
 # [http://www.openfoam.org/mantisbt/view.php?id=1428]
 # [http://www.openfoam.org/mantisbt/view.php?id=1377]
 #* Same goes from some other applications that were reported as working to be able to do so, such as redistributeMesh?
 #* Added comment about fix available on OpenFOAM-history. Still need to check if it works.
-# [http://www.openfoam.org/mantisbt/view.php?id=1301]
-#* execFlowFunctionObjects to support multiphase stuff...
 # [http://www.openfoam.org/mantisbt/view.php?id=1336]
 # [http://www.openfoam.org/mantisbt/view.php?id=1270]
 #* Related: [http://www.openfoam.org/mantisbt/view.php?id=688]
