@@ -6,7 +6,6 @@ The following is a list of interesting bugs I want to try and have a look into t
 * [http://www.openfoam.org/mantisbt/view.php?id=1232]
 ** All that's missing is the ability to have a consistent environment?
 
-
 * [http://www.openfoam.org/mantisbt/view.php?id=1227]
 ** The following utilities can be updated as well:
 
@@ -18,6 +17,12 @@ The following is a list of interesting bugs I want to try and have a look into t
 * Ensure the user time is working: https://github.com/OpenFOAM/OpenFOAM-dev/commit/54af0e335999df303eae8f71e0854c4287e4f270
 
 * Recent runtime update may help with execFlowFunctionObjects: https://github.com/OpenFOAM/OpenFOAM-dev/commit/1fbf79d231470e0ce82a7262825723bac3e69310
+** Nope... it doesn't...
+
+* Hunting repeated createTimeControls:
+<pre>sol
+find . -name "*.C" -type f | while read line; do cbount=$(grep "createTimeControls" $line | wc -l); [ $cbount -gt 1 ] && echo $line; done
+</pre>
 
 
 = Bugs that need preliminary diagnosis =
