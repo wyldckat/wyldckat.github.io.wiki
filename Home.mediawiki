@@ -9,7 +9,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 === Availability to answer questions on the CFD-Online forum ===
 
-'''Don't expect answers from me before the 30th of April 2016.'''
+'''I'm currently under an overwhelming amount of work, probably at least until August 2016, specially due to [http://www.openfoamworkshop.org OFW11]. Unfortunately, please don't expect answers from me before that :( Although I might still be able to show up in the forums during the weekend for very brief moments... but I'm expecting it will be very rare :('''
 
 
 ==== vtkPOFFReader ====
@@ -116,7 +116,7 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 ** I'm curious about this one...
 
 
-===== TO-DO - General questions I intended to answer =====
+===== TO-DO - General questions I want to answer to but will likely take a long time to get to it =====
 
 # [http://www.cfd-online.com/Forums/openfoam-meshing/141398-extrudemesh-snappyhexmesh-2d-wedge-mesh-2.html#post592037]
 # [http://www.cfd-online.com/Forums/openfoam-solving/100325-problems-using-reconstructpar-case-involving-ami-2.html#post591883]
