@@ -118,6 +118,7 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 
 ===== TO-DO - General questions I want to answer to but will likely take a long time to get to it =====
 
+# [http://www.cfd-online.com/Forums/openfoam-programming-development/168461-error-compiling-new-drag-model.html#post595539]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/169894-compiling-new-solver-wmake-wavedymfoam.html#post596262]
 # [http://www.cfd-online.com/Forums/openfoam-solving/58077-specifying-nonuniform-initial-condition-4.html#post596564]
 # [http://www.cfd-online.com/Forums/openfoam-solving/167670-error-failed-determine-vertex-ring-while-using-dynamictopofvmesh.html#post596914]
