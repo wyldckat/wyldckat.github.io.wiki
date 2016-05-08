@@ -118,13 +118,13 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 
 ===== TO-DO - General questions I want to answer to but will likely take a long time to get to it =====
 
+# [http://www.cfd-online.com/Forums/openfoam/167066-error-while-running-ibm-solver.html#post597629]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/168461-error-compiling-new-drag-model.html#post595539]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/169894-compiling-new-solver-wmake-wavedymfoam.html#post596262]
 # [http://www.cfd-online.com/Forums/openfoam-solving/58077-specifying-nonuniform-initial-condition-4.html#post596564]
 # [http://www.cfd-online.com/Forums/openfoam-solving/167670-error-failed-determine-vertex-ring-while-using-dynamictopofvmesh.html#post596914]
 # [http://www.cfd-online.com/Forums/openfoam-news-announcements-other/106881-solid-mechanics-solvers-added-openfoam-extend-2.html#post597482]
 # [http://www.cfd-online.com/Forums/openfoam-solving/100325-problems-using-reconstructpar-case-involving-ami-2.html#post591883]
-# [http://www.cfd-online.com/Forums/openfoam-programming-development/153488-implement-simple-barotropic-relation-derive-density-field-pressure-field.html#post592174]
 # [http://www.cfd-online.com/Forums/openfoam-post-processing/169193-how-read-fields-previous-time-steps-swak4foam.html#post595775]
 # [http://www.cfd-online.com/Forums/openfoam/80493-particle-number-concentration-openfoam-2.html#post580387]
 #* Related: [http://www.cfd-online.com/Forums/openfoam-post-processing/63124-sampling-lagrangian-data.html#post584620]
