@@ -16,6 +16,9 @@ The following is a list of interesting bugs I want to try and have a look into t
 
 * Ensure the user time is working: https://github.com/OpenFOAM/OpenFOAM-dev/commit/54af0e335999df303eae8f71e0854c4287e4f270
 
+* When foamToVTK was revamped to using a library, there was a problem with the main "foamToVTK.C.dep" not being updated/removed, because it was relying on local files that no longer existed.
+** Short term solution relies on using "make" to check if there are missing files.
+
 
 = Bugs that need preliminary diagnosis =
 
