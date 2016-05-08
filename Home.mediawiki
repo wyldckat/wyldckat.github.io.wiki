@@ -149,6 +149,7 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 #* Want to take a look into it...
 # [http://www.cfd-online.com/Forums/openfoam-solving/151528-questions-dynamictopofvmesh-no-mesh-update.html#post541343]
 # [https://github.com/wyldckat/solidMechanics/issues/1]
+#* http://www.cfd-online.com/Forums/openfoam-news-announcements-other/106881-solid-mechanics-solvers-added-openfoam-extend-2.html#post598378
 # [http://www.cfd-online.com/Forums/openfoam-solving/94305-move-wall-refine-mesh-fluid-interface.html#post522508]
 #* ACMI with dynamic mesh refinement and with dynamic motion...
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/143825-how-exploit-sgs-kinetic-energy-smagorinsky-model-les.html#post523857]
