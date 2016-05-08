@@ -19,7 +19,7 @@ The following is a list of interesting bugs I want to try and have a look into t
 * When foamToVTK was revamped to using a library, there was a problem with the main "foamToVTK.C.dep" not being updated/removed, because it was relying on local files that no longer existed.
 ** Short term solution relies on using "make" to check if there are missing files.
 ** The problem seems to be that the date of the "Make/{files,options}" is not being contemplated in the building process... oh, it's because the dep files are handled separately in Make's timeline.
-** The problem is that this is actually a feature of the building process.
+** The problem is that this is actually a feature of the wmake building process. Since the C file doesn't change, then it expects that it shouldn't rely on the changes made to "Make/*". But this was actually the old convention.
 
 
 = Bugs that need preliminary diagnosis =
