@@ -122,7 +122,9 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 
 # [http://www.cfd-online.com/Forums/openfoam/167066-error-while-running-ibm-solver.html#post597629]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/168461-error-compiling-new-drag-model.html#post595539]
-# [http://www.cfd-online.com/Forums/openfoam-programming-development/169894-compiling-new-solver-wmake-wavedymfoam.html#post596262]
+# [http://www.cfd-online.com/Forums/openfoam-solving/165872-different-inlet-mediums-different-times.html#post598971]
+# [http://www.cfd-online.com/Forums/openfoam-solving/98889-how-use-tablefile-bc.html#post599158]
+# [http://www.cfd-online.com/Forums/openfoam-solving/158865-hronturekfsi3-foam-extend3-1-a-5.html#post599179]
 # [http://www.cfd-online.com/Forums/openfoam-solving/58077-specifying-nonuniform-initial-condition-4.html#post596564]
 # [http://www.cfd-online.com/Forums/openfoam-solving/167670-error-failed-determine-vertex-ring-while-using-dynamictopofvmesh.html#post596914]
 # [http://www.cfd-online.com/Forums/openfoam-news-announcements-other/106881-solid-mechanics-solvers-added-openfoam-extend-2.html#post597482]
