@@ -11,6 +11,7 @@ The following is a list of interesting bugs I want to try and have a look into t
 
     ./stressField/stressComponents/stressComponents.C - needs compressible option
     ./turbulence/createTurbulenceFields/createTurbulenceFields.C - needs compressible option
+    Might make more sense to create function objects instead...
 
 * Commit 7ac96f1f979f8e158300f54b6561e792ef4033df in 2.3.x might have fixed one of the sampling problems...
 
@@ -20,6 +21,9 @@ The following is a list of interesting bugs I want to try and have a look into t
 ** Short term solution relies on using "make" to check if there are missing files.
 ** The problem seems to be that the date of the "Make/{files,options}" is not being contemplated in the building process... oh, it's because the dep files are handled separately in Make's timeline.
 ** The problem is that this is actually a feature of the wmake building process. Since the C file doesn't change, then it expects that it shouldn't rely on the changes made to "Make/*". But this was actually the old convention.
+
+* In `src/renumber/Allwmake`, it's always building with the system's Boost version, regardless of its existence or not. We need a better control on this
+** Spotted in issue https://develop.openfoam.com/Development/OpenFOAM-plus/issues/119
 
 
 = Bugs that need preliminary diagnosis =
