@@ -25,6 +25,9 @@ The following is a list of interesting bugs I want to try and have a look into t
 * In `src/renumber/Allwmake`, it's always building with the system's Boost version, regardless of its existence or not. We need a better control on this
 ** Spotted in issue https://develop.openfoam.com/Development/OpenFOAM-plus/issues/119
 
+* `src/postProcessing/functionObjects/utilities/writeRegisteredObject` needs option for only writing AUTO_WRITE objects or NO_WRITE objects or any objects
+** Reason: https://github.com/OpenFOAM/OpenFOAM-dev/commit/758dfc2c1fc84bc7b73df5805530aa678829ab4c
+
 
 = Bugs that need preliminary diagnosis =
 
