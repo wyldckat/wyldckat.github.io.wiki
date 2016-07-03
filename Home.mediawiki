@@ -26,6 +26,8 @@ By the way, if you want to know some of the neat tricks I write about on the for
 * Please feel free to check these links and to answer to them yourself!
 
 Ongoing:
+# https://openfoamwiki.net/index.php/Installation/Linux/OpenFOAM-4.0/Ubuntu#Ubuntu_12.04
+#* Need additional linking to Boost libraries for the foamy executables...
 # [https://openfoamwiki.net/index.php?title=Special%3ALinkSearch&target=http%3A%2F%2Fwww.openfoam.org%2F&namespace=]
 #* Need to repair a ton of links...
 # Objective for... uhm... sometime in 2016 - Finish wrapping up the pending topics here: [http://www.cfd-online.com/Forums/openfoam-installation/102534-discussion-restructuring-installation-page-openfoamwiki-net.html]
