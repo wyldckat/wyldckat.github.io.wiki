@@ -25,7 +25,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 '''Notes''':
 * Please feel free to check these links and to answer to them yourself!
 
-Ongoing:
+Pending:
 # https://openfoamwiki.net/index.php/Installation/Linux/OpenFOAM-4.0/Ubuntu#Ubuntu_12.04
 #* Need additional linking to Boost libraries for the foamy executables...
 # [https://openfoamwiki.net/index.php?title=Special%3ALinkSearch&target=http%3A%2F%2Fwww.openfoam.org%2F&namespace=]
@@ -41,6 +41,12 @@ TODO...
 </pre>
 # Notes for ParaView:
 #* http://www.cfd-online.com/Forums/openfoam-installation/136504-paraview-not-found-when-installing-openfoam-ubuntu-14-04-a.html#post495256
+
+
+Bugs to be fixed on repositories I have:
+* [https://github.com/wyldckat/solidMechanics/issues/1]
+* [https://github.com/wyldckat/FluidStructureInteraction/issues/1]
+* [https://github.com/wyldckat/evapVOFHardt/pull/1]
 
 
 ===== TO-DO - Installation related threads =====
@@ -154,7 +160,6 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 # [http://www.cfd-online.com/Forums/openfoam/146796-dice-openfoam-gui-project.html#post543082]
 #* Want to take a look into it...
 # [http://www.cfd-online.com/Forums/openfoam-solving/151528-questions-dynamictopofvmesh-no-mesh-update.html#post541343]
-# [https://github.com/wyldckat/solidMechanics/issues/1]
 #* http://www.cfd-online.com/Forums/openfoam-news-announcements-other/106881-solid-mechanics-solvers-added-openfoam-extend-2.html#post598378
 # [http://www.cfd-online.com/Forums/openfoam-solving/94305-move-wall-refine-mesh-fluid-interface.html#post522508]
 #* ACMI with dynamic mesh refinement and with dynamic motion...
