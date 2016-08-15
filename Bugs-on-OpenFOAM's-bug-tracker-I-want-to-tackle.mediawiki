@@ -23,16 +23,6 @@ The following is a list of interesting bugs I want to try and have a look into t
 * http://bugs.openfoam.org/view.php?id=2082
 ** Pointed out at OFW11 by the submitter.
 
-* Still need to check this:
-```
-CMake Warning at /home/ofuser/OpenFOAM/ThirdParty-dev/platforms/linux64Gcc/ParaView-5.0.0/lib/cmake/paraview-5.0/ParaViewPlugins.cmake:988 (message):
-  GUI resource files in plugins are no longer supported.  The same
-  functionality can be obtained using Hints in the Server Manager xml files.
-  See the Major API Changes document for details.
-Call Stack (most recent call first):
-  CMakeLists.txt:54 (ADD_PARAVIEW_PLUGIN)
-```
-
 
 
 = Bugs that need preliminary diagnosis =
