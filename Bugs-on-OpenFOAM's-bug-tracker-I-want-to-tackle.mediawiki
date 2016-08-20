@@ -19,6 +19,10 @@ The following is a list of interesting bugs I want to try and have a look into t
 * http://bugs.openfoam.org/view.php?id=2082
 ** Pointed out at OFW11 by the submitter.
 
+* http://www.cfd-online.com/Forums/openfoam-bugs/174933-particle-tracking-error.html
+** Bug report and details on how to fix certain problems with particle tracking in OpenFOAM.
+** May be related to http://bugs.openfoam.org/view.php?id=2199
+
 
 
 = Bugs that need preliminary diagnosis =
