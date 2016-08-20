@@ -10,10 +10,6 @@ The following is a list of interesting bugs I want to try and have a look into t
 
 * Ensure the user time is working: https://github.com/OpenFOAM/OpenFOAM-dev/commit/54af0e335999df303eae8f71e0854c4287e4f270
 
-* `src/postProcessing/functionObjects/utilities/writeRegisteredObject` needs option for only writing AUTO_WRITE objects or NO_WRITE objects or any objects
-** Reason: https://github.com/OpenFOAM/OpenFOAM-dev/commit/758dfc2c1fc84bc7b73df5805530aa678829ab4c
-** Report: http://bugs.openfoam.org/view.php?id=2090
-
 * http://bugs.openfoam.org/view.php?id=2099
 ** Render issue in ParaView and foamToVTK. Similar to #1633.
 
