@@ -39,6 +39,9 @@ TODO...
 </pre>
 # Notes for ParaView:
 #* http://www.cfd-online.com/Forums/openfoam-installation/136504-paraview-not-found-when-installing-openfoam-ubuntu-14-04-a.html#post495256
+# Getting started on the wiki:
+#* https://openfoamwiki.net/index.php/Help:Editing
+#* https://openfoamwiki.net/index.php/Main_Policy
 
 
 Bugs to be fixed on repositories I have:
@@ -48,6 +51,9 @@ Bugs to be fixed on repositories I have:
 
 
 ===== TO-DO - Installation related threads =====
+
+* [https://openfoamwiki.net/index.php/Installation/swak4Foam/Downloading]
+** Need to revise and update
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/167914-installing-swak4foam-openfoam-v3-0-a.html#post589256]
 
