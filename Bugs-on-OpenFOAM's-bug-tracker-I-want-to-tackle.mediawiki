@@ -54,8 +54,6 @@ These will take some considerable time to do.
 
 = Feature requests =
 
-# [http://www.openfoam.org/mantisbt/view.php?id=1301]
-#* execFlowFunctionObjects to support multiphase stuff...
 # [http://www.openfoam.org/mantisbt/view.php?id=347]
 #* Actually, this is just needs some code clean up and making a pull request for the contribution request.
 # [http://www.openfoam.org/mantisbt/view.php?id=1428]
@@ -75,7 +73,6 @@ These will take some considerable time to do.
 # [http://www.openfoam.org/mantisbt/view.php?id=1416] - issue needs to be split in two:
 #* function objects that use the "foamCalcFunctions".
 #* Documentation needs updating
-# [http://www.openfoam.org/mantisbt/view.php?id=905]
 # [http://www.openfoam.org/mantisbt/view.php?id=1639]
 # [http://www.openfoam.org/mantisbt/view.php?id=1569]
 #* Needs a reaaaally simple test case.
@@ -85,10 +82,8 @@ These will take some considerable time to do.
 #* File driver?!
 # [http://www.openfoam.org/mantisbt/view.php?id=1677]
 #* Related to [http://www.openfoam.org/mantisbt/view.php?id=1567]
-# [https://github.com/Unsupported-Contrib-OpenFOAM/Unsupported-Contrib-OpenFOAM-2.3.x/pull/3]
-#* Will require validating...
-#* [http://www.openfoam.org/mantisbt/view.php?id=1530]
-```
+# [http://www.openfoam.org/mantisbt/view.php?id=1530]
+    ```
     OK, I did a bit of looking into this and here's what I've seen so far:
 
     1- The tutorial "multiphase/interDyMFoam/ras/floatingObject" can be used for testing this, since it has the field "pointDisplacement", which is critical for the proper operation of the simulation.
@@ -102,10 +97,10 @@ These will take some considerable time to do.
           redistributePar
 
     2- There are a lot of mappings that need to be done in several places!!!
-```
+    ```
 # [http://www.cfd-online.com/Forums/openfoam-installation/162866-openfoam-using-environment-modules-hpc.html#post574413]
 #* modules load/unload support?
 # checkMesh should have AMI checking...
 # yPlus with stress based calculation
 # [http://www.openfoam.org/mantisbt/view.php?id=1944]
-#* Need to do the checks from http://www.openfoam.org/mantisbt/view.php?id=1944#c5755
+#* Need to do the checks from [http://www.openfoam.org/mantisbt/view.php?id=1944#c5755]
