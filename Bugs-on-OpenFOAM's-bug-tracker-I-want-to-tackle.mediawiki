@@ -60,19 +60,12 @@ These will take some considerable time to do.
 # [http://www.openfoam.org/mantisbt/view.php?id=1377]
 #* Same goes from some other applications that were reported as working to be able to do so, such as redistributeMesh?
 #* Added comment about fix available on OpenFOAM-history. Still need to check if it works.
-# [http://www.openfoam.org/mantisbt/view.php?id=1336]
 # [http://www.openfoam.org/mantisbt/view.php?id=1270]
 #* Related: [http://www.openfoam.org/mantisbt/view.php?id=688]
-# [http://www.openfoam.org/mantisbt/view.php?id=1145]
 # [http://www.openfoam.org/mantisbt/view.php?id=793]
 #* Adapt to PV4 the readers so that they can support OSMesa
 # [http://www.openfoam.org/mantisbt/view.php?id=777]
 #* Use "sampledSets" as a basis for creating a class that writes tabular data
-# [http://www.openfoam.org/mantisbt/view.php?id=1205]
-#* fix foamyHexMeshBackgroundMesh
-# [http://www.openfoam.org/mantisbt/view.php?id=1416] - issue needs to be split in two:
-#* function objects that use the "foamCalcFunctions".
-#* Documentation needs updating
 # [http://www.openfoam.org/mantisbt/view.php?id=1639]
 # [http://www.openfoam.org/mantisbt/view.php?id=1569]
 #* Needs a reaaaally simple test case.
