@@ -14,7 +14,8 @@ The following is a list of interesting bugs I want to try and have a look into t
 ** Render issue in ParaView and foamToVTK. Similar to #1633.
 
 * http://www.cfd-online.com/Forums/openfoam-installation/173202-problems-scotch.html#post605560
-** SCOTCH_ROOT: needs either simplification or at least documentation. lib64 might also be an issue in some systems...
+** SCOTCH_ROOT: needs either simplification or at least documentation.
+** lib64 might also be an issue in some systems... although I can't find any references to this being a default anywhere...
 
 * http://bugs.openfoam.org/view.php?id=2082
 ** Pointed out at OFW11 by the submitter.
