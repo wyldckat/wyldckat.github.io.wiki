@@ -16,10 +16,62 @@ The following links have the details I used on Ubuntu 16.04:
 
 = Cheat sheet list of commands used =
 
+Base set-up:
+
+    mkdir -p /home/VMMachines/Raspberry/Raspbian_Jessie/mnt
+    cd /home/VMMachines/Raspberry/Raspbian_Jessie/
+    unzip ~/Downloads/Linux\ ISOs/Raspbian/2016-05-27-raspbian-jessie.zip
+    fdisk -lu 2016-05-27-raspbian-jessie.img
+
+    dd if=/dev/zero bs=10M count=1024 >> 2016-05-27-raspbian-jessie.img
+    sudo losetup -f -P --show 2016-05-27-raspbian-jessie.img
+
+    sudo parted /dev/loop0
+      print
+      rm 2
+      mkpart primary ext4 71,3 -1  #not 100% certain here of the order
+      print
+
+    sudo e2fsck -f /dev/loop0p2
+    sudo resize2fs /dev/loop0p2
+    sudo losetup -d /dev/loop0
+
+
+Mounting image and getting ready before jail-rooting it:
+
+    sudo losetup -f -P --show 2016-05-27-raspbian-jessie.img
+    sudo mount /dev/loop0p2 -o rw $PWD/mnt
+
+    cd mnt
+    sudo cp /usr/bin/qemu-arm-static usr/bin/
 
     cp /etc/network/interfaces etc/network/interfaces
     cp /etc/resolv.conf etc/resolv.conf
     sed -i -e 's=^=#=' etc/ld.so.preload
+
+
+Starting jail_root:
+
+    sudo mount --bind /dev dev/
+    sudo mount --bind /sys sys/
+    sudo mount --bind /proc proc/
+    sudo mount --bind /dev/pts dev/pts
+
+    sudo chroot . bin/bash
+
+
+Wrapping up jail-root:
+
+    exit
+
+    sudo umount dev
+    sudo umount sys
+    sudo umount proc
+    sudo umount dev/pts
+
+    cd ..
+    sudo umount mnt
+    sudo losetup -d /dev/loop0
 
 
 = Performance =
