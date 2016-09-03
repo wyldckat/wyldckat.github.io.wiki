@@ -9,5 +9,14 @@ The following links have the details I used on Ubuntu 16.04:
 
 * Downloaded the image "Full desktop image based on Debian Jessie, Version: May 2016" from here: https://www.raspberrypi.org/downloads/raspbian/
 * Instructions on how to use QEmu: https://wiki.debian.org/RaspberryPi/qemu-user-static
+** I didn't notice an important detail that is given here: https://www.raspberrypi.org/forums/viewtopic.php?p=298537
 * Reference notes on what to keep a look out for: http://sentryytech.blogspot.pt/2013/02/faster-compiling-on-emulated-raspberry.html
 * Speed references, to ensure that I can get top performance: http://raspberrypi.stackexchange.com/questions/333/how-does-speed-of-qemu-emulation-compare-to-a-real-raspberry-pi-board
+
+
+= Cheat sheet list of commands used =
+
+
+    cp /etc/network/interfaces etc/network/interfaces
+    cp /etc/resolv.conf etc/resolv.conf
+    sed -i -e 's=^=#=' etc/ld.so.preload
