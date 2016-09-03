@@ -1,6 +1,6 @@
 = Description =
 
-This page is where I've written down a few reference notes on the steps I took to sort out the fixes needed for the bug report [http://bugs.openfoam.org/view.php?id=2051 #2051] at the OpenFOAM bug tracker.
+I've written down a few reference notes on the steps I took to sort out the fixes needed for the bug report [http://bugs.openfoam.org/view.php?id=2051 #2051] at the OpenFOAM bug tracker.
 
 
 = References =
