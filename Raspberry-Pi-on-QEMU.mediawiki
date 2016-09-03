@@ -20,3 +20,14 @@ The following links have the details I used on Ubuntu 16.04:
     cp /etc/network/interfaces etc/network/interfaces
     cp /etc/resolv.conf etc/resolv.conf
     sed -i -e 's=^=#=' etc/ld.so.preload
+
+
+= Performance =
+
+Using this command ([http://www.commandlinefu.com/commands/view/229/quick-integer-cpu-benchmark source]):
+
+    time (echo '2^2^20' | bc > /dev/null)
+
+It takes 3.5s in my AMD A10-7850k, while within the emulated chroot, it takes 20s. Which means that a build of OpenFOAM that takes 88 minutes on the real machine, using 4 pseudo-cores, will take roughly 8 hours to build within the emulated chroot.
+
+In comparison with the stats given [https://www.raspberrypi.org/forums/viewtopic.php?t=25418 here], the jail-root emulation takes 0m6.187s, versus 0m5.310s given on that page... which means that the emulation on this machine is a bit slower than desirable... but at least I don't need to buy the hardware to do the tests.
