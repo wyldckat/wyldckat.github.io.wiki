@@ -64,10 +64,10 @@ Wrapping up jail-root:
 
     exit
 
+    sudo umount dev/pts
     sudo umount dev
     sudo umount sys
     sudo umount proc
-    sudo umount dev/pts
 
     cd ..
     sudo umount mnt
