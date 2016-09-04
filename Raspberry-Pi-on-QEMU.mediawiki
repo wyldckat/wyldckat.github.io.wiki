@@ -89,3 +89,5 @@ Took the following time to build OpenFOAM:
     real	1193m6.982s
     user	4035m14.252s
     sys	15m57.900s
+
+Sooo... instead of 8 hours, it took 20 hours with the emulated system.
