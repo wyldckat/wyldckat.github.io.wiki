@@ -83,3 +83,9 @@ Using this command ([http://www.commandlinefu.com/commands/view/229/quick-intege
 It takes 3.5s in my AMD A10-7850k, while within the emulated chroot, it takes 20s. Which means that a build of OpenFOAM that takes 88 minutes on the real machine, using 4 pseudo-cores, will take roughly 8 hours to build within the emulated chroot.
 
 In comparison with the stats given [https://www.raspberrypi.org/forums/viewtopic.php?t=25418 here], the jail-root emulation takes 0m6.187s, versus 0m5.310s given on that page... which means that the emulation on this machine is a bit slower than desirable... but at least I don't need to buy the hardware to do the tests.
+
+Took the following time to build OpenFOAM:
+
+    real	1193m6.982s
+    user	4035m14.252s
+    sys	15m57.900s
