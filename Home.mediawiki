@@ -51,7 +51,7 @@ Bugs to be fixed on repositories I have:
 ===== TO-DO - Installation related threads =====
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/177207-swak4foam-installation-error-2-2-0-ubuntu-12-04-lts.html]
-* []
+* [http://www.cfd-online.com/Forums/openfoam-installation/72543-openfoam-1-6-x-64-bit-machine.html#post615433]
 
 * [https://openfoamwiki.net/index.php/Installation/swak4Foam/Downloading]
 ** Need to revise and update
