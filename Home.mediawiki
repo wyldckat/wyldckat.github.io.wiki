@@ -135,6 +135,7 @@ for a in *.rb; do for c in *.rb; do b=${a%.rb}; sed -i -e "s=require '"$b"'=requ
 
 ===== TO-DO - General questions I want to answer to but will likely take a long time to get to it =====
 
+# [http://www.cfd-online.com/Forums/openfoam-solving/157077-porousinterfoam-permeable-wall-bc-should-used-2.html#post618081]
 # [http://www.cfd-online.com/Forums/openfoam/167066-error-while-running-ibm-solver.html#post597629]
 # [http://www.cfd-online.com/Forums/openfoam-programming-development/168461-error-compiling-new-drag-model.html#post595539]
 # [http://www.cfd-online.com/Forums/openfoam-solving/165872-different-inlet-mediums-different-times.html#post598971]
