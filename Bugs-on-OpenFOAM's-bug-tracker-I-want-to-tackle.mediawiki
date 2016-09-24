@@ -57,7 +57,6 @@ These will take some considerable time to do.
 # [http://www.openfoam.org/mantisbt/view.php?id=1428]
 # [http://www.openfoam.org/mantisbt/view.php?id=1377]
 #* Same goes from some other applications that were reported as working to be able to do so, such as redistributeMesh?
-#* Added comment about fix available on OpenFOAM-history. Still need to check if it works.
 # [http://www.openfoam.org/mantisbt/view.php?id=1270]
 #* Related: [http://www.openfoam.org/mantisbt/view.php?id=688]
 # [http://www.openfoam.org/mantisbt/view.php?id=793]
