@@ -55,6 +55,7 @@ Bugs to be fixed on repositories I have:
 * [http://www.cfd-online.com/Forums/openfoam-installation/72543-openfoam-1-6-x-64-bit-machine.html#post615433]
 * [https://openfoamwiki.net/index.php/Installation/Linux/OpenFOAM-4.0/CentOS_SL_RHEL] - missing 7.x
 ** Details at [http://www.cfd-online.com/Forums/openfoam-installation/148409-installation-without-root-access.html#post613420]
+* [http://www.cfd-online.com/Forums/openfoam-installation/171478-foam-extend-3-1-rpmbuild-error.html]
 
 * [https://openfoamwiki.net/index.php/Installation/swak4Foam/Downloading]
 ** Need to revise and update
