@@ -23,6 +23,14 @@ The following is a list of interesting bugs I want to try and have a look into t
 ** And with this: http://www.cfd-online.com/Forums/openfoam/126792-error-during-reconstructing-lagarangian-fields.html
 
 
+== Code snippets ==
+
+```
+BUGNUM=2285
+foam
+mkdir ~/Desktop/mantis/bug$BUGNUM
+tar -czf ~/Desktop/mantis/bug$BUGNUM/patch_name_v1.tar.gz $(git diff --name-only master)
+```
 
 = Bugs that need preliminary diagnosis =
 
