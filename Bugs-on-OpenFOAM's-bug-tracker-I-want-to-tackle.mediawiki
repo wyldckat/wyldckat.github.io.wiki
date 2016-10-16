@@ -6,6 +6,11 @@ The following is a list of interesting bugs I want to try and have a look into t
 * [http://bugs.openfoam.org/view.php?id=2219]
 ** Top priority
 
+```
+app
+find . -name "options" | xargs grep scotch
+```
+
 
 * [http://www.openfoam.org/mantisbt/view.php?id=1232]
 ** All that's missing is the ability to have a consistent environment!?
