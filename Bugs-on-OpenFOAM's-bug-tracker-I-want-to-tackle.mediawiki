@@ -6,10 +6,30 @@ The following is a list of interesting bugs I want to try and have a look into t
 * [http://bugs.openfoam.org/view.php?id=2219]
 ** Top priority
 
+* Missed scotch+ptscotch:
 ```
 app
 find . -name "options" | xargs grep scotch
 ```
+
+* How to have an invert regex: PCRE could have a prefix for that
+
+* There is a parallelization bug in lagrangian:
+** Going to need to create a test case with exclusive kinematic or kinematicCollision lagrangian model, for assessing when a particle gets stuck in-between processors.
+** In the method `Foam::Cloud<ParticleType>::move`, change this:
+```
+    // If we are running in parallel and the particle is on a
+    // boundary face
+    if (Pstream::parRun() && p.face() >= pMesh().nInternalFaces())
+```
+to this:
+```
+    // If we are running in parallel and the particle is on a
+    // boundary face
+    if (Pstream::parRun() && td.switchProcessor && p.face() >= pMesh().nInternalFaces())
+```
+
+* Issue #1396 "blockMesh limitations regarding dual/multiple oriented curved edges" has been fixed! Need to test it!
 
 
 * [http://www.openfoam.org/mantisbt/view.php?id=1232]
