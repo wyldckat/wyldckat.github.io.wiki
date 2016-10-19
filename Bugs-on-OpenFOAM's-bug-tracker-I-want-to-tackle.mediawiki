@@ -12,6 +12,8 @@ app
 find . -name "options" | xargs grep scotch
 ```
 
+* [https://gitlab.kitware.com/vtk/vtk/issues/16873]
+
 * How to have an invert regex: PCRE could have a prefix for that
 
 * There is a parallelization bug in lagrangian:
