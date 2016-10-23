@@ -12,6 +12,10 @@ app
 find . -name "options" | xargs grep scotch
 ```
 
+* "createGraphs" in `heatTransfer/buoyantSimpleFoam/buoyantCavity/validation` has the wrong message at the end, for the Alltest or main Allrun to properly detect it.
+** Same for "patchifyObstacles" in `lagrangian/reactingParcelFilmFoam/hotBoxes`
+
+
 * [https://gitlab.kitware.com/vtk/vtk/issues/16873]
 
 * How to have an invert regex: PCRE could have a prefix for that
