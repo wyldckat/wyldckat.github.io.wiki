@@ -9,7 +9,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 === Availability to answer questions on the CFD-Online forum ===
 
-'''I'm currently under an overwhelming amount of work, probably at least until August 2016, specially due to [http://www.openfoamworkshop.org OFW11]. Unfortunately, please don't expect answers from me before that :( Although I might still be able to show up in the forums during the weekend for very brief moments... but I'm expecting it will be very rare :('''
+'''I'm currently (October 2016) under an overwhelming amount of work. I currently have over 60 unanswered private messages on the forum. Unfortunately, I don't have a timeline at the moment of when you can expect answers from me.'''
 
 
 ==== vtkPOFFReader ====
