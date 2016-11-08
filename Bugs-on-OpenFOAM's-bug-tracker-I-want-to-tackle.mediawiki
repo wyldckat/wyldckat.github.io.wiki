@@ -18,6 +18,8 @@ find . -name "options" | xargs grep scotch
 * [http://bugs.openfoam.org/view.php?id=2310]
 ** check Mark's description: https://develop.openfoam.com/Development/OpenFOAM-plus/issues/280
 
+* [http://bugs.openfoam.org/view.php?id=2311]
+** Register some of these issues on the FAQ.
 
 * [https://gitlab.kitware.com/vtk/vtk/issues/16873]
 
