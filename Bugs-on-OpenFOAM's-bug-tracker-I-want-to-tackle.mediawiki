@@ -31,6 +31,7 @@ find . -name "options" | xargs grep scotch
 
 * https://en.wikibooks.org/wiki/Linux_Applications_Debugging_Techniques/Heap_corruption#AddressSanitizer
 ** Built-in checks for invalid memory accesses...
+** Example where this might be applicable: http://www.cfd-online.com/Forums/openfoam-programming-development/179545-custom-viscosity-model-2.html#post625159
 
 
 * [http://www.openfoam.org/mantisbt/view.php?id=1232]
