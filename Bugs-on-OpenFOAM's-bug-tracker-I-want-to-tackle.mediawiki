@@ -9,6 +9,8 @@ The following is a list of interesting bugs I want to try and have a look into t
 
 * Issue #1396 "blockMesh limitations regarding dual/multiple oriented curved edges" has been fixed! Need to test it!
 
+* Have gotten permission to contribute from blueCFD-AIR to this: [http://bugs.openfoam.org/view.php?id=2322]
+
 * [http://bugs.openfoam.org/view.php?id=2219]
 ** ParaView 5.2.0 is needed for double-checking support for polyhedral cells...
 
