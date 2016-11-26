@@ -135,3 +135,6 @@ These will take some considerable time to do.
 # yPlus with stress based calculation
 # [http://www.openfoam.org/mantisbt/view.php?id=1944]
 #* Need to do the checks from [http://www.openfoam.org/mantisbt/view.php?id=1944#c5755]
+# Related to [http://bugs.openfoam.org/view.php?id=2353]:
+
+    From the perspective of generalization, we should extend the current 'fieldMinMax' and 'fieldAverage' (and other field* function objects) to also support per-patch calculations and therefore drop the current min/max/avg feature from the yPlus function object. This would also allow for a bit more refined control on when this should be shown on standard output.
