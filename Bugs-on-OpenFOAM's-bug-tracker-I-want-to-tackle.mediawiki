@@ -11,6 +11,8 @@ The following is a list of interesting bugs I want to try and have a look into t
 
 * Have gotten permission to contribute from blueCFD-AIR to this: [http://bugs.openfoam.org/view.php?id=2322]
 
+* Consolidate VTK features into a single library, as discussed in: [http://bugs.openfoam.org/view.php?id=2213]
+
 * [http://bugs.openfoam.org/view.php?id=2219]
 ** ParaView 5.2.0 is needed for double-checking support for polyhedral cells...
 
@@ -54,6 +56,7 @@ find . -name "options" | xargs grep scotch
 ** Bug report and details on how to fix certain problems with particle tracking in OpenFOAM.
 ** May be related to http://bugs.openfoam.org/view.php?id=2199
 ** And with this: http://www.cfd-online.com/Forums/openfoam/126792-error-during-reconstructing-lagarangian-fields.html
+
 
 
 == Code snippets ==
