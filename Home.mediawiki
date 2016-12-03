@@ -53,6 +53,7 @@ Bugs to be fixed on repositories I have:
 * Need to revise all installation notes to include links to the official instructions and disclaiming which versions it might work with... e.g. CentOS 6.x, state that it was tested with 6.8 and so on...
 * [http://www.cfd-online.com/Forums/openfoam-installation/180040-openfoam-2-4-0-error-building-paraview-4-1-0-a.html]
 ** Instructions missing for Ubuntu 16.10...
+* Need to write instructions on how to release disk space, by deleting unwanted intermediate files.
 * [http://www.cfd-online.com/Forums/openfoam-installation/177207-swak4foam-installation-error-2-2-0-ubuntu-12-04-lts.html]
 * [http://www.cfd-online.com/Forums/openfoam-post-processing/68061-foamtotecplot360-6.html#post619277]
 * [http://www.cfd-online.com/Forums/openfoam-installation/72543-openfoam-1-6-x-64-bit-machine.html#post615433]
