@@ -50,7 +50,6 @@ Bugs to be fixed on repositories I have:
 
 ===== TO-DO - Installation related threads =====
 
-* Need to revise all installation notes to include links to the official instructions and disclaiming which versions it might work with... e.g. CentOS 6.x, state that it was tested with 6.8 and so on...
 * [http://www.cfd-online.com/Forums/openfoam-installation/180040-openfoam-2-4-0-error-building-paraview-4-1-0-a.html]
 ** Instructions missing for Ubuntu 16.10...
 * Need to write instructions on how to release disk space, by deleting unwanted intermediate files.
