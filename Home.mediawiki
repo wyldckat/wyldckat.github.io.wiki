@@ -9,7 +9,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 === Availability to answer questions on the CFD-Online forum ===
 
-'''I'm currently (October 2016) under an overwhelming amount of work. I currently have over 60 unanswered private messages on the forum. Unfortunately, I don't have a timeline at the moment of when you can expect answers from me.'''
+'''I'm currently (4th of December 2016) under an overwhelming amount of work. I currently have over 60 unanswered private messages on the forum. Unfortunately, I don't have a timeline at the moment of when you can expect answers from me.'''
 
 
 ==== vtkPOFFReader ====
@@ -50,8 +50,6 @@ Bugs to be fixed on repositories I have:
 
 ===== TO-DO - Installation related threads =====
 
-* [http://www.cfd-online.com/Forums/openfoam-installation/180040-openfoam-2-4-0-error-building-paraview-4-1-0-a.html]
-** Instructions missing for Ubuntu 16.10...
 * Need to write instructions on how to release disk space, by deleting unwanted intermediate files.
 * [http://www.cfd-online.com/Forums/openfoam-installation/177207-swak4foam-installation-error-2-2-0-ubuntu-12-04-lts.html]
 * [http://www.cfd-online.com/Forums/openfoam-post-processing/68061-foamtotecplot360-6.html#post619277]
