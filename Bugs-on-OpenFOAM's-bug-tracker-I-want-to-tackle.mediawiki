@@ -33,6 +33,7 @@ find . -name "options" | xargs grep scotch
 
 * [http://bugs.openfoam.org/view.php?id=2311]
 ** Register some of these issues on the FAQ.
+** This as well: [https://bugs.openfoam.org/view.php?id=2386#c7515]
 
 * [https://gitlab.kitware.com/vtk/vtk/issues/16873]
 
