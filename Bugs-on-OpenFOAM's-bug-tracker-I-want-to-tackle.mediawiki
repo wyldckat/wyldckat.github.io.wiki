@@ -3,8 +3,6 @@ The following is a list of interesting bugs I want to try and have a look into t
 
 = Mental Notes =
 
-* Typos spotted in wmake. Currently in local branch bugNew.
-
 * Time issue in ParaView, as shown here: https://bugs.openfoam.org/view.php?id=2395
 ** Bug is in ParaView/VTK, which still needs to be reported and fixed!?
 
@@ -20,13 +18,6 @@ The following is a list of interesting bugs I want to try and have a look into t
 
 * [http://bugs.openfoam.org/view.php?id=2219]
 ** ParaView 5.2.0 is needed for double-checking support for polyhedral cells...
-
-
-* Missed scotch+ptscotch:
-```
-app
-find . -name "options" | xargs grep scotch
-```
 
 * "createGraphs" in `heatTransfer/buoyantSimpleFoam/buoyantCavity/validation` has the wrong message at the end, for the Alltest or main Allrun to properly detect it.
 ** Same for "patchifyObstacles" in `lagrangian/reactingParcelFilmFoam/hotBoxes`
