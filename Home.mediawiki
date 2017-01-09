@@ -52,6 +52,8 @@ Bugs to be fixed on repositories I have:
 
 * Need to revise my links at DropBox.
 * Need to write instructions on how to release disk space, by deleting unwanted intermediate files.
+* [https://www.cfd-online.com/Forums/openfoam-installation/182250-something-wrong-allwmake.html#post632467]
+** Need to revise root exiting instructions, so that they are perfectly clear that "you should exit!".
 * [http://www.cfd-online.com/Forums/openfoam-installation/177207-swak4foam-installation-error-2-2-0-ubuntu-12-04-lts.html]
 * [http://www.cfd-online.com/Forums/openfoam-post-processing/68061-foamtotecplot360-6.html#post619277]
 * [http://www.cfd-online.com/Forums/openfoam-installation/72543-openfoam-1-6-x-64-bit-machine.html#post615433]
