@@ -53,7 +53,6 @@ Bugs to be fixed on repositories I have:
 ===== TO-DO - Installation related threads =====
 
 * Need to revise the instructions at the wiki and make it perfectly clear that the instructions on the wiki are unofficial...
-* Need to revise my links at DropBox.
 * Need to write instructions on how to release disk space, by deleting unwanted intermediate files.
 * [https://www.cfd-online.com/Forums/openfoam-installation/182250-something-wrong-allwmake.html#post632467]
 ** Need to revise root exiting instructions, so that they are perfectly clear that "you should exit!".
