@@ -47,7 +47,8 @@ TODO...
 Bugs to be fixed on repositories I have:
 * [https://github.com/wyldckat/solidMechanics/issues/1]
 * [https://github.com/wyldckat/FluidStructureInteraction/issues/1]
-* [https://github.com/wyldckat/evapVOFHardt/pull/1]
+* [https://github.com/wyldckat/evapVOFHardt/]
+** [https://www.cfd-online.com/Forums/openfoam-programming-development/135891-problem-compiling-new-solver.html#post642585]
 
 
 ===== TO-DO - Installation related threads =====
