@@ -9,7 +9,7 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 === Availability to answer questions on the CFD-Online forum ===
 
-'''I had to take a hiatus on anything resembling work during weekends between December 2016 and March 2017, with the months before having had a low attendance on the forums. I currently have over 78 unanswered private messages on the forum. I will be trying to catch up on the backlog of unanswered public posts till August 2017 and I will only occassionaly look into the private messages. This means that public posts have top priority, starting with the questions related to building/installing OpenFOAM.'''
+'''I had to take a hiatus on anything resembling work during weekends between December 2016 and March 2017, with the months before having had a low attendance on the forums. I currently have over 78 unanswered private messages on the forum. I will be trying to catch up on the backlog of unanswered public posts till August 2017 and I will only occasionally look into the private messages. This means that public posts have top priority, starting with the questions related to building/installing OpenFOAM.'''
 
 
 ==== vtkPOFFReader ====
