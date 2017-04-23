@@ -10,6 +10,7 @@ The following is a list of interesting bugs I want to try and have a look into t
 ** Bug is in ParaView/VTK, which still needs to be reported and fixed!?
 
 * [https://gitlab.kitware.com/vtk/vtk/issues/16873]
+** ParaView 5.3 no longer complains about missing value, but assumes "zeroGradient" in such a case.
 
 * [http://www.openfoam.org/mantisbt/view.php?id=1232]
 ** All that's missing is the ability to have a consistent environment!?
