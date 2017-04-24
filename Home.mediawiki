@@ -231,6 +231,8 @@ These will take considerable time/effort to handle:
 
 * FAQ needed, but I still need to reproduce the error to get more details: [http://www.cfd-online.com/Forums/openfoam-installation/157138-having-problems-installing-openfoam-2-2-2-ubuntu-14-04-a.html#post556509]
 
+* FAQ for sigFpe is needed: https://www.cfd-online.com/Forums/openfoam-solving/142404-segmentation-fault-when-using-reactingfoam-fluids.html#post646334
+
 * Need to create a wiki page that explains how to clean up after the build is complete, so that the user can save space.
 ** And additional details on how to have a compact installation, if need be: [http://www.cfd-online.com/Forums/openfoam-installation/160122-minimize-disk-requirements.html#post566357]
 
