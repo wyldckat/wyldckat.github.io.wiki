@@ -69,6 +69,8 @@ Bugs to be fixed on repositories I have:
 * [https://openfoamwiki.net/index.php/Installation/swak4Foam/Downloading]
 ** Need to revise and update
 
+* https://github.com/wyldckat/evapVOFHardt/issues/2
+
 * [http://www.cfd-online.com/Forums/openfoam-installation/167914-installing-swak4foam-openfoam-v3-0-a.html#post589256]
 
 * [http://www.cfd-online.com/Forums/openfoam-installation/164312-parafoam-paraview-mesa-11-0-4-a.html#post578329]
