@@ -65,6 +65,8 @@ tar -czf ~/Desktop/mantis/bug$BUGNUM/patch_name_v1.tar.gz $(git diff --name-only
 
 These will take some considerable time to do.
 
+# [https://develop.openfoam.com/Development/OpenFOAM-plus/issues/530]
+#* Similar report exists at openfoam.org
 # [http://bugs.openfoam.org/view.php?id=2157]
 # [http://www.openfoam.org/mantisbt/view.php?id=1936]
 # [http://www.openfoam.org/mantisbt/view.php?id=1885]
