@@ -52,25 +52,6 @@ The following is a list of interesting bugs I want to try and have a look into t
 ** Possibly already fixed?
 
 
-* https://bugs.openfoam.org/view.php?id=2640
-```
-# Doesn't work with ParaView 5.4.0, which needs Qt 5.6.0 at the minimum
-sudo apt-get install qt5-default libqt5x11extras5-dev
-
-qmake --version
-# Qt version 5.5.1
-
-export QT_SELECT=qt4
-qmake --version
-
-# Qt version 4.8.7
-
-
-sudo apt-get remove --purge qt5-default libqt5x11extras5-dev qtbase5-dev-tools libqt5opengl5-dev qt5-default libqt5concurrent5 qt5-qmake qtbase5-dev
-```
-
-** "qtchooser" is a package that is available by the Qt project and I've only used it with Ubuntu so far. It was inherited from Debian and is expected to exist in all derivatives of Debian, such as Ubuntu and Mint. I have not yet seen this being used in openSUSE and Fedora, but I haven't used these Linux Distributions as much as Ubuntu.
-
 
 
 
