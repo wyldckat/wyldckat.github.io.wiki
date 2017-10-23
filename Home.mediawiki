@@ -11,6 +11,8 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 '''I'm currently on hiatus until at least the end of December 2017. I currently have over 100 unanswered private messages on the CFD-Online forums. I will start trying to catch up on the backlog of unanswered public posts as soon as I can and I will only occasionally look into the private messages. This means that public posts have top priority, starting with the questions related to building/installing OpenFOAM.'''
 
+'''If you have questions or issues regarding blueCFD-Core, please use the respective Issue tracker: [https://github.com/blueCFD/Core/issues]'''
+
 
 ==== vtkPOFFReader ====
 
