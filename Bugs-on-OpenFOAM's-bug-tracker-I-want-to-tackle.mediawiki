@@ -60,9 +60,12 @@ The following is a list of interesting bugs I want to try and have a look into t
 
 ```
 BUGNUM=2285
+PATCHNAME=patch_name_v1
 foam
 mkdir ~/Desktop/mantis/bug$BUGNUM
-tar -czf ~/Desktop/mantis/bug$BUGNUM/patch_name_v1.tar.gz $(git diff --name-only master)
+tar -czf ~/Desktop/mantis/bug$BUGNUM/$PATCHNAME.tar.gz $(git diff --name-only master)
+cp $(git diff --name-only master) ~/Desktop/mantis/bug$BUGNUM/
+git diff master > ~/Desktop/mantis/bug$BUGNUM/$PATCHNAME.patch
 ```
 
 = Bugs that need preliminary diagnosis =
