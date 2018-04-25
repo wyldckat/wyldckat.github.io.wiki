@@ -9,9 +9,11 @@ By the way, if you want to know some of the neat tricks I write about on the for
 
 === Availability to answer questions on the CFD-Online forum ===
 
-'''I'm currently on hiatus until at least the end of December 2017. I currently have over 100 unanswered private messages on the CFD-Online forums. I will start trying to catch up on the backlog of unanswered public posts as soon as I can and I will only occasionally look into the private messages. This means that public posts have top priority, starting with the questions related to building/installing OpenFOAM.'''
+I'm currently (all throughout 2018) working on sorting my life and the several lists I have on things I want to do and things I have to do. Therefore, for those who come to this page looking for on my current status in answering to posts at CFD-Online, this whole list below is currently outdated and will be sorted sometime in the future.
 
-'''If you have questions or issues regarding blueCFD-Core, please use the respective Issue tracker: [https://github.com/blueCFD/Core/issues]'''
+I'll still answer to public posts at CFD-Online, but mostly public ones. The majority of private messages sent my way through there, will be dismissed with a semi-automated message.
+
+'''If you have questions or issues regarding blueCFD-Core (FSD blueCAPE's port of OpenFOAM for Windows), please use the respective Issue tracker: [https://github.com/blueCFD/Core/issues]'''
 
 
 ==== vtkPOFFReader ====
