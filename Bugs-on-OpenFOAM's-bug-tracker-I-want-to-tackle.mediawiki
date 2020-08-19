@@ -1,6 +1,8 @@
-The following is a list of interesting bugs I want to try and have a look into them.
+The original page has been moved to here: [[Bugs on OpenFOAM's bug tracker I wanted to tackle, but never managed to find the time for it]]
 
-== Code snippets ==
+All that I'm leaving here is just a few code snippets that can come in handy, when reporting future bugs.
+
+= Code snippets =
 
 ```
 BUGNUM=2285
