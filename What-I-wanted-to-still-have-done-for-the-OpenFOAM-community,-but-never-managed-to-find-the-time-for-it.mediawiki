@@ -1,5 +1,5 @@
 = The old list of things I wanted to have done =
-This was moved out from the [Home](Home) wiki page... the majority has been changed to past-tense, but I might have forgotten about something or other in it.
+This was moved out from the [[Home]] wiki page... the majority has been changed to past-tense, but I might have forgotten about something or other in it.
 
 ==== vtkPOFFReader ====
 
