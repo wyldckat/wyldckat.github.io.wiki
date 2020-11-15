@@ -72,4 +72,23 @@ and resources they have. If we take as a minimum something like 5 seconds per
 person that is acting on behalf of Santa Claus, in the act of purchasing a gift,
 then how many seconds does a year have?
 
+Searching for it online, the answer that Google gave me off the bat was:
+
+* 31 556 926 seconds = 1 year
+
+Although, mind you, this is the average or actual year time cycle of the Earth
+around the Sun...
+
+But anyway:
+
+* 31 556 926 seconds/year divided by 5 seconds/person = 6 311 385.19 persons/year...
+
+So, if a person requires 31 556 926 seconds to exist per year, then the fact
+that well over 6 million people act on behalf of Santa Claus per year, that
+means that Santa Claus exists and is ''real by proxy''... not only that, but it
+does not require bending time and space as a single individual, to deliver gifts
+in a single day.
+
+
+= God vs Santa Claus? =
 
